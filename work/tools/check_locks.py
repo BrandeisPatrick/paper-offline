@@ -1,5 +1,6 @@
 # Flags edits to locked pages and to old log lines. Run by GitHub after every push (.github/workflows/locks.yml), or by hand: python3 work/tools/check_locks.py
 # plan/LOCKED.txt: "SHA256  path" locks a whole file, "SHA256  path#rules" locks a checkpoint page from its Question up to its Result,
+# "moved OLD NEW" carries a lock over to a new file name, the text stays the same to the letter; "retired PATH" lets a replaced page in log/old/ leave the current files (history keeps it),
 # "accepted COMMIT  reason" excuses one commit that changed an old log line (never a change of LOCKED.txt itself). The file may only grow.
 # Limits: it catches slips, not somebody who wants to cheat. It can't know who made a new version or an "accepted" line, so it only prints them.
 import hashlib,os,re,subprocess,sys
@@ -9,22 +10,36 @@ sha=lambda b: hashlib.sha256(b).hexdigest()
 LOCK='plan/LOCKED.txt'; GROW=[LOCK,'log/journal.md','log/runs.md','log/decisions.md']; PARTS=['Question','Prediction','Test','Pass rule','Result','Decision','Next']; bad=[]; notes=[]
 def rules(b):
     m=re.search(rb'^## Question\n.*?(?=^## Result$)',b,re.M|re.S); return m[0] if m else b''
-locked={}; accepted=set()
+locked={}; gone={}; accepted=set()
 for l in open(LOCK):
     w=l.split()
     if not w or w[0]=='#': continue
     if w[0]=='accepted': accepted.add(w[1]); notes.append('excused: '+l.strip()); continue
-    if w[1] in locked: bad.append(f'{w[1]} has a second line in {LOCK}; a changed page needs a new file name, such as -v2')
+    if w[0]=='moved':
+        if w[1] in locked and w[2] not in locked: locked[w[2]]=locked.pop(w[1]); notes.append(l.strip())
+        else: bad.append(f'{LOCK}: "{l.strip()}" fits no locked page, or the new name is taken')
+        continue
+    if w[0]=='retired':
+        if w[1].startswith('log/old/') and w[1] in locked: gone[w[1]]=locked.pop(w[1])
+        else: bad.append(f'{LOCK}: "{l.strip()}": only a replaced page in log/old/ can be retired')
+        continue
+    if w[1] in locked: bad.append(f'{w[1]} has a second line in {LOCK}; first carry the old version over with a "moved" line, such as plan/GOAL.md to plan/GOAL-v1.md')
     locked.setdefault(w[1],w[0])
 for name,want in locked.items():
     p,part=(name.split('#')+[''])[:2]
     if not os.path.exists(p): bad.append(f'{p} is locked and gone'); continue
     b=open(p,'rb').read()
     if sha(rules(b) if part=='rules' else b)!=want: bad.append(f'{name} is locked and was changed')
-for d in ('plan/goal','plan/design','log/old'):
-    for f in sorted(os.listdir(d)):
-        if f'{d}/{f}' not in locked: bad.append(f'{d}/{f} has no line in {LOCK}')
-        if re.search(r'-v([2-9]|\d\d)',f): notes.append(f'{d}/{f} is a later version: log/decisions.md must hold Pat\'s yes')
+for name,want in gone.items():
+    past=git('log','--format=%H','--diff-filter=AM','HEAD','--',name).stdout.decode().split()
+    if os.path.exists(name): bad.append(f'{name} is retired but still here')
+    elif not any(sha(git('show',f'{c}:{name}').stdout)==want for c in past): bad.append(f'{name} is retired but the history does not hold it')
+for d in ('plan','plan/goal','plan/design','log/old'):
+    for f in sorted(os.listdir(d)) if os.path.isdir(d) else []:
+        n=f'{d}/{f}'
+        if n==LOCK or os.path.isdir(n): continue
+        if n not in locked: bad.append(f'{n} has no line in {LOCK}')
+        if d=='plan' and re.search(r'-v\d+\.',f): notes.append(f'{n} is an earlier version, so a newer one counts: log/decisions.md must hold Pat\'s yes')
 for f in sorted(os.listdir('checkpoints')):
     if f=='README.md': continue
     t=open('checkpoints/'+f).read(); m=re.search(r'^\*\*Status:\*\* (\w+)',t,re.M)

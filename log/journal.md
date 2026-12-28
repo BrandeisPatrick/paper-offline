@@ -26,3 +26,4 @@ Only added to, never edited; a wrong entry gets a new line. New York time. Entri
 - 2026-12-28 01:27 Paused until Pat has reviewed the decisions. Two waiting runs of the main session were taken out of the queue before they had started: undo cut off on the server, first start of the newest disks. The three agents finish what is running and start nothing new.
 - 2026-12-28 01:41 All three writers have stopped cleanly and saved their state. No test machine is running.
 - 2026-12-28 15:46 Checked for Pat's review: plan, design, checkpoints and hand-off are all pushed, and every hidden fault file is in the private data set and equal to the local copy. Nothing runs.
+- 2026-12-28 15:55 The lock check learns two new lines before pages are renamed: "moved" (same text, new name) and "retired" (only for replaced pages in `log/old/`). It goes up as its own push, because each push is also judged by the check as it was before.
