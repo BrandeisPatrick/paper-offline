@@ -1,0 +1,10 @@
+[Unit]
+Description=World: the usual access point
+After=world-air.service world-net.service
+Requires=world-air.service
+[Service]
+Type=oneshot
+RemainAfterExit=yes
+ExecStart=/etc/world/ap.sh start 0 "Birch Lane 7" "made-up-pass-1" wpa2 6
+[Install]
+WantedBy=world.target

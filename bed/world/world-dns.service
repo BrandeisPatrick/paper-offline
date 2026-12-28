@@ -1,0 +1,5 @@
+[Unit]
+Description=World: names and address handout
+DefaultDependencies=no
+[Service]
+ExecStart=/usr/sbin/dnsmasq --keep-in-foreground --conf-file=/run/world/dnsmasq.conf --log-facility=/run/world/dnsmasq.log

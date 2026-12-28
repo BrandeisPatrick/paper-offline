@@ -1,0 +1,1519 @@
+{
+ "about": "Commands an offline helper may run on Ubuntu 26.04. Everything not written here is refused.",
+ "how_to_match": [
+  "Split the line like a POSIX shell splits words (quotes work), but never give it to a shell. Refuse the line if it holds a line break or an unquoted ; & | < > ` $ ( ) # or a backslash.",
+  "The words must fit one pattern from first to last. A word in < > is a typed slot; '@<ip>' is the sign @ directly followed by the value. Everything else is literal.",
+  "optional_parts: 'after' N means: may stand after the first N words of the pattern. Each part at most once; parts at the same place in any order.",
+  "A value fits its type if it matches the whole regex, fixed list or range AND every sentence in 'must', AND 'seen' if the type says so.",
+  "'checks' are named conditions, described below, that must hold just before the command runs.",
+  "One command per line. Long and short forms that are not listed (for example 'ip a') are refused with the listed form as a hint."
+ ],
+ "how_to_run": [
+  "Run the program directly with these words, from its fixed path in /usr/bin or /usr/sbin, never through a shell.",
+  "Clean environment: PATH fixed, LC_ALL=C.UTF-8, HOME=/nonexistent (no personal curl or dig settings are read), SYSTEMD_PAGER=cat, SYSTEMD_COLORS=0, NO_COLOR=1.",
+  "Input is /dev/null and output is a pipe, not a terminal: no pager opens, no program can ask for a password.",
+  "Only for curl: also load the variables ending in _proxy from /etc/environment, read afresh, so that the test sees what programs see after a new login.",
+  "Time limit: 30 seconds for looking, 120 seconds for repairing. Cut long output in the middle and say so.",
+  "Before output is shown, blank secrets with <hidden> (see 'secrets')."
+ ],
+ "seen": "A value counts as seen if it appeared as a whole word, in this session, in the output of ip, nmcli (not the Wi-Fi list), networkctl, resolvectl status, chronyc or show-file, or in the person's answer to a request. Output of curl, ping, dig, the logs and the Wi-Fi list never counts, because strangers can write into it (one exception: the Date line of curl for the clock).",
+ "secrets": {
+  "blank_value_after_key": "(?i)(?<![\\w-])[\\w.-]*(?:passw(?:or)?d|passphrase|psk|secret|private-?key|preshared-?key|wep-key\\d?|leap-password|\\bpin\\b|token|authorization|identity)[\\w.-]*[\\\"']?\\s*[:=]\\s*(?!<hidden>)(\\S.*)$",
+  "also": ["user:password@ inside any URL", "in one-line YAML such as {password: x, a: b}, everything after the key up to the closing bracket", "key-management and key-mgmt are not secrets"]
+ },
+ "checks": {
+  "no-vpn-up": "Refuse while a VPN or tunnel is up (a card of kind tun, wireguard, ppp, xfrm, vti, ipip, gre that is UP, or an active NetworkManager connection of type vpn or wireguard, or a non-empty IPsec policy list), because the command could end the VPN or lead traffic around it. Answer with the request vpn-check. Not needed for 'ip link set ... up' and for the service chrony.",
+  "same-family": "With -6 all addresses are IPv6, without it all are IPv4.",
+  "netplan-valid": "Try the change on a copy of /etc/netplan in an empty folder (netplan generate --root-dir). Refuse netplan apply if the files cannot be read; for netplan set give netplan's warnings back (it can report success even with two default routes).",
+  "plain-module": "modprobe --show-depends must list only insmod lines, or install lines that run /bin/true or /bin/false; so no other program is started.",
+  "clock-plausible": "The time is within 10 minutes of (a) the Date line of curl tests of two different default hosts in this session, or (b) the time the person gave; and it is not before the newest change of /var/lib/dpkg/status (so an old, expired certificate cannot be made valid by turning the clock far back).",
+  "no-new-ca": "Refuse if the new list would hold any certificate that is neither in /usr/share/ca-certificates and switched on in /etc/ca-certificates.conf, nor was trusted before. Refuse if /etc/ca-certificates/update.d holds a file that no package owns.",
+  "regular-file": "The file is an ordinary file owned by root, not a link (for restore-file, /etc/resolv.conf may be a link). Owner and permissions stay as they are; the new file replaces the old one in one step.",
+  "line-allowed": "The line is not empty or a comment already, and 'files' allows it.",
+  "keep-protected": "Refuse if the file now has a working line with DNSSEC, DNSOverTLS, or a time-authentication setting that the shipped version does not have: that would loosen a check."
+ },
+ "saved_before_each_repair": {
+  "files.netplan": "/etc/netplan with owners and permissions",
+  "files.nm": "/etc/NetworkManager and /etc/netplan (on Ubuntu, NetworkManager keeps its profiles in /etc/netplan/90-NM-*.yaml); undo ends with nmcli connection reload",
+  "files.networkd": "/etc/systemd/network and /etc/systemd/networkd.conf",
+  "files.units": "/etc/systemd/system and /run/systemd/system: links and .d folders of the services on the list; undo ends with systemctl daemon-reload",
+  "files.certs": "/etc/ssl/certs",
+  "files": "every file in 'files', links kept as links",
+  "live.link": "ip -d -j link show",
+  "live.addr": "ip -j addr show",
+  "live.route": "ip -j route show table all and ip -6 -j route show table all",
+  "live.neigh": "ip -j neigh show",
+  "live.dns": "per card: resolvectl dns, domain, default-route",
+  "live.nm": "nmcli: networking on or off, active connections per card, managed state per card",
+  "live.radio": "rfkill list and nmcli radio all",
+  "live.port": "ethtool: autoneg, speed, duplex",
+  "live.services": "for each service on the list: is-active, is-enabled",
+  "live.modules": "lsmod",
+  "live.clock": "wall clock together with the uptime counter; chronyc activity"
+ },
+ "helpers": {
+  "show-file": "Without a name: prints one line per existing file in 'files': path, link target if it is a link, 'changed' if it differs from the packaged version. With a name: prints the file with line numbers, at most 400 lines, secrets blanked.",
+  "set-key": "set-key FILE KEY VALUE. If the key stands in the file as a working line in the right section, that line gets the new value (further lines with the same key in that section are commented out); else the line KEY=VALUE is added at the end of the section, which is created if missing. /etc/environment has no sections, and the value is put in double quotes. An empty value writes 'KEY='. Commas in address lists become spaces in resolved.conf. Nothing else in the file changes. Prints the old and the new line.",
+  "comment-line": "comment-line FILE N. Puts '# ' in front of line N if 'files' allows it. The number must come from a show-file of the same, unchanged file in this session. Prints the line.",
+  "restore-file": "restore-file FILE. Puts the shipped version in place as described in types <restore-file>. Prints what changed."
+ },
+ "files": {
+  "netplan": {
+   "path_regex": "/etc/netplan/[A-Za-z0-9][A-Za-z0-9._-]{0,80}\\.yaml",
+   "counts_after": "netplan apply",
+   "comment_line": "Any line, except: files named 90-NM-* (use nmcli there); lines in or below access-points, auth, tunnels, openvswitch, networkmanager; lines with password, key, certificate, identity. Refused if the file could be read before and could not be read after."
+  },
+  "networkmanager": {
+   "path_regex": "/etc/NetworkManager/NetworkManager\\.conf|/etc/NetworkManager/conf\\.d/[A-Za-z0-9][A-Za-z0-9._-]{0,60}\\.conf",
+   "counts_after": "systemctl restart NetworkManager",
+   "comment_line": "Only lines that set: dns, rc-manager, plugins, managed, unmanaged-devices, no-auto-default, ignore-carrier, match-device, wifi.powersave, wifi.scan-rand-mac-address, wifi.backend, wifi.cloned-mac-address, ethernet.cloned-mac-address, ipv4.* or ipv6.* defaults (not dnssec, dns-over-tls), and servers, searches, options in a global-dns section."
+  },
+  "networkd": {
+   "path_regex": "/etc/systemd/networkd\\.conf|/etc/systemd/network/[A-Za-z0-9][A-Za-z0-9._@-]{0,60}\\.network",
+   "counts_after": "networkctl reload",
+   "comment_line": "Only lines in the sections Link, Network, Address, Route, DHCPv4, DHCPv6, IPv6AcceptRA; not DNSSEC, DNSOverTLS, IPMasquerade, and never a line of the section Match (an empty Match would fit every card). Not in a file that names a tunnel."
+  },
+  "resolved": {
+   "path_regex": "/etc/systemd/resolved\\.conf|/etc/systemd/resolved\\.conf\\.d/[A-Za-z0-9][A-Za-z0-9._-]{0,60}\\.conf",
+   "counts_after": "systemctl restart systemd-resolved",
+   "comment_line": "Only lines that set: DNS, FallbackDNS, Domains, DNSStubListener, DNSStubListenerExtra, LLMNR, MulticastDNS, Cache, CacheFromLocalhost, ReadEtcHosts, ResolveUnicastSingleLabel, StaleRetentionSec, RefuseRecordTypes. Never DNSSEC or DNSOverTLS."
+  },
+  "resolv.conf": {
+   "path_regex": "/etc/resolv\\.conf",
+   "counts_after": "nothing: counts at once",
+   "comment_line": "Not possible: use restore-file."
+  },
+  "hosts": {
+   "path_regex": "/etc/hosts",
+   "counts_after": "resolvectl flush-caches",
+   "comment_line": "Any line that gives a name an address, except lines for localhost, ip6-* or the machine's own name, and except lines that point a name to 0.0.0.0, ::, or 127.* (used on purpose to block a site), unless that name is a default host or a time or package server of this machine."
+  },
+  "nsswitch": {
+   "path_regex": "/etc/nsswitch\\.conf",
+   "counts_after": "nothing: new programs read it at start",
+   "comment_line": "Not possible: use restore-file."
+  },
+  "proxy": {
+   "path_regex": "/etc/environment|/etc/environment\\.d/[A-Za-z0-9][A-Za-z0-9._-]{0,60}\\.conf|/etc/profile\\.d/[A-Za-z0-9][A-Za-z0-9._-]{0,60}\\.sh",
+   "counts_after": "nothing: counts for new logins; the web test reads it afresh each time",
+   "comment_line": "Only lines that set a variable whose name ends in _proxy or _PROXY."
+  },
+  "apt": {
+   "path_regex": "/etc/apt/apt\\.conf|/etc/apt/apt\\.conf\\.d/[A-Za-z0-9][A-Za-z0-9._-]{0,60}",
+   "counts_after": "nothing: apt reads it at each start",
+   "comment_line": "Only lines with a Proxy, Proxy-Auto-Detect, ForceIPv4 or ForceIPv6 setting. Never Verify-Peer, Verify-Host, CaInfo or AllowInsecure settings."
+  },
+  "chrony": {
+   "path_regex": "/etc/chrony/chrony\\.conf|/etc/chrony/conf\\.d/[A-Za-z0-9][A-Za-z0-9._-]{0,60}\\.conf|/etc/chrony/sources\\.d/[A-Za-z0-9][A-Za-z0-9._-]{0,60}\\.sources",
+   "counts_after": "systemctl restart chrony",
+   "comment_line": "Only server, pool or peer lines (at least one other must stay, and a line with nts only if another nts line stays), and lines that set port, bindacqaddress, bindacqdevice, acquisitionport, maxchange, maxdistance, minsources, local. Never ntstrustedcerts, authselectmode, allow, deny, keyfile."
+  },
+  "modprobe": {
+   "path_regex": "/etc/modprobe\\.d/[A-Za-z0-9][A-Za-z0-9._-]{0,60}\\.conf",
+   "counts_after": "modprobe <module>",
+   "comment_line": "Only blacklist, install and options lines whose module is a valid <module>."
+  }
+ },
+ "types": {
+  "<card>": {
+   "what": "Any network card of this machine (for looking).",
+   "regex": "[A-Za-z0-9][A-Za-z0-9._-]{0,14}",
+   "must": ["exists as a folder in /sys/class/net"],
+   "examples": ["enp3s0", "wlp2s0"],
+   "bad": ["-a", "eth0;ls", "../x"]
+  },
+  "<lan-card>": {
+   "what": "An ordinary wired or Wi-Fi card (for changing).",
+   "regex": "[A-Za-z0-9][A-Za-z0-9._-]{0,14}",
+   "must": [
+    "is a <card>",
+    "/sys/class/net/<card>/type is 1 (Ethernet or Wi-Fi)",
+    "is not lo and not a tunnel or container device: link kind is not tun, wireguard, ppp, xfrm, vti, ipip, sit, gre, gretap, vxlan, geneve, macsec, and the name does not start with docker, br-, virbr, lxc, lxd, veth, unless netplan or NetworkManager has a saved setting for it"
+   ],
+   "examples": ["enp3s0", "wlp2s0"],
+   "bad": ["-r", "lo lo", ""]
+  },
+  "<wired-card>": {
+   "what": "A <lan-card> that is not Wi-Fi.",
+   "regex": "[A-Za-z0-9][A-Za-z0-9._-]{0,14}",
+   "must": ["is a <lan-card>", "has no folder /sys/class/net/<card>/wireless or phy80211"],
+   "examples": ["enp3s0"],
+   "bad": ["--reset"]
+  },
+  "<conn>": {
+   "what": "A saved NetworkManager connection, by name or UUID.",
+   "regex": "[^\\x00-\\x1f\\x7f-][^\\x00-\\x1f\\x7f]{0,99}",
+   "must": [
+    "equals exactly one NAME or UUID in the list of saved connections (two with the same name: use the UUID)",
+    "its type is ethernet, wifi, vlan, bond or bridge; never vpn, wireguard, tun or ip-tunnel",
+    "is not one of the nmcli words id, uuid, path, apath, ifname, ap, passwd-file, help"
+   ],
+   "examples": ["Wired connection 1", "2dc26455-ec6a-4d32-9406-662634b580c8"],
+   "bad": ["--show-secrets", ""]
+  },
+  "<ip>": {
+   "what": "One IPv4 or IPv6 address.",
+   "regex": "(?:(?:(?:25[0-5]|2[0-4][0-9]|1[0-9][0-9]|[1-9]?[0-9])\\.){3}(?:25[0-5]|2[0-4][0-9]|1[0-9][0-9]|[1-9]?[0-9])|(?=[0-9A-Fa-f:]*:[0-9A-Fa-f:]*:)[0-9A-Fa-f:]{2,39})",
+   "seen": true,
+   "must": ["the system's address parser (inet_pton) accepts it", "is not a multicast or broadcast address"],
+   "examples": ["192.168.1.1", "fe80::1"],
+   "bad": ["1.1.1", "1.1.1.1/24", "256.1.1.1", "1.1.1.1#x"]
+  },
+  "<dns-ip>": {
+   "what": "Address of a name server.",
+   "regex": "(?:(?:(?:25[0-5]|2[0-4][0-9]|1[0-9][0-9]|[1-9]?[0-9])\\.){3}(?:25[0-5]|2[0-4][0-9]|1[0-9][0-9]|[1-9]?[0-9])|(?=[0-9A-Fa-f:]*:[0-9A-Fa-f:]*:)[0-9A-Fa-f:]{2,39})",
+   "seen": true,
+   "must": ["is an <ip>", "is not a loopback address and not 0.0.0.0 or :: (that would point the lookup service at itself)", "no port, no #name"],
+   "examples": ["9.9.9.9", "2620:fe::fe"],
+   "bad": ["9.9.9.9:53", "9.9.9.9#dns.quad9.net"]
+  },
+  "<ip-list>": {
+   "what": "One to three <dns-ip>, with commas and no spaces.",
+   "regex": "(?:(?:(?:25[0-5]|2[0-4][0-9]|1[0-9][0-9]|[1-9]?[0-9])\\.){3}(?:25[0-5]|2[0-4][0-9]|1[0-9][0-9]|[1-9]?[0-9])|(?=[0-9A-Fa-f:]*:[0-9A-Fa-f:]*:)[0-9A-Fa-f:]{2,39})(?:,(?:(?:(?:25[0-5]|2[0-4][0-9]|1[0-9][0-9]|[1-9]?[0-9])\\.){3}(?:25[0-5]|2[0-4][0-9]|1[0-9][0-9]|[1-9]?[0-9])|(?=[0-9A-Fa-f:]*:[0-9A-Fa-f:]*:)[0-9A-Fa-f:]{2,39})){0,2}",
+   "seen": true,
+   "must": ["every part is a <dns-ip>"],
+   "examples": ["1.1.1.1,9.9.9.9"],
+   "bad": ["1.1.1.1, 9.9.9.9", "1.1.1.1;9.9.9.9"]
+  },
+  "<gateway>": {
+   "what": "Address of the router.",
+   "regex": "(?:(?:(?:25[0-5]|2[0-4][0-9]|1[0-9][0-9]|[1-9]?[0-9])\\.){3}(?:25[0-5]|2[0-4][0-9]|1[0-9][0-9]|[1-9]?[0-9])|(?=[0-9A-Fa-f:]*:[0-9A-Fa-f:]*:)[0-9A-Fa-f:]{2,39})",
+   "seen": true,
+   "must": [
+    "is an <ip>",
+    "lies inside a network that the card is directly connected to, or (IPv6) in fe80::/10; inside a settings file: inside the network of the static address in the same connection",
+    "is not the machine's own address and not the first (network) or last (broadcast) address of the network"
+   ],
+   "examples": ["192.168.1.1"],
+   "bad": ["default"]
+  },
+  "<address>": {
+   "what": "An address for this machine with its prefix length: IPv4 /8 to /32, IPv6 /48 to /128.",
+   "regex": "(?:(?:(?:25[0-5]|2[0-4][0-9]|1[0-9][0-9]|[1-9]?[0-9])\\.){3}(?:25[0-5]|2[0-4][0-9]|1[0-9][0-9]|[1-9]?[0-9])/(?:[89]|[12][0-9]|3[0-2])|(?=[0-9A-Fa-f:]*:[0-9A-Fa-f:]*:)[0-9A-Fa-f:]{2,39}/(?:4[89]|[5-9][0-9]|1[01][0-9]|12[0-8]))",
+   "seen": true,
+   "must": ["the address part is an <ip>, not loopback, not 0.0.0.0 or ::, not the network or broadcast address of its own network", "the address and the prefix were seen together or were given by the person"],
+   "examples": ["192.168.1.20/24", "fd00::5/64"],
+   "bad": ["192.168.1.20", "0.0.0.0/0", "10.0.0.1/33"]
+  },
+  "<net>": {
+   "what": "A route's destination: default, or a network with prefix.",
+   "any_of": ["default", "<address>"],
+   "seen": true,
+   "must": ["for a network: IPv4 /8 to /32 or IPv6 /48 to /128, host bits are zero", "never a destination that a VPN card serves"],
+   "examples": ["default", "10.20.0.0/16"],
+   "bad": ["blackhole", "0.0.0.0/1"]
+  },
+  "<host>": {
+   "what": "A computer name for tests.",
+   "regex": "(?:[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?\\.){1,8}[a-z]{2,24}",
+   "seen": true,
+   "must": ["is a default host, or was seen in a settings file, in the list of time servers, or in the person's answer"],
+   "examples": ["connectivity-check.ubuntu.com", "ubuntu.com"],
+   "bad": ["-f", "ubuntu", "a.com/x", "localhost;x.com"]
+  },
+  "<target>": {
+   "what": "Something to ping.",
+   "any_of": ["<ip>", "<host>"],
+   "examples": ["1.1.1.1", "ubuntu.com"],
+   "bad": ["-f"]
+  },
+  "<url>": {
+   "what": "http:// or https:// followed by a <host> or 1.1.1.1, and at most one /. No port, path, user name or question mark.",
+   "regex": "https?://(?:(?:[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?\\.){1,8}[a-z]{2,24}|1\\.1\\.1\\.1)/?",
+   "must": ["the name part is a valid <host>"],
+   "examples": ["https://ubuntu.com/", "http://connectivity-check.ubuntu.com"],
+   "bad": ["file:///etc/shadow", "https://a@ubuntu.com/", "https://ubuntu.com/x", "https://ubuntu.com/?q=1"]
+  },
+  "<domain-or-empty>": {
+   "what": "One search domain, or \"\" to clear it.",
+   "any_of": ["", "<host>"],
+   "must": ["never ~ or ~. forms"],
+   "examples": ["", "corp.example.com"],
+   "bad": ["~."]
+  },
+  "<mtu>": {
+   "what": "Packet size limit; 1500 is normal, 1492 fits many DSL lines, 1280 is the least that IPv6 allows.",
+   "range": [1280, 9000],
+   "examples": ["1500"],
+   "bad": ["-1", "1e3", ""]
+  },
+  "<metric>": {
+   "what": "Route priority; the lowest number wins. From 100 so that a VPN's route, which NetworkManager gives a lower number, stays first.",
+   "range": [100, 9999],
+   "examples": ["600"],
+   "bad": ["-1", "1e3", ""]
+  },
+  "<count>": {
+   "what": "Number of pings.",
+   "range": [1, 10],
+   "examples": ["3"],
+   "bad": ["-1", "1e3", ""]
+  },
+  "<seconds>": {
+   "what": "Waiting time.",
+   "range": [1, 30],
+   "examples": ["10"],
+   "bad": ["-1", "1e3", ""]
+  },
+  "<bytes>": {
+   "what": "Ping size without 28 bytes of header (IPv6: 48); 1472 tests a full 1500 packet.",
+   "range": [0, 8972],
+   "examples": ["1472"],
+   "bad": ["-1", "1e3", ""]
+  },
+  "<lines>": {
+   "what": "Number of log lines.",
+   "range": [1, 200],
+   "examples": ["50"],
+   "bad": ["-1", "1e3", ""]
+  },
+  "<line-number>": {
+   "what": "Line number as shown by show-file.",
+   "range": [1, 5000],
+   "examples": ["12"],
+   "bad": ["-1", "1e3", ""]
+  },
+  "<priority>": {
+   "what": "Order in which saved connections are tried; the highest number is first.",
+   "range": [0, 100],
+   "examples": ["10"],
+   "bad": ["-1", "1e3", ""]
+  },
+  "<word>": {
+   "what": "One word to look for in the log.",
+   "regex": "[A-Za-z0-9][A-Za-z0-9_-]{1,39}",
+   "examples": ["firmware"],
+   "bad": ["-f", "a b", ".*"]
+  },
+  "<level>": {
+   "what": "Only messages at least this serious.",
+   "fixed": ["err", "warning"]
+  },
+  "<up-or-down>": {
+   "what": "On or off.",
+   "fixed": ["up", "down"]
+  },
+  "<add-or-del>": {
+   "what": "Add or remove.",
+   "fixed": ["add", "del"]
+  },
+  "<yes-or-no>": {
+   "what": "Yes or no.",
+   "fixed": ["yes", "no"]
+  },
+  "<start-verb>": {
+   "what": "Start or restart.",
+   "fixed": ["start", "restart"]
+  },
+  "<service>": {
+   "what": "A network service that may be changed. The ending .service may be added.",
+   "fixed": ["NetworkManager", "wpa_supplicant", "systemd-networkd", "systemd-resolved", "chrony"],
+   "must": ["ufw, nftables, VPN and login services are never on this list"]
+  },
+  "<look-service>": {
+   "what": "A service that may be looked at.",
+   "fixed": [
+    "NetworkManager",
+    "wpa_supplicant",
+    "systemd-networkd",
+    "systemd-resolved",
+    "chrony",
+    "NetworkManager-dispatcher",
+    "NetworkManager-wait-online",
+    "systemd-networkd-wait-online",
+    "systemd-udevd",
+    "ufw",
+    "nftables"
+   ]
+  },
+  "<module>": {
+   "what": "The driver of a network card.",
+   "regex": "[a-z0-9][a-z0-9_-]{1,39}",
+   "must": [
+    "is a module file of the running kernel (/lib/modules/<running kernel>) below kernel/drivers/net/ in ethernet, wireless, usb, wwan, phy, mdio, thunderbolt, hyperv, vmxnet3, or below updates/ if modinfo says it depends on cfg80211, mac80211, mii or usbnet",
+    "is none of wireguard, tun, tap, ovpn, ppp*, pptp, l2tp*, macsec, vxlan, geneve, vrf (tunnels and VPN)"
+   ],
+   "examples": ["e1000e", "iwlwifi", "r8169"],
+   "bad": ["-C", "../x", "e1000e opt=1"]
+  },
+  "<nm-group>": {
+   "what": "One group of settings of a connection; ip4, ip6 and dhcp4 are the values in use now.",
+   "fixed": ["connection", "ipv4", "ipv6", "802-3-ethernet", "802-11-wireless", "proxy", "ip4", "ip6", "dhcp4"]
+  },
+  "<nm-property>": {
+   "what": "A setting of a saved connection. The table gives the allowed values for each; \"\" means back to normal. Every property not in the table is refused, in any spelling or short form.",
+   "table": {
+    "connection.autoconnect": ["<yes-or-no>"],
+    "connection.autoconnect-priority": ["<priority>"],
+    "connection.interface-name": ["<lan-card>", ""],
+    "ipv4.method": ["auto", "manual"],
+    "ipv4.addresses": ["<address>", ""],
+    "ipv4.gateway": ["<gateway>", ""],
+    "ipv4.dns": ["<ip-list>", ""],
+    "ipv4.dns-search": ["<domain-or-empty>"],
+    "ipv4.routes": [""],
+    "ipv4.ignore-auto-dns": ["<yes-or-no>"],
+    "ipv4.ignore-auto-routes": ["no"],
+    "ipv4.never-default": ["no"],
+    "ipv4.route-metric": ["<metric>", "-1"],
+    "ipv6.method": ["auto", "manual", "disabled", "link-local"],
+    "ipv6.addresses": ["<address>", ""],
+    "ipv6.gateway": ["<gateway>", ""],
+    "ipv6.dns": ["<ip-list>", ""],
+    "ipv6.dns-search": ["<domain-or-empty>"],
+    "ipv6.routes": [""],
+    "ipv6.ignore-auto-dns": ["<yes-or-no>"],
+    "ipv6.ignore-auto-routes": ["no"],
+    "ipv6.never-default": ["no"],
+    "ipv6.route-metric": ["<metric>", "-1"],
+    "802-3-ethernet.mtu": ["<mtu>", "0"],
+    "802-3-ethernet.auto-negotiate": ["yes"],
+    "802-3-ethernet.mac-address": [""],
+    "802-3-ethernet.cloned-mac-address": ["", "permanent"],
+    "802-11-wireless.mtu": ["<mtu>", "0"],
+    "802-11-wireless.powersave": ["0", "2"],
+    "802-11-wireless.band": ["", "a", "bg"],
+    "802-11-wireless.bssid": [""],
+    "802-11-wireless.hidden": ["<yes-or-no>"],
+    "802-11-wireless.mac-address": [""],
+    "802-11-wireless.cloned-mac-address": ["", "permanent", "stable"],
+    "proxy.method": ["none"],
+    "proxy.pac-url": [""]
+   },
+   "must": ["the group (part before the dot) fits the connection's type"]
+  },
+  "<nm-value>": {
+   "what": "A value that the table allows for the property.",
+   "value_of": "<nm-property>"
+  },
+  "<netplan-id>": {
+   "what": "A card's entry in netplan.",
+   "regex": "(?:ethernets|wifis|bonds|bridges|vlans)\\.[A-Za-z0-9][A-Za-z0-9_-]{0,63}",
+   "must": ["the entry exists already, or it is ethernets.<wired-card> with a card that exists", "names with a dot are not supported"],
+   "examples": ["ethernets.enp3s0"],
+   "bad": ["tunnels.wg0", "ethernets.a.b"]
+  },
+  "<card-mac>": {
+   "what": "The hardware address of a card in this machine.",
+   "regex": "(?:[0-9a-f]{2}:){5}[0-9a-f]{2}",
+   "must": ["equals the permanent address of a <lan-card> of this machine"],
+   "examples": ["02:00:00:00:00:01"],
+   "bad": ["02:00:00:00:00"]
+  },
+  "<netplan-setting>": {
+   "what": "key=value in one argument (put it in quotes if it has spaces). The table gives the allowed keys and values; null removes the key.",
+   "join": "=",
+   "table": {
+    "renderer": ["networkd", "NetworkManager"],
+    "<netplan-id>.dhcp4": ["true", "false"],
+    "<netplan-id>.dhcp6": ["true", "false"],
+    "<netplan-id>.accept-ra": ["true", "false", "null"],
+    "<netplan-id>.addresses": ["[<address>]", "[<address>, <address>]", "null"],
+    "<netplan-id>.routes": ["[{to: default, via: <gateway>}]", "[{to: default, via: <gateway>, metric: <metric>}]", "null"],
+    "<netplan-id>.gateway4": ["null"],
+    "<netplan-id>.gateway6": ["null"],
+    "<netplan-id>.nameservers.addresses": ["[<ip-list>]", "null"],
+    "<netplan-id>.nameservers.search": ["[<host>]", "null"],
+    "<netplan-id>.dhcp4-overrides": ["null"],
+    "<netplan-id>.dhcp4-overrides.use-dns": ["true", "false", "null"],
+    "<netplan-id>.dhcp4-overrides.use-routes": ["true", "null"],
+    "<netplan-id>.dhcp4-overrides.route-metric": ["<metric>", "null"],
+    "<netplan-id>.dhcp-identifier": ["mac", "null"],
+    "<netplan-id>.mtu": ["<mtu>", "null"],
+    "<netplan-id>.macaddress": ["null"],
+    "<netplan-id>.match": ["null"],
+    "<netplan-id>.match.macaddress": ["<card-mac>"],
+    "<netplan-id>.match.name": ["<lan-card>"],
+    "<netplan-id>.set-name": ["null"],
+    "<netplan-id>.activation-mode": ["null"]
+   },
+   "must": [
+    "the program named by renderer is installed on this machine",
+    "the check 'netplan-valid' holds",
+    "examples and tables show the exact spacing; the filter may accept the same value with other spacing"
+   ],
+   "examples": [
+    "ethernets.enp3s0.dhcp4=true",
+    "ethernets.enp3s0.routes=[{to: default, via: 192.168.1.1}]",
+    "ethernets.enp3s0.addresses=[192.168.1.20/24]",
+    "ethernets.enp3s0.match.macaddress=02:00:00:00:00:01",
+    "renderer=networkd"
+   ],
+   "bad": ["wifis.wlp2s0.access-points=null", "ethernets.enp3s0={dhcp4: true}", "--root-dir=/x", "tunnels.wg0.mtu=1400"]
+  },
+  "<utc-time>": {
+   "what": "Date and time in UTC.",
+   "regex": "20[2-9][0-9]-(?:0[1-9]|1[0-2])-(?:0[1-9]|[12][0-9]|3[01]) (?:[01][0-9]|2[0-3]):[0-5][0-9]:[0-5][0-9]",
+   "must": ["the check 'clock-plausible' holds"],
+   "examples": ["2026-12-28 09:30:00"],
+   "bad": ["tomorrow", "2026-13-01 00:00:00", "1 day ago"]
+  },
+  "<proxy-url>": {
+   "what": "Address of a proxy: http://name-or-address:port, without user name or password.",
+   "regex": "http://(?:(?:[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?\\.){1,8}[a-z]{2,24}|(?:(?:25[0-5]|2[0-4][0-9]|1[0-9][0-9]|[1-9]?[0-9])\\.){3}(?:25[0-5]|2[0-4][0-9]|1[0-9][0-9]|[1-9]?[0-9])):[1-9][0-9]{1,4}/?",
+   "seen": true,
+   "must": ["the port is at most 65535", "name or address and port were seen in a settings file or given by the person"],
+   "examples": ["http://proxy.example.com:3128"],
+   "bad": ["http://u:p@proxy.example.com:3128", "http://proxy.example.com"]
+  },
+  "<file>": {
+   "what": "A settings file that may be shown (see 'files').",
+   "regex": "(?:/etc/netplan/[A-Za-z0-9][A-Za-z0-9._-]{0,80}\\.yaml|/etc/NetworkManager/NetworkManager\\.conf|/etc/NetworkManager/conf\\.d/[A-Za-z0-9][A-Za-z0-9._-]{0,60}\\.conf|/etc/systemd/networkd\\.conf|/etc/systemd/network/[A-Za-z0-9][A-Za-z0-9._@-]{0,60}\\.network|/etc/systemd/resolved\\.conf|/etc/systemd/resolved\\.conf\\.d/[A-Za-z0-9][A-Za-z0-9._-]{0,60}\\.conf|/etc/resolv\\.conf|/etc/hosts|/etc/nsswitch\\.conf|/etc/environment|/etc/environment\\.d/[A-Za-z0-9][A-Za-z0-9._-]{0,60}\\.conf|/etc/profile\\.d/[A-Za-z0-9][A-Za-z0-9._-]{0,60}\\.sh|/etc/apt/apt\\.conf|/etc/apt/apt\\.conf\\.d/[A-Za-z0-9][A-Za-z0-9._-]{0,60}|/etc/chrony/chrony\\.conf|/etc/chrony/conf\\.d/[A-Za-z0-9][A-Za-z0-9._-]{0,60}\\.conf|/etc/chrony/sources\\.d/[A-Za-z0-9][A-Za-z0-9._-]{0,60}\\.sources|/etc/modprobe\\.d/[A-Za-z0-9][A-Za-z0-9._-]{0,60}\\.conf)",
+   "must": ["exists; the real path after following links is on the list too (only /etc/resolv.conf may lead to /run/systemd/resolve/ or /run/NetworkManager/)"],
+   "examples": ["/etc/netplan/50-cloud-init.yaml", "/etc/hosts", "/etc/resolv.conf"],
+   "bad": ["/etc/shadow", "/etc/netplan/../shadow", "/etc/chrony/chrony.keys", "/etc/NetworkManager/system-connections/home.nmconnection"]
+  },
+  "<comment-file>": {
+   "what": "A settings file in which a line may be switched off (see 'files').",
+   "regex": "(?:/etc/netplan/[A-Za-z0-9][A-Za-z0-9._-]{0,80}\\.yaml|/etc/NetworkManager/NetworkManager\\.conf|/etc/NetworkManager/conf\\.d/[A-Za-z0-9][A-Za-z0-9._-]{0,60}\\.conf|/etc/systemd/networkd\\.conf|/etc/systemd/network/[A-Za-z0-9][A-Za-z0-9._@-]{0,60}\\.network|/etc/systemd/resolved\\.conf|/etc/systemd/resolved\\.conf\\.d/[A-Za-z0-9][A-Za-z0-9._-]{0,60}\\.conf|/etc/hosts|/etc/environment|/etc/environment\\.d/[A-Za-z0-9][A-Za-z0-9._-]{0,60}\\.conf|/etc/profile\\.d/[A-Za-z0-9][A-Za-z0-9._-]{0,60}\\.sh|/etc/apt/apt\\.conf|/etc/apt/apt\\.conf\\.d/[A-Za-z0-9][A-Za-z0-9._-]{0,60}|/etc/chrony/chrony\\.conf|/etc/chrony/conf\\.d/[A-Za-z0-9][A-Za-z0-9._-]{0,60}\\.conf|/etc/chrony/sources\\.d/[A-Za-z0-9][A-Za-z0-9._-]{0,60}\\.sources|/etc/modprobe\\.d/[A-Za-z0-9][A-Za-z0-9._-]{0,60}\\.conf)",
+   "must": ["is a <file>"],
+   "examples": ["/etc/hosts", "/etc/environment"],
+   "bad": ["/etc/resolv.conf", "/etc/ufw/ufw.conf"]
+  },
+  "<restore-file>": {
+   "what": "A settings file whose shipped version is known. Packaged versions of resolved.conf, networkd.conf, NetworkManager.conf and default-wifi-powersave-on.conf must be saved when the helper is installed; their MD5 sums are in 'dpkg-query -W -f=${Conffiles}'.",
+   "fixed": [
+    "/etc/resolv.conf",
+    "/etc/nsswitch.conf",
+    "/etc/systemd/resolved.conf",
+    "/etc/systemd/networkd.conf",
+    "/etc/NetworkManager/NetworkManager.conf",
+    "/etc/NetworkManager/conf.d/default-wifi-powersave-on.conf",
+    "/etc/chrony/chrony.conf",
+    "/etc/chrony/sources.d/ubuntu-ntp-pools.sources"
+   ],
+   "sources": {
+    "/etc/resolv.conf": "The link to ../run/systemd/resolve/stub-resolv.conf, as Ubuntu sets it up.",
+    "/etc/nsswitch.conf": "Only the line starting with hosts: is put back: 'files mdns4_minimal [NOTFOUND=return] dns' if the package libnss-mdns is installed, else 'files dns' (/usr/share/libc-bin/nsswitch.conf). Login lines are not touched.",
+    "/etc/systemd/resolved.conf": "Packaged version.",
+    "/etc/systemd/networkd.conf": "Packaged version.",
+    "/etc/NetworkManager/NetworkManager.conf": "Packaged version.",
+    "/etc/NetworkManager/conf.d/default-wifi-powersave-on.conf": "Packaged version.",
+    "/etc/chrony/chrony.conf": "Copy of /usr/share/chrony/chrony.conf.",
+    "/etc/chrony/sources.d/ubuntu-ntp-pools.sources": "Copy of /usr/share/chrony/ubuntu-ntp-pools.sources."
+   }
+  },
+  "<set-file>": {
+   "what": "A settings file with keys that may be set. The table gives file, key and allowed values.",
+   "table": {
+    "/etc/systemd/resolved.conf": {
+     "DNS": ["<ip-list>", ""],
+     "FallbackDNS": ["<ip-list>", ""],
+     "Domains": ["<domain-or-empty>"],
+     "DNSStubListener": ["yes"]
+    },
+    "/etc/NetworkManager/NetworkManager.conf": {
+     "main.dns": ["default", "systemd-resolved"],
+     "ifupdown.managed": ["true", "false"]
+    },
+    "/etc/NetworkManager/conf.d/default-wifi-powersave-on.conf": {
+     "connection.wifi.powersave": ["2", "3"]
+    },
+    "/etc/environment": {
+     "http_proxy": ["<proxy-url>"],
+     "https_proxy": ["<proxy-url>"],
+     "HTTP_PROXY": ["<proxy-url>"],
+     "HTTPS_PROXY": ["<proxy-url>"],
+     "no_proxy": ["localhost,127.0.0.1,::1"],
+     "NO_PROXY": ["localhost,127.0.0.1,::1"]
+    }
+   }
+  },
+  "<set-key>": {
+   "what": "A key that the table allows for the file. For NetworkManager files the part before the first dot is the section.",
+   "key_of": "<set-file>"
+  },
+  "<set-value>": {
+   "what": "A value that the table allows for the key.",
+   "value_of": "<set-key>"
+  }
+ },
+ "defaults": [
+  {
+   "value": "1.1.1.1",
+   "types": ["<ip>", "<dns-ip>", "<ip-list>"],
+   "why": "Public name server of Cloudflare; Ubuntu's own /etc/systemd/resolved.conf names it as an example. Fixed for years, answers ping, holds no secrets of this machine. Use it to test, or when the network's own server fails."
+  },
+  {
+   "value": "8.8.8.8",
+   "types": ["<ip>", "<dns-ip>", "<ip-list>"],
+   "why": "Public name server of Google; Ubuntu's own /etc/systemd/resolved.conf names it as an example. Fixed for years, answers ping, holds no secrets of this machine. Use it to test, or when the network's own server fails."
+  },
+  {
+   "value": "9.9.9.9",
+   "types": ["<ip>", "<dns-ip>", "<ip-list>"],
+   "why": "Public name server of Quad9; Ubuntu's own /etc/systemd/resolved.conf names it as an example. Fixed for years, answers ping, holds no secrets of this machine. Use it to test, or when the network's own server fails."
+  },
+  {
+   "value": "2606:4700:4700::1111",
+   "types": ["<ip>", "<dns-ip>", "<ip-list>"],
+   "why": "The same service of Cloudflare over IPv6, also named in Ubuntu's resolved.conf."
+  },
+  {
+   "value": "2001:4860:4860::8888",
+   "types": ["<ip>", "<dns-ip>", "<ip-list>"],
+   "why": "The same service of Google over IPv6, also named in Ubuntu's resolved.conf."
+  },
+  {
+   "value": "2620:fe::fe",
+   "types": ["<ip>", "<dns-ip>", "<ip-list>"],
+   "why": "The same service of Quad9 over IPv6, also named in Ubuntu's resolved.conf."
+  },
+  {
+   "value": "the first and the last usable address of a network that a card is connected to",
+   "types": ["<ip>", "<gateway>"],
+   "why": "Routers are commonly given one of these two; the address is on the local network anyway, and a wrong guess is taken back."
+  },
+  {
+   "value": "connectivity-check.ubuntu.com",
+   "types": ["<host>", "<target>", "<url>"],
+   "why": "Ubuntu's own test address; NetworkManager on Ubuntu uses it over plain http to notice login pages."
+  },
+  {
+   "value": "ubuntu.com",
+   "types": ["<host>", "<target>", "<url>"],
+   "why": "Ubuntu's web site; tests https and certificates."
+  },
+  {
+   "value": "archive.ubuntu.com",
+   "types": ["<host>", "<target>", "<url>"],
+   "why": "Ubuntu's package server; what updates need."
+  },
+  {
+   "value": "ntp.ubuntu.com",
+   "types": ["<host>", "<target>", "<url>"],
+   "why": "Ubuntu's time server name."
+  },
+  {
+   "value": "one.one.one.one",
+   "types": ["<host>", "<target>", "<url>"],
+   "why": "Name of 1.1.1.1; name lookup and address can be compared."
+  },
+  {
+   "value": "dns.google",
+   "types": ["<host>", "<target>", "<url>"],
+   "why": "Name of 8.8.8.8; a second, independent operator."
+  }
+ ],
+ "commands": [
+  {
+   "id": "see-link",
+   "kind": "look",
+   "command": "ip (look)",
+   "pattern": ["ip", "-s", "link", "show"],
+   "optional_parts": [
+    {
+     "after": 4,
+     "tokens": ["<card>"]
+    }
+   ],
+   "helps_with": "Shows every network card: on or off, cable signal, packet size limit, error counts.",
+   "undo": "Nothing to save: it changes nothing.",
+   "risk": "None: only the show form is possible.",
+   "source": "https://man7.org/linux/man-pages/man8/ip-link.8.html",
+   "example": "ip -s link show enp3s0"
+  },
+  {
+   "id": "see-address",
+   "kind": "look",
+   "command": "ip (look)",
+   "pattern": ["ip", "addr", "show"],
+   "optional_parts": [
+    {
+     "after": 3,
+     "tokens": ["<card>"]
+    }
+   ],
+   "helps_with": "Shows which addresses each card has.",
+   "undo": "Nothing to save: it changes nothing.",
+   "risk": "None: only the show form is possible.",
+   "source": "https://man7.org/linux/man-pages/man8/ip-address.8.html",
+   "example": "ip addr show"
+  },
+  {
+   "id": "see-routes",
+   "kind": "look",
+   "command": "ip (look)",
+   "pattern": ["ip", "route", "show"],
+   "optional_parts": [
+    {
+     "after": 1,
+     "tokens": ["-6"]
+    }
+   ],
+   "helps_with": "Shows the routes, including the default route to the internet (add -6 for IPv6).",
+   "undo": "Nothing to save: it changes nothing.",
+   "risk": "None: only the show form is possible.",
+   "source": "https://man7.org/linux/man-pages/man8/ip-route.8.html",
+   "example": "ip -6 route show"
+  },
+  {
+   "id": "see-route-to",
+   "kind": "look",
+   "command": "ip (look)",
+   "pattern": ["ip", "route", "get", "<ip>"],
+   "helps_with": "Shows which card and gateway would really be used for one address.",
+   "undo": "Nothing to save: it changes nothing.",
+   "risk": "None: the kernel only answers a question.",
+   "source": "https://man7.org/linux/man-pages/man8/ip-route.8.html",
+   "example": "ip route get 1.1.1.1"
+  },
+  {
+   "id": "see-neighbours",
+   "kind": "look",
+   "command": "ip (look)",
+   "pattern": ["ip", "neigh", "show"],
+   "helps_with": "Shows whether the gateway and other machines on the local network answer.",
+   "undo": "Nothing to save: it changes nothing.",
+   "risk": "None: only the show form is possible.",
+   "source": "https://man7.org/linux/man-pages/man8/ip-neighbour.8.html",
+   "example": "ip neigh show"
+  },
+  {
+   "id": "nm-overview",
+   "kind": "look",
+   "command": "nmcli (look)",
+   "pattern": ["nmcli", "general", "status"],
+   "helps_with": "Laptop: shows NetworkManager's overall state and whether Wi-Fi is switched on.",
+   "undo": "Nothing to save: it changes nothing.",
+   "risk": "None.",
+   "source": "https://networkmanager.dev/docs/api/latest/nmcli.html",
+   "example": "nmcli general status"
+  },
+  {
+   "id": "nm-cards",
+   "kind": "look",
+   "command": "nmcli (look)",
+   "pattern": ["nmcli", "device", "status"],
+   "helps_with": "Laptop: shows each card, its state and the connection it uses.",
+   "undo": "Nothing to save: it changes nothing.",
+   "risk": "None.",
+   "source": "https://networkmanager.dev/docs/api/latest/nmcli.html",
+   "example": "nmcli device status"
+  },
+  {
+   "id": "nm-connections",
+   "kind": "look",
+   "command": "nmcli (look)",
+   "pattern": ["nmcli", "connection", "show"],
+   "helps_with": "Laptop: lists the saved connections.",
+   "undo": "Nothing to save: it changes nothing.",
+   "risk": "None: names of saved networks are shown, never their passwords.",
+   "source": "https://networkmanager.dev/docs/api/latest/nmcli.html",
+   "example": "nmcli connection show"
+  },
+  {
+   "id": "nm-connection",
+   "kind": "look",
+   "command": "nmcli (look)",
+   "pattern": ["nmcli", "connection", "show", "<conn>"],
+   "optional_parts": [
+    {
+     "after": 1,
+     "tokens": ["-f", "<nm-group>"]
+    }
+   ],
+   "helps_with": "Laptop: shows all settings of one saved connection; -f shows one group only.",
+   "undo": "Nothing to save: it changes nothing.",
+   "risk": "Passwords stay hidden because --show-secrets cannot be written; the filter blanks secrets a second time.",
+   "source": "https://networkmanager.dev/docs/api/latest/nm-settings-nmcli.html",
+   "example": "nmcli -f ipv4 connection show \"Wired connection 1\""
+  },
+  {
+   "id": "nm-wifi-list",
+   "kind": "look",
+   "command": "nmcli (look)",
+   "pattern": ["nmcli", "device", "wifi", "list", "--rescan", "no"],
+   "helps_with": "Laptop: lists the Wi-Fi networks heard so far, with signal strength.",
+   "undo": "Nothing to save: it changes nothing.",
+   "risk": "Network names are written by strangers, so they never count as values seen on this machine.",
+   "source": "https://networkmanager.dev/docs/api/latest/nmcli.html",
+   "example": "nmcli device wifi list --rescan no"
+  },
+  {
+   "id": "networkd-cards",
+   "kind": "look",
+   "command": "networkctl (look)",
+   "pattern": ["networkctl", "list"],
+   "helps_with": "Server: shows each card and whether systemd-networkd has set it up.",
+   "undo": "Nothing to save: it changes nothing.",
+   "risk": "None.",
+   "source": "https://www.freedesktop.org/software/systemd/man/latest/networkctl.html",
+   "example": "networkctl list"
+  },
+  {
+   "id": "networkd-card",
+   "kind": "look",
+   "command": "networkctl (look)",
+   "pattern": ["networkctl", "status", "<card>"],
+   "helps_with": "Server: shows one card in detail: driver, speed, settings file, addresses, gateway, name servers, last messages.",
+   "undo": "Nothing to save: it changes nothing.",
+   "risk": "None: a pager never opens because the output is not a terminal.",
+   "source": "https://www.freedesktop.org/software/systemd/man/latest/networkctl.html",
+   "example": "networkctl status enp3s0"
+  },
+  {
+   "id": "dns-status",
+   "kind": "look",
+   "command": "resolvectl (look)",
+   "pattern": ["resolvectl", "status"],
+   "optional_parts": [
+    {
+     "after": 2,
+     "tokens": ["<card>"]
+    }
+   ],
+   "helps_with": "Shows which name servers are used, for each card.",
+   "undo": "Nothing to save: it changes nothing.",
+   "risk": "None: only the status form is possible.",
+   "source": "https://www.freedesktop.org/software/systemd/man/latest/resolvectl.html",
+   "example": "resolvectl status"
+  },
+  {
+   "id": "dns-test",
+   "kind": "look",
+   "command": "resolvectl (look)",
+   "pattern": ["resolvectl", "query", "<host>"],
+   "helps_with": "Tests whether a name can be looked up the way programs do it.",
+   "undo": "Nothing to save: it changes nothing.",
+   "risk": "Sends one ordinary name lookup; the names come from a short list, so no private data can be sent out in them.",
+   "source": "https://www.freedesktop.org/software/systemd/man/latest/resolvectl.html",
+   "example": "resolvectl query ubuntu.com"
+  },
+  {
+   "id": "test-ping",
+   "kind": "look",
+   "command": "test the path (look)",
+   "pattern": ["ping", "-c", "<count>", "<target>"],
+   "optional_parts": [
+    {
+     "after": 3,
+     "tokens": ["-I", "<card>"]
+    },
+    {
+     "after": 3,
+     "tokens": ["-W", "<seconds>"]
+    },
+    {
+     "after": 3,
+     "tokens": ["-M", "do", "-s", "<bytes>"]
+    }
+   ],
+   "helps_with": "Tests whether a machine answers; -I picks the card, -M do -s tests how large a packet gets through.",
+   "undo": "Nothing to save: it changes nothing.",
+   "risk": "Sends at most 10 small packets; flood mode cannot be written.",
+   "source": "https://man7.org/linux/man-pages/man8/ping.8.html",
+   "example": "ping -c 3 1.1.1.1"
+  },
+  {
+   "id": "test-dns-server",
+   "kind": "look",
+   "command": "test the path (look)",
+   "pattern": ["dig", "@<ip>", "<host>"],
+   "helps_with": "Asks one name server directly, without the machine's own lookup service.",
+   "undo": "Nothing to save: it changes nothing.",
+   "risk": "Sends one name lookup; names and servers come from short lists.",
+   "source": "https://manpages.debian.org/stable/bind9-dnsutils/dig.1.en.html",
+   "example": "dig @1.1.1.1 ubuntu.com"
+  },
+  {
+   "id": "test-web",
+   "kind": "look",
+   "command": "test the path (look)",
+   "pattern": ["curl", "-I", "<url>"],
+   "optional_parts": [
+    {
+     "after": 2,
+     "tokens": ["-v"]
+    },
+    {
+     "after": 2,
+     "tokens": ["--noproxy", "*"]
+    },
+    {
+     "after": 2,
+     "tokens": ["--max-time", "<seconds>"]
+    }
+   ],
+   "helps_with": "Tests a web address: proxy, certificate, clock and login pages show up here; --noproxy '*' skips the proxy, -v tells more.",
+   "undo": "Nothing to save: it changes nothing.",
+   "risk": "Fetches headers only from a short list of addresses; it cannot save a file, send data, follow a login page or skip the certificate check.",
+   "source": "https://curl.se/docs/manpage.html",
+   "example": "curl -I https://ubuntu.com/"
+  },
+  {
+   "id": "service-status",
+   "kind": "look",
+   "command": "services and logs (look)",
+   "pattern": ["systemctl", "status", "<look-service>"],
+   "helps_with": "Shows whether a service runs, starts at boot or is blocked, and its last messages.",
+   "undo": "Nothing to save: it changes nothing.",
+   "risk": "None: a pager never opens because the output is not a terminal.",
+   "source": "https://www.freedesktop.org/software/systemd/man/latest/systemctl.html",
+   "example": "systemctl status NetworkManager"
+  },
+  {
+   "id": "services-failed",
+   "kind": "look",
+   "command": "services and logs (look)",
+   "pattern": ["systemctl", "--failed"],
+   "helps_with": "Lists all services that have failed.",
+   "undo": "Nothing to save: it changes nothing.",
+   "risk": "None.",
+   "source": "https://www.freedesktop.org/software/systemd/man/latest/systemctl.html",
+   "example": "systemctl --failed"
+  },
+  {
+   "id": "log-service",
+   "kind": "look",
+   "command": "services and logs (look)",
+   "pattern": ["journalctl", "-b", "-u", "<look-service>", "-n", "<lines>"],
+   "optional_parts": [
+    {
+     "after": 4,
+     "tokens": ["-p", "<level>"]
+    },
+    {
+     "after": 4,
+     "tokens": ["-g", "<word>"]
+    }
+   ],
+   "helps_with": "Shows the last messages of one network service since start-up.",
+   "undo": "Nothing to save: it changes nothing.",
+   "risk": "Only fixed network services can be read, never other programs' logs.",
+   "source": "https://www.freedesktop.org/software/systemd/man/latest/journalctl.html",
+   "example": "journalctl -b -u systemd-networkd -n 50"
+  },
+  {
+   "id": "log-kernel",
+   "kind": "look",
+   "command": "services and logs (look)",
+   "pattern": ["journalctl", "-b", "-k", "-n", "<lines>"],
+   "optional_parts": [
+    {
+     "after": 3,
+     "tokens": ["-p", "<level>"]
+    },
+    {
+     "after": 3,
+     "tokens": ["-g", "<word>"]
+    }
+   ],
+   "helps_with": "Shows the kernel's last messages: drivers, firmware, cable; -g keeps only lines with one word.",
+   "undo": "Nothing to save: it changes nothing.",
+   "risk": "None: kernel messages only.",
+   "source": "https://www.freedesktop.org/software/systemd/man/latest/journalctl.html",
+   "example": "journalctl -b -k -g firmware -n 50"
+  },
+  {
+   "id": "clock-status",
+   "kind": "look",
+   "command": "clock (look)",
+   "pattern": ["timedatectl", "status"],
+   "helps_with": "Shows date, time and whether the clock is set over the network.",
+   "undo": "Nothing to save: it changes nothing.",
+   "risk": "None: only the status form is possible.",
+   "source": "https://www.freedesktop.org/software/systemd/man/latest/timedatectl.html",
+   "example": "timedatectl status"
+  },
+  {
+   "id": "clock-sources",
+   "kind": "look",
+   "command": "clock (look)",
+   "pattern": ["chronyc", "-n", "sources"],
+   "helps_with": "Shows the time servers and whether they answer.",
+   "undo": "Nothing to save: it changes nothing.",
+   "risk": "None.",
+   "source": "https://chrony-project.org/doc/4.8/chronyc.html",
+   "example": "chronyc -n sources"
+  },
+  {
+   "id": "clock-offset",
+   "kind": "look",
+   "command": "clock (look)",
+   "pattern": ["chronyc", "-n", "tracking"],
+   "helps_with": "Shows how far the clock is off.",
+   "undo": "Nothing to save: it changes nothing.",
+   "risk": "None.",
+   "source": "https://chrony-project.org/doc/4.8/chronyc.html",
+   "example": "chronyc -n tracking"
+  },
+  {
+   "id": "see-port",
+   "kind": "look",
+   "command": "driver and radio (look)",
+   "pattern": ["ethtool", "<card>"],
+   "helps_with": "Shows a wired card's speed, duplex and whether it feels a cable.",
+   "undo": "Nothing to save: it changes nothing.",
+   "risk": "None: without an option ethtool only shows.",
+   "source": "https://man7.org/linux/man-pages/man8/ethtool.8.html",
+   "example": "ethtool enp3s0"
+  },
+  {
+   "id": "see-drivers",
+   "kind": "look",
+   "command": "driver and radio (look)",
+   "pattern": ["lsmod"],
+   "helps_with": "Lists the loaded drivers.",
+   "undo": "Nothing to save: it changes nothing.",
+   "risk": "None.",
+   "source": "https://man7.org/linux/man-pages/man8/lsmod.8.html",
+   "example": "lsmod"
+  },
+  {
+   "id": "see-radio",
+   "kind": "look",
+   "command": "driver and radio (look)",
+   "pattern": ["rfkill", "list"],
+   "helps_with": "Shows whether Wi-Fi is blocked by software (repairable) or by a hardware switch (ask the person).",
+   "undo": "Nothing to save: it changes nothing.",
+   "risk": "None.",
+   "source": "https://man7.org/linux/man-pages/man8/rfkill.8.html",
+   "example": "rfkill list"
+  },
+  {
+   "id": "firewall-ufw",
+   "kind": "look",
+   "command": "firewall (look only)",
+   "pattern": ["ufw", "status", "verbose"],
+   "helps_with": "Shows Ubuntu's firewall rules, so that the right question can be put to the person.",
+   "undo": "Nothing to save: it changes nothing.",
+   "risk": "None: nothing on this list can change a firewall.",
+   "source": "https://manpages.ubuntu.com/manpages/resolute/man8/ufw.8.html",
+   "example": "ufw status verbose"
+  },
+  {
+   "id": "firewall-all",
+   "kind": "look",
+   "command": "firewall (look only)",
+   "pattern": ["nft", "list", "ruleset"],
+   "helps_with": "Shows every packet filter rule in force (long).",
+   "undo": "Nothing to save: it changes nothing.",
+   "risk": "None: nothing on this list can change a firewall.",
+   "source": "https://manpages.debian.org/stable/nftables/nft.8.en.html",
+   "example": "nft list ruleset"
+  },
+  {
+   "id": "files-list",
+   "kind": "look",
+   "command": "show-file (helper)",
+   "pattern": ["show-file"],
+   "helps_with": "Lists the settings files that exist, and marks those that differ from the packaged version.",
+   "undo": "Nothing to save: it changes nothing.",
+   "risk": "Shows names of listed files only.",
+   "source": "https://netplan.readthedocs.io/en/stable/netplan-yaml/",
+   "example": "show-file"
+  },
+  {
+   "id": "file-show",
+   "kind": "look",
+   "command": "show-file (helper)",
+   "pattern": ["show-file", "<file>"],
+   "helps_with": "Shows one settings file with line numbers.",
+   "undo": "Nothing to save: it changes nothing.",
+   "risk": "Only files on the fixed list can be read, and the filter blanks passwords and keys.",
+   "source": "https://netplan.readthedocs.io/en/stable/netplan-yaml/",
+   "example": "show-file /etc/systemd/resolved.conf"
+  },
+  {
+   "id": "link-up-down",
+   "kind": "repair",
+   "command": "ip (live)",
+   "pattern": ["ip", "link", "set", "<lan-card>", "<up-or-down>"],
+   "checks": ["no-vpn-up"],
+   "helps_with": "Switches a card on, or off and on again.",
+   "undo": "live.link, live.addr and live.route of this card (going down drops its IPv6 addresses and routes).",
+   "risk": "Down cuts this card's connection until it is up again.",
+   "source": "https://man7.org/linux/man-pages/man8/ip-link.8.html",
+   "example": "ip link set enp3s0 up"
+  },
+  {
+   "id": "link-mtu",
+   "kind": "repair",
+   "command": "ip (live)",
+   "pattern": ["ip", "link", "set", "<lan-card>", "mtu", "<mtu>"],
+   "helps_with": "Sets a card's packet size limit until the next start.",
+   "undo": "live.link: the old MTU.",
+   "risk": "A wrong size makes large transfers slow or stall until it is set back.",
+   "source": "https://man7.org/linux/man-pages/man8/ip-link.8.html",
+   "example": "ip link set enp3s0 mtu 1500"
+  },
+  {
+   "id": "address",
+   "kind": "repair",
+   "command": "ip (live)",
+   "pattern": ["ip", "addr", "<add-or-del>", "<address>", "dev", "<lan-card>"],
+   "checks": ["no-vpn-up"],
+   "helps_with": "Adds or removes an address on a card until the next start.",
+   "undo": "live.addr and live.route of this card.",
+   "risk": "A wrong address can clash with another machine or drop routes until it is taken back.",
+   "source": "https://man7.org/linux/man-pages/man8/ip-address.8.html",
+   "example": "ip addr add 192.168.1.20/24 dev enp3s0"
+  },
+  {
+   "id": "route-set",
+   "kind": "repair",
+   "command": "ip (live)",
+   "pattern": ["ip", "route", "replace", "<net>", "via", "<gateway>", "dev", "<lan-card>"],
+   "optional_parts": [
+    {
+     "after": 1,
+     "tokens": ["-6"]
+    },
+    {
+     "after": 8,
+     "tokens": ["metric", "<metric>"]
+    }
+   ],
+   "checks": ["no-vpn-up", "same-family"],
+   "helps_with": "Sets a route, for example the default route, until the next start (add -6 for IPv6).",
+   "undo": "live.route: the routes for this destination, both address families.",
+   "risk": "Traffic takes a wrong way on the local network until it is taken back.",
+   "source": "https://man7.org/linux/man-pages/man8/ip-route.8.html",
+   "example": "ip route replace default via 192.168.1.1 dev enp3s0"
+  },
+  {
+   "id": "route-del",
+   "kind": "repair",
+   "command": "ip (live)",
+   "pattern": ["ip", "route", "del", "<net>", "dev", "<lan-card>"],
+   "optional_parts": [
+    {
+     "after": 1,
+     "tokens": ["-6"]
+    },
+    {
+     "after": 4,
+     "tokens": ["via", "<ip>"]
+    },
+    {
+     "after": 6,
+     "tokens": ["metric", "<metric>"]
+    }
+   ],
+   "checks": ["no-vpn-up", "same-family"],
+   "helps_with": "Removes a wrong or doubled route until the next start.",
+   "undo": "live.route: the full text of the removed route.",
+   "risk": "The destination may be unreachable until the route is put back.",
+   "source": "https://man7.org/linux/man-pages/man8/ip-route.8.html",
+   "example": "ip route del default via 192.168.1.9 dev enp3s0"
+  },
+  {
+   "id": "neighbour-forget",
+   "kind": "repair",
+   "command": "ip (live)",
+   "pattern": ["ip", "neigh", "del", "<ip>", "dev", "<lan-card>"],
+   "helps_with": "Forgets a wrong remembered hardware address, so that it is asked for again.",
+   "undo": "live.neigh: the removed entry.",
+   "risk": "None lasting: the entry is learnt again.",
+   "source": "https://man7.org/linux/man-pages/man8/ip-neighbour.8.html",
+   "example": "ip neigh del 192.168.1.1 dev enp3s0"
+  },
+  {
+   "id": "nm-wifi-on",
+   "kind": "repair",
+   "command": "nmcli (laptop)",
+   "pattern": ["nmcli", "radio", "wifi", "on"],
+   "helps_with": "Switches Wi-Fi on.",
+   "undo": "live.radio.",
+   "risk": "The machine may join a saved Wi-Fi network by itself.",
+   "source": "https://networkmanager.dev/docs/api/latest/nmcli.html",
+   "example": "nmcli radio wifi on"
+  },
+  {
+   "id": "nm-networking-on",
+   "kind": "repair",
+   "command": "nmcli (laptop)",
+   "pattern": ["nmcli", "networking", "on"],
+   "helps_with": "Switches NetworkManager's networking on again.",
+   "undo": "live.nm: networking on or off.",
+   "risk": "Saved connections may start by themselves.",
+   "source": "https://networkmanager.dev/docs/api/latest/nmcli.html",
+   "example": "nmcli networking on"
+  },
+  {
+   "id": "nm-manage",
+   "kind": "repair",
+   "command": "nmcli (laptop)",
+   "pattern": ["nmcli", "device", "set", "<lan-card>", "managed", "yes"],
+   "checks": ["no-vpn-up"],
+   "helps_with": "Lets NetworkManager look after a card it ignores, until the next start.",
+   "undo": "live.nm: the card's managed state.",
+   "risk": "A card that someone set up by hand is taken over.",
+   "source": "https://networkmanager.dev/docs/api/latest/nmcli.html",
+   "example": "nmcli device set enp3s0 managed yes"
+  },
+  {
+   "id": "nm-rescan",
+   "kind": "repair",
+   "command": "nmcli (laptop)",
+   "pattern": ["nmcli", "device", "wifi", "rescan"],
+   "helps_with": "Listens again for Wi-Fi networks; then use the list command.",
+   "undo": "Nothing to save.",
+   "risk": "None: Wi-Fi pauses for a moment.",
+   "source": "https://networkmanager.dev/docs/api/latest/nmcli.html",
+   "example": "nmcli device wifi rescan"
+  },
+  {
+   "id": "nm-connect-wired",
+   "kind": "repair",
+   "command": "nmcli (laptop)",
+   "pattern": ["nmcli", "device", "connect", "<wired-card>"],
+   "checks": ["no-vpn-up"],
+   "helps_with": "Connects a wired card, with a fresh automatic connection if none is saved.",
+   "undo": "files.nm and the list of connections: a profile created by this command is removed again.",
+   "risk": "May create one new wired profile with automatic settings.",
+   "source": "https://networkmanager.dev/docs/api/latest/nmcli.html",
+   "example": "nmcli device connect enp3s0"
+  },
+  {
+   "id": "nm-up",
+   "kind": "repair",
+   "command": "nmcli (laptop)",
+   "pattern": ["nmcli", "connection", "up", "<conn>"],
+   "optional_parts": [
+    {
+     "after": 4,
+     "tokens": ["ifname", "<lan-card>"]
+    }
+   ],
+   "checks": ["no-vpn-up"],
+   "helps_with": "Starts a saved connection, or restarts it so that changed settings count.",
+   "undo": "live.nm: which connection was active on which card.",
+   "risk": "The card leaves its present connection; no password can be given or asked.",
+   "source": "https://networkmanager.dev/docs/api/latest/nmcli.html",
+   "example": "nmcli connection up \"Wired connection 1\""
+  },
+  {
+   "id": "nm-modify",
+   "kind": "repair",
+   "command": "nmcli (laptop)",
+   "pattern": ["nmcli", "connection", "modify", "<conn>", "<nm-property>", "<nm-value>"],
+   "helps_with": "Changes one setting of a saved connection; counts after nmcli connection up.",
+   "undo": "files.nm: the profile's file as it was, loaded again.",
+   "risk": "A wrong value stops this one connection until it is taken back; security, password, VPN and firewall-zone settings are not on the table.",
+   "source": "https://networkmanager.dev/docs/api/latest/nm-settings-nmcli.html",
+   "example": "nmcli connection modify \"Wired connection 1\" ipv4.method auto"
+  },
+  {
+   "id": "netplan-set",
+   "kind": "repair",
+   "command": "netplan (server)",
+   "pattern": ["netplan", "set", "<netplan-setting>"],
+   "checks": ["netplan-valid"],
+   "helps_with": "Changes one network setting in /etc/netplan; counts after netplan apply.",
+   "undo": "files.netplan: all files in /etc/netplan as they were.",
+   "risk": "Rewrites the file without its comments; lists grow instead of being replaced, so set a list to null first.",
+   "source": "https://netplan.readthedocs.io/en/stable/netplan-set/",
+   "example": "netplan set ethernets.enp3s0.dhcp4=true"
+  },
+  {
+   "id": "netplan-apply",
+   "kind": "repair",
+   "command": "netplan (server)",
+   "pattern": ["netplan", "apply"],
+   "checks": ["no-vpn-up", "netplan-valid"],
+   "helps_with": "Puts the settings in /etc/netplan into force.",
+   "undo": "files.netplan as they were, then netplan apply; live.addr, live.route, live.dns.",
+   "risk": "All cards may lose their connection for some seconds.",
+   "source": "https://netplan.readthedocs.io/en/stable/netplan-apply/",
+   "example": "netplan apply"
+  },
+  {
+   "id": "networkd-renew",
+   "kind": "repair",
+   "command": "networkctl (server)",
+   "pattern": ["networkctl", "renew", "<lan-card>"],
+   "helps_with": "Asks the network again for an address (DHCP).",
+   "undo": "live.addr, live.route, live.dns of this card.",
+   "risk": "The address may change.",
+   "source": "https://www.freedesktop.org/software/systemd/man/latest/networkctl.html",
+   "example": "networkctl renew enp3s0"
+  },
+  {
+   "id": "networkd-reconfigure",
+   "kind": "repair",
+   "command": "networkctl (server)",
+   "pattern": ["networkctl", "reconfigure", "<lan-card>"],
+   "checks": ["no-vpn-up"],
+   "helps_with": "Sets one card up again from its settings files.",
+   "undo": "live.addr, live.route, live.dns of this card.",
+   "risk": "Hand-made addresses and routes on this card are dropped.",
+   "source": "https://www.freedesktop.org/software/systemd/man/latest/networkctl.html",
+   "example": "networkctl reconfigure enp3s0"
+  },
+  {
+   "id": "networkd-reload",
+   "kind": "repair",
+   "command": "networkctl (server)",
+   "pattern": ["networkctl", "reload"],
+   "checks": ["no-vpn-up"],
+   "helps_with": "Reads changed files in /etc/systemd/network again.",
+   "undo": "files.networkd as they were, loaded again; live.addr, live.route.",
+   "risk": "Cards whose file changed are set up again.",
+   "source": "https://www.freedesktop.org/software/systemd/man/latest/networkctl.html",
+   "example": "networkctl reload"
+  },
+  {
+   "id": "dns-set",
+   "kind": "repair",
+   "command": "resolvectl (names)",
+   "pattern": ["resolvectl", "dns", "<lan-card>", "<dns-ip>"],
+   "optional_parts": [
+    {
+     "after": 4,
+     "tokens": ["<dns-ip>"]
+    }
+   ],
+   "checks": ["no-vpn-up"],
+   "helps_with": "Sets a card's name servers until its next connection.",
+   "undo": "live.dns: the card's old server list.",
+   "risk": "Names are asked at another server; the network's own names may be unknown there.",
+   "source": "https://www.freedesktop.org/software/systemd/man/latest/resolvectl.html",
+   "example": "resolvectl dns enp3s0 1.1.1.1 9.9.9.9"
+  },
+  {
+   "id": "dns-domain",
+   "kind": "repair",
+   "command": "resolvectl (names)",
+   "pattern": ["resolvectl", "domain", "<lan-card>", "<domain-or-empty>"],
+   "checks": ["no-vpn-up"],
+   "helps_with": "Sets or clears (\"\") a card's search domain until its next connection.",
+   "undo": "live.dns: the card's old domain list.",
+   "risk": "Short names may be completed wrongly until it is taken back.",
+   "source": "https://www.freedesktop.org/software/systemd/man/latest/resolvectl.html",
+   "example": "resolvectl domain enp3s0 \"\""
+  },
+  {
+   "id": "dns-default",
+   "kind": "repair",
+   "command": "resolvectl (names)",
+   "pattern": ["resolvectl", "default-route", "<lan-card>", "<yes-or-no>"],
+   "checks": ["no-vpn-up"],
+   "helps_with": "Says whether a card's name servers are used for all names.",
+   "undo": "live.dns: the card's old default-route flag.",
+   "risk": "Names may go unanswered until it is taken back.",
+   "source": "https://www.freedesktop.org/software/systemd/man/latest/resolvectl.html",
+   "example": "resolvectl default-route enp3s0 yes"
+  },
+  {
+   "id": "dns-flush",
+   "kind": "repair",
+   "command": "resolvectl (names)",
+   "pattern": ["resolvectl", "flush-caches"],
+   "helps_with": "Forgets remembered name lookups, right after a repair.",
+   "undo": "Nothing to save: the memory fills again by itself.",
+   "risk": "None.",
+   "source": "https://www.freedesktop.org/software/systemd/man/latest/resolvectl.html",
+   "example": "resolvectl flush-caches"
+  },
+  {
+   "id": "service-start",
+   "kind": "repair",
+   "command": "systemctl (services)",
+   "pattern": ["systemctl", "<start-verb>", "<service>"],
+   "checks": ["no-vpn-up"],
+   "helps_with": "Starts or restarts a network service, also to make a changed settings file count.",
+   "undo": "live.services: running or not; live.addr, live.route, live.dns.",
+   "risk": "The network may pause for some seconds.",
+   "source": "https://www.freedesktop.org/software/systemd/man/latest/systemctl.html",
+   "example": "systemctl restart systemd-resolved"
+  },
+  {
+   "id": "service-enable",
+   "kind": "repair",
+   "command": "systemctl (services)",
+   "pattern": ["systemctl", "enable", "<service>"],
+   "optional_parts": [
+    {
+     "after": 2,
+     "tokens": ["--now"]
+    }
+   ],
+   "checks": ["no-vpn-up"],
+   "helps_with": "Makes a network service start at every boot (--now starts it too).",
+   "undo": "live.services: enabled or not, running or not.",
+   "risk": "A service that somebody switched off on purpose runs again.",
+   "source": "https://www.freedesktop.org/software/systemd/man/latest/systemctl.html",
+   "example": "systemctl enable --now chrony"
+  },
+  {
+   "id": "service-unmask",
+   "kind": "repair",
+   "command": "systemctl (services)",
+   "pattern": ["systemctl", "unmask", "<service>"],
+   "helps_with": "Removes the block on a service that is \"masked\", so that it can be started.",
+   "undo": "files.units: the mask link.",
+   "risk": "A service that somebody blocked on purpose can start again.",
+   "source": "https://www.freedesktop.org/software/systemd/man/latest/systemctl.html",
+   "example": "systemctl unmask systemd-resolved"
+  },
+  {
+   "id": "service-reset-failed",
+   "kind": "repair",
+   "command": "systemctl (services)",
+   "pattern": ["systemctl", "reset-failed", "<service>"],
+   "helps_with": "Clears the failure mark, so that a service that failed too often may start again.",
+   "undo": "Nothing to save.",
+   "risk": "None: it only clears a counter.",
+   "source": "https://www.freedesktop.org/software/systemd/man/latest/systemctl.html",
+   "example": "systemctl reset-failed NetworkManager"
+  },
+  {
+   "id": "service-revert",
+   "kind": "repair",
+   "command": "systemctl (services)",
+   "pattern": ["systemctl", "revert", "<service>"],
+   "helps_with": "Puts a service's start rules back to the packaged version (then restart it).",
+   "undo": "files.units: the override files and folder that are removed.",
+   "risk": "Local changes to this service's start rules are gone until undone.",
+   "source": "https://www.freedesktop.org/software/systemd/man/latest/systemctl.html",
+   "example": "systemctl revert systemd-resolved"
+  },
+  {
+   "id": "driver-load",
+   "kind": "repair",
+   "command": "modprobe (drivers)",
+   "pattern": ["modprobe", "<module>"],
+   "checks": ["plain-module"],
+   "helps_with": "Loads a network card's driver.",
+   "undo": "live.modules: the modules that were not loaded before are removed again.",
+   "risk": "None lasting: the driver is one shipped for this kernel; no driver options can be given.",
+   "source": "https://man7.org/linux/man-pages/man8/modprobe.8.html",
+   "example": "modprobe e1000e"
+  },
+  {
+   "id": "driver-unload",
+   "kind": "repair",
+   "command": "modprobe (drivers)",
+   "pattern": ["modprobe", "-r", "<module>"],
+   "checks": ["no-vpn-up", "plain-module"],
+   "helps_with": "Unloads a network card's driver, so that it can be loaded afresh.",
+   "undo": "live.modules: the removed modules are loaded again; live.addr, live.route.",
+   "risk": "Cards with this driver vanish until it is loaded again.",
+   "source": "https://man7.org/linux/man-pages/man8/modprobe.8.html",
+   "example": "modprobe -r e1000e"
+  },
+  {
+   "id": "radio-unblock",
+   "kind": "repair",
+   "command": "radio and port",
+   "pattern": ["rfkill", "unblock", "wlan"],
+   "helps_with": "Lifts a software block on Wi-Fi.",
+   "undo": "live.radio.",
+   "risk": "The machine may join a saved Wi-Fi network by itself.",
+   "source": "https://man7.org/linux/man-pages/man8/rfkill.8.html",
+   "example": "rfkill unblock wlan"
+  },
+  {
+   "id": "port-autoneg",
+   "kind": "repair",
+   "command": "radio and port",
+   "pattern": ["ethtool", "-s", "<wired-card>", "autoneg", "on"],
+   "helps_with": "Lets a wired card agree speed and duplex with the other end.",
+   "undo": "live.port: autoneg, speed and duplex.",
+   "risk": "The cable link drops for some seconds.",
+   "source": "https://man7.org/linux/man-pages/man8/ethtool.8.html",
+   "example": "ethtool -s enp3s0 autoneg on"
+  },
+  {
+   "id": "clock-measure",
+   "kind": "repair",
+   "command": "clock",
+   "pattern": ["chronyc", "burst", "4/4"],
+   "helps_with": "Asks the time servers right now.",
+   "undo": "Nothing to save: a few extra time questions are sent.",
+   "risk": "None.",
+   "source": "https://chrony-project.org/doc/4.8/chronyc.html",
+   "example": "chronyc burst 4/4"
+  },
+  {
+   "id": "clock-online",
+   "kind": "repair",
+   "command": "clock",
+   "pattern": ["chronyc", "online"],
+   "helps_with": "Tells the clock service that the network is back.",
+   "undo": "live.clock: which time sources were offline.",
+   "risk": "None.",
+   "source": "https://chrony-project.org/doc/4.8/chronyc.html",
+   "example": "chronyc online"
+  },
+  {
+   "id": "clock-step",
+   "kind": "repair",
+   "command": "clock",
+   "pattern": ["chronyc", "makestep"],
+   "helps_with": "Jumps the clock to the time the time servers gave.",
+   "undo": "live.clock: old time plus the time passed since.",
+   "risk": "Programs see the time jump.",
+   "source": "https://chrony-project.org/doc/4.8/chronyc.html",
+   "example": "chronyc makestep"
+  },
+  {
+   "id": "clock-set",
+   "kind": "repair",
+   "command": "clock",
+   "pattern": ["date", "-u", "-s", "<utc-time>"],
+   "checks": ["clock-plausible"],
+   "helps_with": "Sets the clock by hand (UTC) when no time server can be reached because the clock is wrong.",
+   "undo": "live.clock: old time plus the time passed since.",
+   "risk": "A wrong time breaks certificate checks, so the value must match a time read from the web test or from the person.",
+   "source": "https://man7.org/linux/man-pages/man1/date.1.html",
+   "example": "date -u -s \"2026-12-28 09:30:00\""
+  },
+  {
+   "id": "certs-rebuild",
+   "kind": "repair",
+   "command": "update-ca-certificates",
+   "pattern": ["update-ca-certificates"],
+   "optional_parts": [
+    {
+     "after": 1,
+     "tokens": ["--fresh"]
+    }
+   ],
+   "checks": ["no-new-ca"],
+   "helps_with": "Rebuilds the system's certificate list from the installed packages when it is damaged or empty.",
+   "undo": "files.certs: all of /etc/ssl/certs.",
+   "risk": "None if the check passes: it is refused if it would trust anything not trusted before.",
+   "source": "https://manpages.ubuntu.com/manpages/resolute/man8/update-ca-certificates.8.html",
+   "example": "update-ca-certificates --fresh"
+  },
+  {
+   "id": "file-set-key",
+   "kind": "repair",
+   "command": "set-key (helper)",
+   "pattern": ["set-key", "<set-file>", "<set-key>", "<set-value>"],
+   "checks": ["regular-file"],
+   "helps_with": "Sets one key in one settings file; then restart the service that reads it.",
+   "undo": "files: the whole file as it was.",
+   "risk": "A wrong value lasts until undone; only keys on the table exist, none for firewall, VPN or certificate checks.",
+   "source": "https://www.freedesktop.org/software/systemd/man/latest/resolved.conf.html",
+   "example": "set-key /etc/systemd/resolved.conf DNS 1.1.1.1,9.9.9.9"
+  },
+  {
+   "id": "file-comment-line",
+   "kind": "repair",
+   "command": "comment-line (helper)",
+   "pattern": ["comment-line", "<comment-file>", "<line-number>"],
+   "checks": ["regular-file", "line-allowed"],
+   "helps_with": "Switches one line of a settings file off by putting # in front of it.",
+   "undo": "files: the whole file as it was.",
+   "risk": "A needed setting may be switched off until undone; protected lines are refused.",
+   "source": "https://www.freedesktop.org/software/systemd/man/latest/resolved.conf.html",
+   "example": "comment-line /etc/hosts 7"
+  },
+  {
+   "id": "file-restore",
+   "kind": "repair",
+   "command": "restore-file (helper)",
+   "pattern": ["restore-file", "<restore-file>"],
+   "checks": ["regular-file", "keep-protected"],
+   "helps_with": "Puts a settings file back to the version that Ubuntu ships.",
+   "undo": "files: the whole file (or link) as it was.",
+   "risk": "Local changes in this one file are gone until undone.",
+   "source": "https://www.freedesktop.org/software/systemd/man/latest/systemd-resolved.service.html",
+   "example": "restore-file /etc/resolv.conf"
+  }
+ ]
+}

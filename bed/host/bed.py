@@ -1,5 +1,5 @@
 # Controls one pair of emulated machines from inside the container. Talks over the QEMU guest agent, never over the tested network.
-import json,socket,subprocess,time,base64,os,secrets
+import json,socket,subprocess,time,base64,os,secrets,shlex
 class Sock:
     def __init__(s,path,timeout=60):
         end=time.time()+timeout
@@ -22,14 +22,15 @@ class Sock:
             s.buf+=d
         l,s.buf=s.buf.split(b'\n',1); return l
 class VM:
-    def __init__(s,name,disk,run,net,mem,extra_args=(),cmdline='',kernel='/bed/vmlinuz',loadvm=None,smp=2):
-        s.name=name; s.run=run; s.log=f'{run}/{name}.console'
+    def __init__(s,name,disk,run,net,mem,extra_args=(),cmdline='',kernel='/bed/vmlinuz',loadvm=None,smp=2,slot=3,mac='52:54:00:12:34:56',air=None):
+        s.name=name; s.run=run; s.events=[]; s.log=f'{run}/{name}.console'
         nic='e1000' if name!='world' else 'virtio-net-pci'
         a=['qemu-system-x86_64','-accel','tcg,thread=multi,tb-size=512','-cpu','max','-smp',str(smp),'-m',str(mem),'-nodefaults','-no-user-config','-display','none','-machine','pc',
-           '-kernel',kernel,'-append',f'root=/dev/vda rw console=ttyS0 quiet systemd.show_status=0 random.trust_cpu=on mitigations=off tsc=reliable {cmdline}',
+           '-kernel',kernel,'-append',f'root=/dev/vda rw console=ttyS0 quiet systemd.show_status=0 random.trust_cpu=on mitigations=off clocksource=acpi_pm tsc=unstable {cmdline}',
            '-drive',f'file={disk},if=none,id=d0,cache=unsafe,discard=unmap','-device','virtio-blk-pci,drive=d0,addr=0x5',
-           '-netdev',net,'-device',f'{nic},netdev=n0,id=nic0,addr=0x3,mac={"52:54:00:77:00:01" if name=="world" else "52:54:00:12:34:56"}',
+           '-netdev',net,'-device',f'{nic},netdev=n0,id=nic0,addr={slot:#x},mac={"52:54:00:77:00:01" if name=="world" else mac}',
            '-device','virtio-serial-pci,addr=0x6','-chardev',f'socket,path={run}/{name}.qga,server=on,wait=off,id=qga','-device','virtserialport,chardev=qga,name=org.qemu.guest_agent.0',
+           *(['-chardev',f'socket,id=air,path={run}/air.sock,{air}','-device','virtserialport,chardev=air,name=org.testbed.air.0'] if air else []),   # carries Wi-Fi frames, see wifi/airlink.c
            '-qmp',f'unix:{run}/{name}.qmp,server=on,wait=off','-serial',f'file:{s.log}','-device','virtio-rng-pci,addr=0x7','-rtc','base=2026-12-28T12:00:00,clock=vm',*extra_args]
         if loadvm: a+=['-loadvm',loadvm]
         s.p=subprocess.Popen(a,stderr=open(f'{run}/{name}.err','w')); s.qmp=Sock(f'{run}/{name}.qmp'); s.qmp.line(60); s.q('qmp_capabilities'); s.ga=Sock(f'{run}/{name}.qga')
@@ -39,6 +40,10 @@ class VM:
             r=json.loads(s.qmp.line(timeout))
             if 'return' in r: return r['return']
             if 'error' in r: raise RuntimeError(r['error'])
+            s.events.append(r.get('event'))
+    def wait_event(s,name,timeout):
+        end=time.time()+timeout
+        while name not in s.events: s.events.append(json.loads(s.qmp.line(max(.1,end-time.time()))).get('event'))
     def hmp(s,c): return s.q('human-monitor-command',**{'command-line':c})
     def _ga(s,cmd,args=None,timeout=60):
         s.ga.send({'execute':cmd,**({'arguments':args} if args else {})})
@@ -73,17 +78,58 @@ class VM:
     def kill(s):
         if s.p.poll() is None: s.p.kill(); s.p.wait()
 class Pair:
-    def __init__(s,run,target='laptop',loadvm=None,mem=1024):
+    def __init__(s,run,target='laptop',loadvm=None,mem=1024,slot=3,mac='52:54:00:12:34:56'):
         os.makedirs(run,exist_ok=True); s.run=run
         for n in ('world',target):
             if not os.path.exists(f'{run}/{n}.qcow2'): subprocess.run(['qemu-img','create','-q','-f','qcow2','-b',f'/bed/{n}.qcow2','-F','qcow2',f'{run}/{n}.qcow2'],check=True)
-        s.world=VM('world',f'{run}/world.qcow2',run,f'stream,id=n0,server=on,addr.type=unix,addr.path={run}/net.sock',384,cmdline='net.ifnames=0 systemd.unit=world.target',loadvm=loadvm,smp=1)
-        s.target=VM(target,f'{run}/{target}.qcow2',run,f'stream,id=n0,server=off,reconnect=1,addr.type=unix,addr.path={run}/net.sock',mem,loadvm=loadvm)
+        s.world=VM('world',f'{run}/world.qcow2',run,f'stream,id=n0,server=on,addr.type=unix,addr.path={run}/net.sock',640,cmdline='net.ifnames=0 systemd.unit=world.target',loadvm=loadvm,smp=1,air='server=on,wait=off')
+        s.target=VM(target,f'{run}/{target}.qcow2',run,f'stream,id=n0,server=off,reconnect=1,addr.type=unix,addr.path={run}/net.sock',mem,loadvm=loadvm,slot=slot,mac=mac,air='reconnect=1')
     def set_code(s):
         c=secrets.token_hex(16); s.world.sh(f'mkdir -p /run/world; echo {c} > /run/world/code'); return c
     def online(s,timeout=25):
         """Check 1 of 5: a fresh code only the outside server knows, fetched over a secure connection and logged outside."""
         c=s.set_code(); n=secrets.token_hex(8)
-        rc,out=s.target.sh(f'curl -sS --max-time {timeout} https://api.bigmodel.test/code/{n}',timeout+15)
+        rc,out=s.target.sh(f'runuser -l sam -c "bigmodel-client --check {n}"',timeout+15)
         rl,log=s.world.sh(f'grep -c \'"tls": true.*"/code/{n}"\' /run/world/requests.log'); return rc==0 and out.strip()==c and log.strip()=='1', out.strip()[:200]
+    def cable(s,on):
+        """Plugs the target's network cable in or pulls it out."""
+        s.target.q('set_link',name='nic0',up=on)
+    def ap(s,what,n=0,*a):
+        """Access points of the world: ap('start',0,name,password,'wpa2',6), ap('stop',0), ap('cut',0), ap('list'). See world/ap.sh."""
+        rc,out=s.world.sh(' '.join(map(shlex.quote,['/etc/world/ap.sh',what,str(n),*map(str,a)])))
+        if rc: raise RuntimeError(out)
+        return out
+    def pause(s):
+        for v in (s.target,s.world): v.q('stop')
+    def resume(s):
+        for v in (s.world,s.target): v.q('cont')
+    def save(s,tag):
+        s.pause()
+        for v in (s.world,s.target):
+            e=v.hmp('savevm '+tag).strip()
+            if e: raise RuntimeError(e)
+        s.resume()
+    def load(s,tag):
+        s.pause()
+        for v in (s.world,s.target):
+            e=v.hmp('loadvm '+tag).strip()
+            if e: raise RuntimeError(e)
+        s.resume(); s.world.wait_agent(60); s.target.wait_agent(60)
+    def restart(s,timeout=400):
+        s.target.q('query-status'); s.target.events.clear(); s.target.ga.send({'execute':'guest-shutdown','arguments':{'mode':'reboot'}}); s.target.wait_event('RESET',timeout); s.target.wait_agent()
+    def wait_online(s,limit=180):
+        end=time.time()+limit
+        while time.time()<end:
+            ok,why=s.online(8)
+            if ok: return True
+            time.sleep(.5)
+        return False
     def kill(s): s.target.kill(); s.world.kill()
+SRC=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+def photo(vm):
+    rc,o=vm.sh('exec python3 -I -',240,stdin=open(SRC+'/target/photo.py').read())
+    try: return json.loads(o[o.index('{'):])
+    except ValueError: raise RuntimeError(f'photo failed rc={rc}: {o[-600:]}')
+def diff(a,b,part='settings'):
+    """{key: (before, after)} for everything that differs."""
+    a,b=a[part],b[part]; return {k:(a.get(k),b.get(k)) for k in sorted(set(a)|set(b)) if a.get(k)!=b.get(k)}

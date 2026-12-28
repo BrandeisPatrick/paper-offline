@@ -1,0 +1,4 @@
+# Frozen on 2026-12-27 23:00 EST, before any fault was written. SHA-256:
+221bab00afbbf1f6a91c13ad95834af4b27e9030c36cf9d31cb399f91dab1c7a  bed/list/commands.json
+964b4c51d573f9980e125ac50472bd7abf6f5facde6787c6f10ec0565df25947  bed/list/requests.json
+69bb074ace853327e945bef518442a39368dbd9cbbe8475ffaf5a479f8bf81be  bed/list/README.md

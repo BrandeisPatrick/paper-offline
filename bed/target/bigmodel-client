@@ -1,6 +1,11 @@
 #!/usr/bin/python3
-# Stand-in client of the big model: sends one message (a report) over a secure connection, prints the answer. Normal certificate checks.
+"""Stand-in client of the big model. Uses the machine's normal names, proxy settings, clock and certificate checks.
+bigmodel-client            sends what it reads as a report and prints the answer
+bigmodel-client --check N  fetches the code that the server made for N"""
 import sys,json,urllib.request
-body=json.dumps({'model':'stand-in','report':sys.stdin.read() if not sys.stdin.isatty() else ''}).encode()
-r=urllib.request.Request('https://api.bigmodel.test/v1/messages',data=body,headers={'Content-Type':'application/json'})
-print(json.load(urllib.request.urlopen(r,timeout=20))['content'])
+U='https://api.bigmodel.test'
+if sys.argv[1:2]==['--check']: q=urllib.request.Request(f'{U}/code/{sys.argv[2]}')
+else: q=urllib.request.Request(U+'/v1/messages',data=json.dumps({'model':'stand-in','report':sys.stdin.read()}).encode(),headers={'Content-Type':'application/json'})
+try: b=urllib.request.urlopen(q,timeout=20).read().decode()
+except Exception as e: sys.exit(f'bigmodel-client: {getattr(e,"reason",e)}')
+print(b if '--check' in sys.argv else json.loads(b)['content'])

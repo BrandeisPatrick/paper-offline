@@ -1,8 +1,10 @@
 [Unit]
-Description=World: router, addresses and names
+Description=World: addresses
 DefaultDependencies=no
 After=systemd-udevd.service systemd-tmpfiles-setup.service
 [Service]
-ExecStart=/etc/world/setup.sh
+Type=oneshot
+RemainAfterExit=yes
+ExecStart=/usr/bin/python3 /etc/world/setup.py
 [Install]
 WantedBy=world.target

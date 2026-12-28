@@ -1,0 +1,7 @@
+[Unit]
+Description=World: time servers with encrypted time
+After=world-net.service
+[Service]
+ExecStart=/usr/sbin/chronyd -d -u root -f /etc/world/chrony.conf
+[Install]
+WantedBy=world.target

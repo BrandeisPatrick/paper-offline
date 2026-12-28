@@ -1,7 +1,8 @@
 # Makes the three disks entirely inside the build: no file of the guest system is ever unpacked on the host.
 FROM bed-guest AS trusted
-COPY pki/ca.crt /usr/local/share/ca-certificates/testbed-root.crt
-RUN update-ca-certificates
+# Our made-up root is installed like any packaged public one, so that the machine trusts it the way it would trust the real big model's.
+COPY pki/ca.crt /usr/share/ca-certificates/mozilla/Test_Bed_Root.crt
+RUN echo mozilla/Test_Bed_Root.crt >> /etc/ca-certificates.conf && update-ca-certificates
 FROM bed-qemu AS disks
 COPY pki /pki
 COPY src /src

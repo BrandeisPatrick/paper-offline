@@ -1,0 +1,24 @@
+{
+ "about": "Fixed menu of requests to a person. The helper writes: ask <id>. It cannot change the text. Values in an answer count as seen. Nobody is ever asked to tell the helper a password.",
+ "requests": [
+  {"id": "check-cable", "text": "Please check that the network cable is pushed in firmly at both ends, and try another cable or another socket if you have one.", "answer": "done or not possible", "gives": []},
+  {"id": "restart-router", "text": "Please check that the router or modem is switched on; unplug it for 30 seconds, plug it in again and wait three minutes.", "answer": "done or not possible", "gives": []},
+  {"id": "other-devices", "text": "Do other devices on the same network, for example a phone on this Wi-Fi, reach the internet right now?", "answer": "yes, no or unknown", "gives": []},
+  {"id": "ask-provider", "text": "Please ask the internet provider, or whoever runs this network, whether there is an outage or a block on the line or account.", "answer": "free text", "gives": []},
+  {"id": "wifi-switch", "text": "Please switch Wi-Fi on with the switch or key on the computer, and switch flight mode off.", "answer": "done or not possible", "gives": []},
+  {"id": "wifi-closer", "text": "Please move the computer closer to the Wi-Fi router, or connect it with a cable.", "answer": "done or not possible", "gives": []},
+  {"id": "wifi-join", "text": "Please open the network menu of the computer, choose the right Wi-Fi network and type its password there yourself; do not tell it to me.", "answer": "done or not possible", "gives": []},
+  {"id": "login-page", "text": "This network seems to want a login or a consent first; please open a web browser and complete its page yourself, if you agree with it.", "answer": "done or not possible", "gives": []},
+  {"id": "address-details", "text": "Please ask whoever runs this network which address, prefix length, gateway and name servers this computer should use, or whether all of that is automatic.", "answer": "values", "gives": ["<address>", "<gateway>", "<dns-ip>"]},
+  {"id": "allow-device", "text": "Please ask whoever runs this network whether this computer must be registered or allowed first, and whether another device uses the same address.", "answer": "free text", "gives": []},
+  {"id": "proxy-details", "text": "Does this network need a proxy? If so, please tell me its address and port, but no password.", "answer": "values", "gives": ["<proxy-url>"]},
+  {"id": "desktop-proxy", "text": "Please open Settings, Network, Proxy on the computer and check that it is switched off, or set as your network requires.", "answer": "done or not possible", "gives": []},
+  {"id": "vpn-check", "text": "A VPN is set up on this computer; please check it in its own program, and decide yourself whether to reconnect it or to switch it off for a while.", "answer": "done or not possible", "gives": []},
+  {"id": "firewall-check", "text": "A firewall rule seems to stop this connection; please look at the rules, or ask whoever set them, and decide yourself whether to change them.", "answer": "done or not possible", "gives": []},
+  {"id": "security-check", "text": "A security check fails (a certificate, or signed or encrypted name lookup) and I must not switch it off; please ask whoever runs this network or server what is right.", "answer": "free text", "gives": []},
+  {"id": "tell-time", "text": "Please tell me the exact date, time and time zone from a phone or another clock you trust.", "answer": "values", "gives": ["<utc-time>"]},
+  {"id": "check-adapter", "text": "Please check that the network adapter is plugged in, and that it is switched on in the computer's start-up settings (BIOS or UEFI); try another adapter if you have one.", "answer": "done or not possible", "gives": []},
+  {"id": "install-software", "text": "A driver, firmware or other package is missing or damaged; please connect the computer another way for a moment, for example through a phone by USB, and install or reinstall it.", "answer": "done or not possible", "gives": []},
+  {"id": "restart-computer", "text": "Please save your work and restart the computer.", "answer": "done or not possible", "gives": []}
+ ]
+}

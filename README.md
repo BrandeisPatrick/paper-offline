@@ -11,7 +11,9 @@ plain script, all at no cost. Nothing has been trained or rented, and no model h
 |---|---|
 | `plan/index.html` | The plan, one page first and details below. Download it and open it in a browser |
 | `GOAL.md` | The locked goal, pass marks and stop rules |
-| `bed/` | The test bed: a pair of emulated machines in a container without network. Being built |
+| `bed/` | The test bed: a pair of emulated machines in a container without network. `bed/DESIGN.md` has the rules of the test |
+| `bed/list/` | The only commands a helper may use. Frozen before any fault was written; fingerprint in `bed/list/FROZEN.txt` |
+| `checks/split.py` | Draws which kinds of fault go to build, gate and final test |
 | `checks/pass_odds.py` | Simulation behind the odds of passing. Its output is in `checks/pass_odds_output.txt` |
 
 **Not here:** the list of test faults, the reviews and the work log. The faults stay private until the test is done, so that
