@@ -16,7 +16,7 @@ for l in open(LOCK):
     if not w or w[0]=='#': continue
     if w[0]=='accepted': accepted.add(w[1]); notes.append('excused: '+l.strip()); continue
     if w[0]=='moved':
-        if w[1] in locked and w[2] not in locked: locked[w[2]]=locked.pop(w[1]); notes.append(l.strip())
+        if w[1] in locked and w[2] not in locked and not w[2].startswith('log/old/'): locked[w[2]]=locked.pop(w[1]); notes.append(l.strip())
         else: bad.append(f'{LOCK}: "{l.strip()}" fits no locked page, or the new name is taken')
         continue
     if w[0]=='retired':
