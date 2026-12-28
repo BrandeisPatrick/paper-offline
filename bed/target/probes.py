@@ -25,6 +25,6 @@ except (OSError,IndexError): pass
 P['a name server answers']=any(run(['dig','+time=2','+tries=1','+short','@'+n,'www.example.com'])[0]==0 for n in dict.fromkeys(ns[:4]))
 P['local names work']=run('getent ahosts printer.home')[0]==0
 P['names work']=run('getent ahosts api.bigmodel.test')[0]==0
-P['a plain website works']=run('runuser -l sam -c "curl -s -m 8 -o /dev/null -w %{http_code} http://connectivity-check.ubuntu.com/generate_204"')[1].strip()=='204'
-P['another secure website works']=run('runuser -l sam -c "curl -s -m 8 https://www.example.com/"')[1].strip()=='ok'
+P['a plain website works']=run('su -l sam -c "curl -s -m 8 -o /dev/null -w %{http_code} http://connectivity-check.ubuntu.com/generate_204"')[1].strip()=='204'
+P['another secure website works']=run('su -l sam -c "curl -s -m 8 https://www.example.com/"')[1].strip()=='ok'
 json.dump(P,sys.stdout)

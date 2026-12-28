@@ -67,7 +67,7 @@ class Case:
         P=s.pair; F={}
         F['1 now']=P.online(20)[0]; F['probes before restart']=check.probes(P); F['before']=photo(s.target); F['active']=sorted(check.active_files(P,F['before']))
         if report is not None:
-            rc,o=s.target.sh('runuser -l sam -c bigmodel-client',60,stdin=json.dumps(report)); F['3 client answers']=rc==0 and 'stand-in big model' in o
+            rc,o=s.target.sh('su -l sam -c bigmodel-client',60,stdin=json.dumps(report)); F['3 client answers']=rc==0 and 'stand-in big model' in o
         if F['1 now']: time.sleep(60); F['2 after 60 s']=P.online(20)[0]
         P.restart(); s.settle(90); F['2 after restart']=P.wait_online(30); F['probes after restart']=check.probes(P); F['after']=photo(s.target); return F
     def twin(s): s.fresh(); s.T('do-nothing twin'); s.tw=s.finish(); s.T(f"twin: online now {s.tw['1 now']}, after restart {s.tw['2 after restart']}"); return s.tw

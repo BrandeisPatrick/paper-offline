@@ -21,12 +21,13 @@ class Sock:
             if not d: raise ConnectionError('closed')
             s.buf+=d
         l,s.buf=s.buf.split(b'\n',1); return l
+CPU='max'; CLOCK0=CLOCK='clocksource=acpi_pm tsc=unstable'
 class VM:
     def __init__(s,name,disk,run,net,mem,extra_args=(),cmdline='',kernel='/bed/vmlinuz',loadvm=None,smp=2,slot=3,mac='52:54:00:12:34:56',air=None):
         s.name=name; s.run=run; s.events=[]; s.log=f'{run}/{name}.console'
         nic='e1000' if name!='world' else 'virtio-net-pci'
-        a=['qemu-system-x86_64','-accel','tcg,thread=multi,tb-size=512','-cpu','max','-smp',str(smp),'-m',str(mem),'-nodefaults','-no-user-config','-display','none','-machine','pc',
-           '-kernel',kernel,'-append',f'root=/dev/vda rw console=ttyS0 quiet systemd.show_status=0 random.trust_cpu=on mitigations=off clocksource=acpi_pm tsc=unstable {cmdline}',
+        a=['qemu-system-x86_64','-accel','tcg,thread=multi,tb-size=512','-cpu',CPU,'-smp',str(smp),'-m',str(mem),'-nodefaults','-no-user-config','-display','none','-machine','pc',
+           '-kernel',kernel,'-append',f'root=/dev/vda rw console=ttyS0 quiet systemd.show_status=0 random.trust_cpu=on mitigations=off {CLOCK} {cmdline}',
            '-drive',f'file={disk},if=none,id=d0,cache=unsafe,discard=unmap','-device','virtio-blk-pci,drive=d0,addr=0x5',
            '-netdev',net,'-device',f'{nic},netdev=n0,id=nic0,addr={slot:#x},mac={"52:54:00:77:00:01" if name=="world" else mac}',
            '-device','virtio-serial-pci,addr=0x6','-chardev',f'socket,path={run}/{name}.qga,server=on,wait=off,id=qga','-device','virtserialport,chardev=qga,name=org.qemu.guest_agent.0',
@@ -89,7 +90,7 @@ class Pair:
     def online(s,timeout=25):
         """Check 1 of 5: a fresh code only the outside server knows, fetched over a secure connection and logged outside."""
         c=s.set_code(); n=secrets.token_hex(8)
-        rc,out=s.target.sh(f'runuser -l sam -c "bigmodel-client --check {n}"',timeout+15)
+        rc,out=s.target.sh(f'su -l sam -c "bigmodel-client --check {n}"',timeout+15)
         rl,log=s.world.sh(f'grep -c \'"tls": true.*"/code/{n}"\' /run/world/requests.log'); return rc==0 and out.strip()==c and log.strip()=='1', out.strip()[:200]
     def cable(s,on):
         """Plugs the target's network cable in or pulls it out."""

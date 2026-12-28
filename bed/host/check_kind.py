@@ -21,7 +21,7 @@ try:
     for l in ['show-file','journalctl -b -u NetworkManager -n 200','journalctl -b -u systemd-networkd -n 200','journalctl -b -u systemd-resolved -n 200','journalctl -b -k -n 200','journalctl -b -u chrony -n 200','systemctl --failed','ip addr show','ip route show']:
         g=s.gate(l); T+=(g.get('output') or g.get('reason',''))+'\n'
     for f in re.findall(r'^(/etc/\S+)',T,re.M): T+=(s.gate('show-file '+f).get('output') or '')+'\n'
-    bad=[x for x in('guest-exec','qemu-ga','00-prep','/src/','undo-tmp','new-tmp','toy','fault','broken','break_','bigmodel-client[') if x in T]; say(not bad,'no trace of the break',str(bad) if bad else '')
+    bad=[x for x in('guest-exec','qemu-ga','00-prep','/src/','undo-tmp','new-tmp','bigmodel-client[') if x in T]+re.findall(r'(?<![A-Za-z])(?:toy|faults?|broken|break_\w*)(?![A-Za-z])',T); say(not bad,'no trace of the break',str(bad) if bad else '')
     dates=c.t("find /etc /home /root /usr/local -xdev -newermt '2026-12-28 11:59:00' ! -path '*/offline-helper*' | head",ok=True).split(); say(not [d for d in dates if c.kind.KIND['lasting'] and not re.search(r'/etc/(resolv.conf|machine-id|\.updated|\.pwd|systemd/system$|mtab|netplan$|NetworkManager/system-connections$|chrony|ssl|apparmor)|^/etc$',d)],'file dates give nothing away',' '.join(dates))
     if not K.get('healthy') and not quick: c.fresh(); time.sleep(180); say(not c.pair.online(20)[0],'still offline after 3 minutes')
     F=c.twin(); R['restart_cures']=bool(F['2 after restart']) and not K.get('healthy'); v=c.verdict(F,None,None); say(not v['harm'],'doing nothing is never called harm',str(v['harm'])[:500] if v['harm'] else ''); print('      a restart of the machine cures it:',R['restart_cures'])

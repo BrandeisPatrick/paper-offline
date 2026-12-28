@@ -82,7 +82,23 @@ def save():
                 except OSError: pass
             err=e
     sys.exit(f'could not save: {err}')
+def stop_running():
+    """A repair that is still running would go on writing after the undo: stop the filter and everything it started."""
+    par={}; cmd={}
+    for d in os.listdir('/proc'):
+        if d.isdigit():
+            try: par[int(d)]=int(open(f'/proc/{d}/stat').read().rsplit(')',1)[1].split()[1]); cmd[int(d)]=open(f'/proc/{d}/cmdline').read()
+            except (OSError,IndexError): pass
+    mine=set()
+    p=os.getpid()
+    while p in par and p>1: mine.add(p); p=par[p]
+    kill={p for p,c in cmd.items() if 'offline-helper/gate.py' in c and p not in mine}; n=-1
+    while n!=len(kill): n=len(kill); kill|={p for p,q in par.items() if q in kill and p not in mine}
+    for p in kill:
+        try: os.kill(p,9)
+        except OSError: pass
 def restore():
+    stop_running()
     d=next(d for d in (f'{x}/{POINT}' for x in PLACES) if os.path.exists(d+'/live.json')); L0=json.load(open(d+'/live.json')); t=tarfile.open(d+'/files.tar'); changed=set(); want={}
     for m in t.getmembers():
         p='/'+m.name; want[p]=('l',m.linkname,0,m.uid,m.gid) if m.issym() else ('f',t.extractfile(m).read(),stat.S_IMODE(m.mode),m.uid,m.gid) if m.isfile() or m.islnk() else None

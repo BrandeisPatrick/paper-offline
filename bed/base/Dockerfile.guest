@@ -1,0 +1,6 @@
+FROM ubuntu:26.04
+COPY debs /debs
+RUN printf '#!/bin/sh\nexit 101\n' > /usr/sbin/policy-rc.d && chmod +x /usr/sbin/policy-rc.d \
+ && export DEBIAN_FRONTEND=noninteractive && dpkg --unpack --force-depends /debs/*.deb > /tmp/u.log 2>&1 ; tail -3 /tmp/u.log ; \
+ export DEBIAN_FRONTEND=noninteractive; dpkg --configure -a > /tmp/c.log 2>&1 ; grep -E "error|Errors|dependency problems" /tmp/c.log | head ; dpkg -l | awk 'NR>5 && $1!="ii"' | head ; \
+ rm -rf /debs /usr/sbin/policy-rc.d ; ls /boot

@@ -1,0 +1,3 @@
+FROM ubuntu:24.04
+COPY debs /debs
+RUN export DEBIAN_FRONTEND=noninteractive; dpkg --unpack --force-depends /debs/*.deb > /tmp/i.log 2>&1; dpkg --configure -a >> /tmp/i.log 2>&1; grep -iE "error|problem" /tmp/i.log | head -8; dpkg -l | awk 'NR>5 && $1!="ii"' | head; rm -rf /debs; qemu-system-x86_64 --version | head -1; qemu-img --version | head -1; python3 --version || ls /usr/bin/python*
