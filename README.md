@@ -52,7 +52,7 @@ Read [`AGENTS.md`](AGENTS.md), then [`HANDOFF.md`](HANDOFF.md), then [`plan/GOAL
 | [`plan/`](plan/) | `GOAL.md` and `DESIGN.md`, both locked. `approved-plan-2026-12-27.html` is the full plan as approved, with earlier work, data sets, prices and risks (download it and open it in a browser). `LOCKED.txt` lists the locked pages with their fingerprints |
 | [`checkpoints/`](checkpoints/) | One page per research question |
 | [`log/`](log/) | `journal.md`, `runs.md` and `decisions.md`. Only added to, never edited |
-| [`work/`](work/) | `bed/`: the test machines, filter, undo and checker, and how to run them. `checks/`: calculations of odds, and the program that draws the split of faults. `tools/`: the check on locked pages, which GitHub runs after every push |
+| [`work/`](work/) | [`DATA.md`](work/DATA.md): every data set and result file, where it lives, size and checksum. `bed/`: the test machines, filter, undo and checker, and how to run them. `checks/`: calculations of odds, and the program that draws the split of faults. `tools/`: the check on locked pages, which GitHub runs after every push |
 | [`paper/`](paper/) | The manuscript, once there is one |
 | [`.claude/skills/research/`](.claude/skills/research/SKILL.md) | Pat's research skill |
 
