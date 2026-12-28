@@ -25,3 +25,4 @@ Only added to, never edited; a wrong entry gets a new line. New York time. Entri
   predictions of checkpoints 1 and 2 came after part of the evidence; the pages say so now.
 - 2026-12-28 01:27 Paused until Pat has reviewed the decisions. Two waiting runs of the main session were taken out of the queue before they had started: undo cut off on the server, first start of the newest disks. The three agents finish what is running and start nothing new.
 - 2026-12-28 01:41 All three writers have stopped cleanly and saved their state. No test machine is running.
+- 2026-12-28 15:46 Checked for Pat's review: plan, design, checkpoints and hand-off are all pushed, and every hidden fault file is in the private data set and equal to the local copy. Nothing runs.

@@ -1,13 +1,13 @@
 # Hand-off
 
-**Written December 28, 2026, 01:41 New York time.** This page is rewritten at every hand-off; the history is in `log/`.
+**Written December 28, 2026, 15:46 New York time.** This page is rewritten at every hand-off; the history is in `log/`.
 
 ## Where we are
 
 Checkpoints 1 (referee) and 2 (reach of the commands) are open, both free. No model has been run, nothing trained or rented, $0 spent. The test machines, filter and command list are done; the undo is built, with one retest open. The faults are written, and about one in five has had its full check; each full check takes about 25
 minutes, and that is the bottleneck. Numbers: last lines of `log/runs.md`.
 
-**PAUSED. Pat isn't sure about tonight's research decisions and reviews them again on the next day.** Launch nothing, spend nothing, start no run, not even a free one. Tonight's "yes" to the checkpoints and to two changes of the goal is provisional
+**PAUSED. Pat isn't sure about tonight's research decisions and is reviewing all research projects since December 28, 15:43.** Launch nothing, spend nothing, start no run, not even a free one. Tonight's "yes" to the checkpoints and to two changes of the goal is provisional
 (`log/decisions.md`, last rows) and was not carried out.
 
 ## Next step
