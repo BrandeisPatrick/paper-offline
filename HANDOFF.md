@@ -1,6 +1,6 @@
 # Hand-off
 
-**Written December 28, 2026, 16:09 New York time.** This page is rewritten at every hand-off; the history is in `log/`.
+**Written December 28, 2026, 16:14 New York time.** This page is rewritten at every hand-off; the history is in `log/`.
 
 ## Where we are
 
@@ -12,7 +12,7 @@ minutes, and that is the bottleneck. Numbers: last lines of `log/runs.md`.
 
 ## Next step
 
-**First: go through the review with Pat.** Pat hands this project to a new agent for that. Read `AGENTS.md`, this page, `plan/GOAL.md` and `checkpoints/`, then ask Pat for the open decisions below, one after the other. Write each answer in Pat's own words into `log/decisions.md`. Start nothing before that.
+**First: go through the review with Pat.** Pat hands this project to a new agent for that. Read `AGENTS.md`, this page, `plan/GOAL.md` and `checkpoints/`, then ask Pat for the open decisions below, one after the other. Write each answer into `log/decisions.md`, in Pat's own words if it is short and holds nothing private. Start nothing before that.
 
 If checkpoints 1 and 2 go on afterwards, in this order:
 
@@ -30,10 +30,20 @@ If checkpoints 1 and 2 go on afterwards, in this order:
 | Replay a possible false alarm before counting it as harm? Becomes version 2 of the goal | `checkpoints/1-referee.md` | Yes |
 | May the helper bring damaged certificates or client settings back to their healthy state? Becomes version 2 of the goal | `plan/DESIGN.md`, section 12, first question | Yes |
 | Finish free checkpoints 1 and 2, or stay paused? | here | Finish them |
-| The public design hints in general terms at one group of hidden faults, and so does the history. Leave it, or rewrite the history? | `plan/DESIGN.md`, section 12 | Leave it. Whoever writes the script never opens this repository |
+| The public pages hint at the hidden faults: the approved plan lists the ten families with their counts, and the design hints at single kinds. Leave it, or take it out, which means rewriting the history? | `plan/approved-plan-2026-12-27.html`, `plan/DESIGN.md` | Leave it. No single fault is described, and whoever writes the script never opens this repository |
 | May agents keep `main` up to date without asking each time? | here | Yes |
 
 Not yet to be asked: the list of commands, because its reach isn't tested yet.
+
+## Contradictions found, not settled
+
+A fresh agent found these on December 28. Settle each when its step comes; where the design would change, ask Pat.
+
+- **Person-needed kinds and the strong script.** The design (section 6, point 5) wants every such kind tested against our strong script before the split is drawn. But the script is written after the draw, from the build kinds. Proposal: test the other two conditions before the draw, and the script on the build and gate kinds once it is frozen. What happens with a final kind that the script cures must be decided before the draw.
+- **The one person-needed kind that passed** was checked without those three tests. It doesn't count as finished.
+- **Damaged certificates and client settings.** The design (section 3) and `work/bed/host/check.py` already let the helper restore them, while the goal says "untouched". If Pat says no, both must change.
+- **The draw** doesn't yet print the reach per group or split twin pairs, which checkpoint 2 and the design ask for. Add it to `work/checks/split.py` before the draw, because the draw is done once.
+- **After a version 2 of the goal** earlier results are only hints. Propose to Pat, together with the new version, which of the 14 checked kinds must be checked again.
 
 ## What not to do
 
@@ -50,7 +60,9 @@ Not yet to be asked: the list of commands, because its reach isn't tested yet.
 - The design speaks of about 8 look and 12 repair commands. The frozen list spells them out as 31 and 39 patterns.
 - `work/bed/list/README.md` is part of the frozen list. Even a typo there turns the lock check red.
 - Building the images from scratch is not tested from end to end. The ready-made disks in the private data set work.
-- The disks made with the latest build recipe have not been started yet. All counted checks used the older set; `work/DATA.md` tells them apart.
+- Go on with the older set of disks, so that all kinds are checked on the same one. The newest set has never been started; before any use it needs a healthy machine that stays online in all three forms. `work/DATA.md` tells them apart.
+- `work/bed/list/README.md` says that four helper commands don't exist yet. They do, in `target/gate.py`. That page is locked, so it stays.
+- The design speaks of one writer of faults. Three did the work, in separate folders.
 
 ## What still runs
 

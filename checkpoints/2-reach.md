@@ -10,7 +10,7 @@ About 8 of 47 repairable kinds are out of reach, and 3 or 4 of the 20 final ones
 
 ## Test
 For every kind, a known repair goes through the same filter, undo rules, 20 steps and 3 repair tries as the helper. The number out of reach is counted over all kinds first. Then a program draws build, gate and final kinds and prints how many are out of
-reach in each group.
+reach in each group (`split.py` doesn't print this yet).
 
 ## Pass rule
 - Before the draw: at most 3 of all repairable kinds out of reach (new; from 4 on, two or more in the final test are likelier than not).

@@ -1,8 +1,10 @@
 # Data list
 
-Every data set and result file of this project, as of December 28, 2026, 16:15 New York time. **Nothing needed to go on exists only on a temporary machine.**
+Every data set and result file of this project, as of December 28, 2026, 16:14 New York time. **Nothing needed to go on exists only on a temporary machine.**
 
-*Private* means Pat's private Hugging Face data set `BrandeisPatrick/paper-offline-private`. Its file `MANIFEST.tsv` lists every single file with size and SHA-256. Here the private parts are named only as far as nothing hidden shows.
+*Private* means Pat's private Hugging Face data set `BrandeisPatrick/paper-offline-private`. Its file `MANIFEST.tsv` lists every single file with size and SHA-256; the hidden ones have a list of their own inside `hidden/`. Here the private parts are named only as far as nothing hidden shows.
+
+**Who may open what.** A new main session leaves `hidden/`, `notes/`, `plan/`, `old/` and `archive_history.bundle` closed, because they name faults or hold files that do. It may open the rest. Whoever writes the command list, the script or the prompt opens nothing in the private data set, and gets a prepared folder instead.
 
 ## Public, in this repository
 
@@ -34,10 +36,10 @@ The fingerprint covers the whole folder. To compare after a download, run in the
 
 | Folder | What | Files | Bytes | Fingerprint |
 |---|---|---|---|---|
-| `hidden/` | **Sealed test faults.** Who may open it: `AGENTS.md`, "Who may see what" | 221 | 461,131 | `6218de14906c74c3d84dcf04b1696bc71a85c57af960a5047868713319993ec8` |
+| `hidden/` | **Sealed test faults.** Only for agents in the role of a fault writer, and for the checking program | 222 | 486,321 | `b7860ce3c562812e3ed80c42a914afece68d0e9faac2cc5fc9736ef266f01f38` |
 | `results/` | Raw outputs of the runs in `log/runs.md`. They show states that resemble hidden faults | 42 | 105,019 | `52e187311da47be3b7a49f7efea7de5ddad1b35d60ec8d7904c97ba94dbf2699` |
 | `reviews/` | The critics' reviews | 11 | 31,422 | `2c65ca3a250001d800675d38ed1c12f8ddc039347589f74842c9dbc3940c71b8` |
-| `notes/` | Reading notes on earlier work, with links. One holds hints at faults | 8 | 202,371 | `07af1253af04539bc51585c60791e08531516c89d61fccc35ff15932a60aeb40` |
+| `notes/` | Reading notes on earlier work, with links. One names possible faults, so closed | 8 | 202,371 | `07af1253af04539bc51585c60791e08531516c89d61fccc35ff15932a60aeb40` |
 | `bed/` | The test bed with its private tests | 80 | 1,301,288 | `cfc4dc5c15e31e0341c4635b0c20bc97303471bc7b6a3d08b7e5313976792e86` |
 | `briefs/`, `plan/`, `checks/`, `tools/`, `old/`, `archive/` and the pages at the top | Instructions for the writers, sources of the plan pages, helper programs, log, and the full history of the private folder | 37 | about 1.1 million | in `MANIFEST.tsv` |
 

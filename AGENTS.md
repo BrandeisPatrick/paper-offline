@@ -22,16 +22,18 @@ Read `HANDOFF.md`, `plan/GOAL.md`, and the page of the current checkpoint. That 
 2. Two fresh critics see only the goal, the design and the page.
 3. Write the decision on the page and in `log/decisions.md`: go on, change, ask or stop.
 4. Rewrite `HANDOFF.md`, push, and end the session. **A fresh agent takes over from this repository alone;** whatever isn't written here is lost. Only
-   the hidden faults and the private tests live elsewhere (`HANDOFF.md` names the place).
+   the hidden faults, the private tests and a few notes that hint at faults live elsewhere (`work/DATA.md` names the place).
 
 ## Ask Pat first, each time
+
+This is the "wait for my yes" list that the goal speaks of.
 
 What the goal lists, and: renting or spending anything; the first run of a model; opening the final test; publishing or making something public; pushing to `main`, opening or merging a pull request; contacting people; accepting terms or opening an account; deleting what can't
 be made again; running anything on a computer of Pat's.
 
 ## Never
 
-- **Teach a model here with anything made by Claude:** no answers, rankings, scores, rewards, examples or data. Allowed signals are a program that checks facts, human ratings, or an open model whose licence allows it.
+- **Teach a model here with anything made by Claude:** no answers, rankings, scores, rewards, examples or data. Allowed signals are a program that checks facts, human ratings, or an open model whose licence allows it. Whether such a program, the training faults or the prompt may be written by Claude is still open: Pat decides before any training (`plan/GOAL.md`, "Limits").
 - **Break a real machine.** Faults run only inside the emulated machines, in containers with `--network none --cap-drop ALL`. Never touch the network, clock or drivers of the machine you work on.
 - **Let the helper** break into networks, guess passwords, or switch off a firewall, VPN or certificate check.
 - **Handle keys.** Never ask for one in chat, never write one to a file, log or commit. Test passwords are made up.
