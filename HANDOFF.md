@@ -1,17 +1,18 @@
 # Hand-off
 
-**Written December 28, 2026, 01:26 New York time.** This page is rewritten at every hand-off; the history is in `log/`.
+**Written December 28, 2026, 01:27 New York time.** This page is rewritten at every hand-off; the history is in `log/`.
 
 ## Where we are
 
 Checkpoints 1 (referee) and 2 (reach of the commands) are open, both free. No model has been run, nothing trained or rented, $0 spent. The test machines, filter and command list are done; the undo is built, with one retest open. The faults are written and being checked; each full check takes about 25
 minutes, and that is the bottleneck. Numbers: last lines of `log/runs.md`.
 
-**Pat's current order: launch nothing, spend nothing, start no new step.** Finishing what was already running and repairing pages is fine.
+**PAUSED. Pat isn't sure about tonight's research decisions and reviews them again on the next day.** Launch nothing, spend nothing, start no run, not even a free one. Tonight's "yes" to the checkpoints and to two changes of the goal is provisional
+(`log/decisions.md`, last rows) and was not carried out.
 
 ## Next step
 
-Wait for Pat's answers. Then, in this order:
+Wait until Pat has reviewed the decisions and says in their own words what stands. Then, if checkpoints 1 and 2 go on, in this order:
 1. Checkpoint 1: what its page lists under "Next". Meanwhile the checks of the faults go on, repairable kinds first.
 2. Write the missing checks for person-needed kinds (design, section 6, point 5): no single allowed repair, no random pair of them and not the script may cure such a kind. `check_kind.py` has none of these yet.
 3. Checkpoint 2: count the reach, then go on or ask Pat.
@@ -20,7 +21,8 @@ Wait for Pat's answers. Then, in this order:
 
 | Question | Where | Advice |
 |---|---|---|
-| Finish the free stage, or pause everything? | here | Finish it |
+| Which of tonight's decisions stand? Everything below hangs on it | `log/decisions.md` | - |
+| Go on with free checkpoints 1 and 2? | here | Yes |
 | Are the seven checkpoints right? | `checkpoints/` | Yes |
 | The rule for false alarms | `checkpoints/1-referee.md` | Yes |
 | The first question in section 12 of the design | `plan/design/` | Yes |
@@ -43,14 +45,14 @@ Not yet to be asked: the list of commands, because its reach isn't tested yet.
 - The design speaks of about 8 look and 12 repair commands. The frozen list spells them out as 31 and 39 patterns.
 - `work/bed/list/README.md` is part of the frozen list. Even a typo there turns the lock check red.
 - Building the images from scratch is not tested from end to end. The ready-made disks in the private data set work.
-- The disks made with the latest build recipe have not been started yet; that run is queued.
+- The disks made with the latest build recipe have not been started yet.
 
 ## What still runs
 
-Only in the cloud session that wrote this page, on its own machine. If that session is gone, so are these:
-- Three agents who check their faults, until 05:30 New York time on December 28 at the latest. Results are saved to the private data set about every hour.
-- Two queued runs of the main session: undo cut off on the server, start of the newest disks.
-- A scheduled task, "Offline helper: hourly night check", that wakes that session every hour. It must be deleted on December 28 at 10:00 New York time.
+Only in the cloud session that wrote this page, on its own machine:
+- Up to four check runs of hidden kinds, which end by themselves by about 02:00. Their writers then save their state and stop.
+
+Nothing else runs, and nothing starts by itself.
 
 Until these end, the running copy of the test bed is in that session's private folder; `work/bed/` here is the same code without the private tests.
 
