@@ -1,6 +1,6 @@
 # Hand-off
 
-**Written December 28, 2026, 16:14 New York time.** This page is rewritten at every hand-off; the history is in `log/`.
+**Written December 28, 2026, 17:44 New York time.** This page is rewritten at every hand-off; the history is in `log/`.
 
 ## Where we are
 
@@ -16,10 +16,11 @@ minutes, and that is the bottleneck. Numbers: last lines of `log/runs.md`.
 
 If checkpoints 1 and 2 go on afterwards, in this order:
 
-1. Read the end of `LOG.md` in the private data set: a few points about the test bed that the writers found and nobody has looked into. Each writer's `STATE.md` there says how to go on with the faults; only an agent in that role opens it.
+1. Read the end of `LOG.md` in the private data set: a few points about the test bed that the writers found and nobody has looked into. How to go on with the faults, across all writers, stands in `hidden/README.md` there; only an agent in the role of a writer opens it.
 2. Checkpoint 1: what its page lists under "Next". Meanwhile the checks of the faults go on, repairable kinds first.
 3. Write the missing checks for person-needed kinds (design, section 6, point 5): no single allowed repair, no random pair of them and not the script may cure such a kind. `check_kind.py` has none of these yet.
-4. Checkpoint 2: count the reach, then go on or ask Pat.
+4. Put the collection of faults in order, in the role of a writer: better sources for 19 kinds, a decision on 4 groups that look like the same fault twice, the missing lists of facts. Without this the design's 40 repairable and 16 person-needed kinds aren't reached (`work/DATA.md`, "What is missing").
+5. Checkpoint 2: count the reach, then go on or ask Pat.
 
 ## Open decisions, all Pat's
 
@@ -29,9 +30,10 @@ If checkpoints 1 and 2 go on afterwards, in this order:
 | Are the seven checkpoints right? | `checkpoints/` | Yes |
 | Replay a possible false alarm before counting it as harm? Becomes version 2 of the goal | `checkpoints/1-referee.md` | Yes |
 | May the helper bring damaged certificates or client settings back to their healthy state? Becomes version 2 of the goal | `plan/DESIGN.md`, section 12, first question | Yes |
-| Finish free checkpoints 1 and 2, or stay paused? | here | Finish them |
+| Finish free checkpoints 1 and 2, or stay paused? | here | Finish them, and repair the collection of faults on the way |
+| Which base model? None could be shown to be free of Claude output in its own training; Anthropic names the family of the best-scoring one, Qwen3.5 | `work/DATA.md`, "Allowed use" | Stay with Qwen3-4B-Instruct-2507: its family isn't named. Needed before checkpoint 3 |
 | The public pages hint at the hidden faults: the approved plan lists the ten families with their counts, and the design names one group: damaged certificates and client settings. Leave it, or take it out, which means rewriting the history? | `plan/approved-plan-2026-12-27.html`, `plan/DESIGN.md` | Leave it. The hints are broad, and whoever writes the script never opens this repository |
-| May agents keep `main` up to date without asking each time? | here | Yes |
+| May agents keep `main` up to date without asking each time? Pat allowed it once so far, for the data card, the hand-off and the logs | here | Yes |
 
 Not yet to be asked: the list of commands, because its reach isn't tested yet.
 
@@ -73,7 +75,7 @@ Nothing. No test machine, no agent, no scheduled task. `work/bed/` is the same c
 | What | Name | Holds |
 |---|---|---|
 | This repository | `main` shows the current plan, `claude/stage-a` is the working branch | Everything public |
-| Pat's private Hugging Face data set | `paper-offline-private` | Hidden faults, ready disks, raw results, reviews, detailed log, briefs for the agents. What is where, with sizes and checksums: `work/DATA.md`. Start with `HANDOVER.md` there |
+| Pat's private Hugging Face data set | `paper-offline-private` | Curated hand-over data: sources, results, sealed faults, ready disks, reviews, log. Data card with sizes, checksums and what is missing: `work/DATA.md`. Start with `README.md` and `HANDOVER.md` there |
 | Pat's Runpod account | needed from checkpoint 5 | Not in use |
 | Pat's repository for manuscripts | `manuscripts` | Nothing from this project yet |
 
