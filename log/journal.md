@@ -1,0 +1,22 @@
+# Journal
+
+Only added to, never edited; a wrong entry gets a new line. New York time. Entries up to December 28, 01:15 were copied from the private work log when this page was made; what could hint at a hidden fault or a review was left out.
+
+- 2026-12-27 18:21 Project started. Reading, search for earlier work, plan.
+- 2026-12-27 19:05 Plan ready, backed by two independent critics after three rounds. Work stopped until approval.
+- 2026-12-27 20:42 Goal and stage A ($0) approved. Goal locked.
+- 2026-12-27 20:58 Two emulated machines start, pause, save and restore together in a container without network.
+- 2026-12-27 21:40 Test design finished after three rounds with two fresh critics. Command list written by an agent that had seen no fault. Filter written and attacked.
+- 2026-12-27 21:54 Wi-Fi works between the two machines. An access point inside the broken machine was rejected, because a helper could see or break it.
+- 2026-12-27 21:57 The first undo took 76 s because it read the whole machine a dozen times. Rewritten: 5 to 24 s.
+- 2026-12-27 23:00 Command list frozen, before any fault existed.
+- 2026-12-27 23:02 Three agents started to write faults, each in a private folder. Three instead of one, only to save time.
+- 2026-12-27 23:16 One bug in the undo: a repair command that was still running wrote a leftover file after the undo. The undo now stops running repairs first.
+- 2026-12-27 23:20 Two mistakes in the test bed, found by a fault writer and fixed: the rule "no trace of the break" matched the word fault inside "default", and the client was started without `/etc/environment`. Check runs before 23:40 that failed only the first
+  rule count as passed for it.
+- 2026-12-28 00:05 Tried to make the emulated start cheaper. First measurement looked a third better, the repeat showed no gain. Nothing changed. The extra machines slowed the other runs for about 40 minutes.
+- 2026-12-28 00:10 Extra cloud machines for the tests were not permitted. Everything stays on one machine.
+- 2026-12-28 00:53 A fresh agent read only the public pages and found two errors, both fixed: the draw ignored "final only" families for person-needed kinds, and newly built disks would have had certificates that are not valid yet on the machines' fixed clock.
+  Nothing had been drawn.
+- 2026-12-28 01:15 Seven checkpoints proposed after three rounds with two fresh critics; both back the third version. The odds show that the reach of the command list is the weakest point.
+- 2026-12-28 01:30 Repository rebuilt after the framework that Pat approved for all research projects: files moved, nothing deleted, history kept. Replaced pages are in `log/old/`.

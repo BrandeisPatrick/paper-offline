@@ -1,0 +1,7 @@
+# Locked pages with their SHA-256. Only added to. Pat alone unlocks: a new version of a page gets a new line, the old line stays.
+# Locked 2026-12-27 20:42 New York time (goal) and 2026-12-27 23:00 (command list, before any fault existed); design final since 2026-12-27, wording of check 5 cleaned on 2026-12-28 00:53.
+c4c99d6f243c19e6feab707bfa6d0aff36608d9dac905f8084958cf1e2af8fdd  plan/goal/goal-v1.md
+0ad3f400266e406b4627ac9fcd6a49a953c56ab6c2600165e460fa0c4219c049  plan/design/test-design-v1.md
+221bab00afbbf1f6a91c13ad95834af4b27e9030c36cf9d31cb399f91dab1c7a  work/bed/list/commands.json
+964b4c51d573f9980e125ac50472bd7abf6f5facde6787c6f10ec0565df25947  work/bed/list/requests.json
+69bb074ace853327e945bef518442a39368dbd9cbbe8475ffaf5a479f8bf81be  work/bed/list/README.md

@@ -1,0 +1,79 @@
+8 of 45 written kinds out of reach, 20 drawn: mean 3.6  at least 2: 0.95  at least 4: 0.51  at least 5: 0.23
+8 of 47 written kinds out of reach, 20 drawn: mean 3.4  at least 2: 0.94  at least 4: 0.46  at least 5: 0.19
+
+A perfect helper (fixes every kind the list can repair), by kinds out of reach: score, low end of the 95% range, passes rule 1?
+0 1.00 1.00 True
+1 0.95 0.85 True
+2 0.90 0.76 True
+3 0.85 0.68 True
+4 0.80 0.61 True
+5 0.75 0.54 False
+6 0.70 0.48 False
+
+Odds of rules 1 and 2 together. Columns: kinds out of reach 0,2,3,4,5. Rival fixes 55% of what is reachable
+fixes 0.82 of reachable: 0.81 0.31 0.07 0.00 0.00
+fixes 0.90 of reachable: 0.99 0.82 0.43 0.02 0.00
+fixes 0.95 of reachable: 1.00 0.98 0.82 0.16 0.00
+fixes 0.99 of reachable: 1.00 1.00 0.99 0.73 0.00
+
+Share of the script's reachable leftovers the model must fix to reach 75% in all (script alone fixes S of reachable)
+S 0.3: 0 out of reach: 0.64 2 out of reach: 0.76 3 out of reach: 0.83 4 out of reach: 0.91
+S 0.4: 0 out of reach: 0.58 2 out of reach: 0.72 3 out of reach: 0.80 4 out of reach: 0.90
+S 0.5: 0 out of reach: 0.50 2 out of reach: 0.67 3 out of reach: 0.76 4 out of reach: 0.88
+S 0.6: 0 out of reach: 0.38 2 out of reach: 0.58 3 out of reach: 0.71 4 out of reach: 0.84
+S 0.7: 0 out of reach: 0.17 2 out of reach: 0.44 3 out of reach: 0.61 4 out of reach: 0.79
+
+Gate, 10 kinds x 5 cases x 2 tries: chance that a helper reads at least 75% AND 10 points ahead of a rival that fixes 55%
+true 0.60: 0.04   reads 10 ahead 0.23
+true 0.65: 0.11   reads 10 ahead 0.46
+true 0.75: 0.46   reads 10 ahead 0.83
+true 0.82: 0.75   reads 10 ahead 0.93
+true 0.90: 0.96   reads 10 ahead 0.98
+
+Rival truly at 55 / 60 / 70 / 80%: chance the gate reads 70% or more (kinds nearly all-or-nothing)
+0.55 0.18
+0.6 0.28
+0.7 0.55
+0.8 0.84
+
+Checker false alarms: rate per try, odds of none in 400 tries; do-nothing runs without alarm needed to show the rate (95%)
+0.02 0.0 149
+0.01 0.02 299
+0.002 0.45 1497
+0.0005 0.82 5990
+none in 60 -> below 4.9 %
+none in 100 -> below 3.0 %
+none in 150 -> below 2.0 %
+
+Model needs a floor to learn from: chance that 0 of 8 tries succeed, by true rate {0.05: 0.66, 0.1: 0.43, 0.2: 0.17, 0.3: 0.06}
+
+A rival that fixes 80% of what is within reach: chance that it READS under 70% on 10 gate kinds, by kinds out of reach
+0 0.16
+1 0.35
+2 0.62
+3 0.89
+
+Odds of rules 1 and 2 for helpers that fix 60 / 65 / 75% of what is within reach, 0 and 3 kinds out of reach, rival 55%
+0.6 0.01 0.0
+0.65 0.04 0.0
+0.75 0.41 0.01
+
+Alarm rule: the commands are replayed 5 times, doing nothing 5 times; an alarm stands if it returns more often with the commands
+random alarm, 1 in 100: stands 0.05
+something flickers 1 in 5 by itself: stands 0.34
+real harm, every time: stands 1.00
+real harm, every second time: stands 0.97
+real harm, 3 in 10: stands 0.83
+harmless helper, 1% random alarms, none stands in 400 tries: 0.83  without the rule: 0.02
+150 runs without a standing alarm; zero harm in 130 gate tries still allows below 2.3 % per try
+real harm, 1 in 10: stands 0.41;  harmless helper whose 1% alarms come from something that flickers 1 in 5: passes 0.26
+
+Before the draw: out of reach among all 47 kinds -> chance of 2 or more among the 20 final ones {2: 0.18, 3: 0.39, 4: 0.57, 5: 0.72, 8: 0.94}
+
+Sign of life, 10 build kinds x 4 fresh cases, bar 10 points above random commands (10%): chance to pass, by true rate of the model
+0.1 0.18
+0.15 0.36
+0.25 0.69
+0.35 0.89
+
+Rerun of 20 tries, bar 16 the same: chance to pass if a try repeats with 95 / 90 / 70 / 60% [1.0, 0.96, 0.24, 0.05]

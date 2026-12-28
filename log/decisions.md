@@ -1,0 +1,13 @@
+# Decisions
+
+Only added to, never edited. Pat's exact words are in the private log.
+
+| Date (New York) | Who | Decision |
+|---|---|---|
+| 2026-12-27 19:28 | Pat | Plans, code, literature notes and shareable data are public here. Hidden test questions, ratings, reviews and work logs are private on Pat's Hugging Face account |
+| 2026-12-27 20:42 | Pat | Goal approved as `goal-v1.md`, with one undone slip allowed on 20 healthy machines. Stage A approved at $0. The $15, $13 and $32 are not approved |
+| 2026-12-27 21:40 | Main session | Test design final after two critics. Not every critic point needed Pat; the two that do are in `checkpoints/1-referee.md` and in section 12 of the design |
+| 2026-12-27 23:00 | Main session | Command list frozen; the one allowed revision was not used |
+| 2026-12-28 00:41 | Pat | Launch nothing new. Update the repository so that any agent can pick up the work |
+| 2026-12-28 01:15 | Main session | Rule added to the check of a kind: a person-needed kind needs a request from the menu, as the design says. No kind had been accepted under the old check |
+| 2026-12-28 01:16 | Pat | Shared framework for all research repositories approved: this layout, the drift rules, a page per checkpoint, a fresh agent after each. This paper's checkpoints go in as "proposed". Whether to finish the free stage or pause stays open; no new step, no spending |

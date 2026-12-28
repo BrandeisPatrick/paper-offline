@@ -1,0 +1,13 @@
+# Free check: turns red when a locked page or an old log line is changed. Reads only, needs no key.
+name: locked pages
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  locks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - run: python3 work/tools/check_locks.py

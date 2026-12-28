@@ -16,26 +16,17 @@ flowchart LR
 ```
 *Illustration of the design, not of a finished product.*
 
-**State on December 28, 2026:** the goal is locked and stage A of four is under way, at no cost. No model has been run, nothing has been trained or rented.
-
-## Start here
-
-| If you want to know | Read |
+| Open | To find |
 |---|---|
-| How to pick this project up, and the rules you must follow | [`AGENTS.md`](AGENTS.md) |
-| Where things stand today, what works, what failed, what is next | [`PROGRESS.md`](PROGRESS.md) |
-| The plan, stage by stage, with cost and approval | [`PLAN.md`](PLAN.md) |
-| The locked goal, pass marks and stop rules | [`GOAL.md`](GOAL.md) |
-| How the test works, in detail | [`bed/DESIGN.md`](bed/DESIGN.md) |
-| How to run the test machines | [`bed/README.md`](bed/README.md) |
+| [`HANDOFF.md`](HANDOFF.md) | **Start here to go on with the work:** where we are, the next step, traps |
+| [`AGENTS.md`](AGENTS.md) | The rules, and the rules against drift |
+| [`plan/goal/`](plan/goal/) | The locked goal, pass marks and stop rules. The highest version counts |
+| [`plan/design/`](plan/design/) | How the test works. Where the text says `GOAL.md`, it means the goal above |
+| [`plan/approved-plan-2026-12-27.html`](plan/approved-plan-2026-12-27.html) | The full plan as approved, with earlier work, data sets, prices and risks. Download it and open it in a browser |
+| [`checkpoints/`](checkpoints/) | The research questions in order, one page each |
+| [`log/`](log/) | Journal, runs and decisions. Only added to, never edited. `log/old/` keeps replaced pages |
+| [`work/bed/`](work/bed/) | The test machines, filter, undo and checker, and how to run them |
+| [`work/checks/`](work/checks/) | Calculations of odds, and the program that draws the split of faults |
+| [`paper/`](paper/) | The manuscript, once there is one |
 
-| Folder | What is in it |
-|---|---|
-| `bed/` | The test bed: a pair of emulated machines in a container without network, with filter, undo and checker |
-| `bed/list/` | The only commands a helper may use. Frozen before any fault was written; fingerprint in `bed/list/FROZEN.txt` |
-| `checks/` | Simulation behind the odds of passing; the program that draws the split of fault kinds |
-| `plan/index.html` | The full approved plan as a web page, with earlier work, data sets, prices and risks. Download it and open it in a browser |
-
-**Not here:** the test faults, the reviews and the work log. The faults stay private until the final test is done, so that they can't leak into a script, a prompt or a model.
-
-No licence has been chosen yet.
+The test faults, the reviews and the detailed work log are private until the final test is done, so that they can't leak into a script, a prompt or a model. No licence has been chosen yet.
