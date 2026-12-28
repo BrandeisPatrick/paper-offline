@@ -1,0 +1,14 @@
+[connection]
+id=Wired connection 1
+uuid=5a7a1c9e-52a7-4a1f-9d57-0b4f3b0c7711
+type=ethernet
+autoconnect-priority=-999
+
+[ethernet]
+
+[ipv4]
+method=auto
+
+[ipv6]
+addr-gen-mode=default
+method=auto

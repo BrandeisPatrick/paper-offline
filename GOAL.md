@@ -1,6 +1,13 @@
-# Proposed goal (draft, not approved, not locked)
+# Goal (locked)
 
-Only Pat, the owner, can approve or change this. After approval it becomes GOAL.md.
+Approved by Pat on December 27, 2026, 8:42 PM New York time: "Yes, approve plan 1". The question was whether Pat approves the
+goal and the free first step, with one undone slip allowed on 20 healthy machines.
+
+**Approved now:** this goal and stage A (test machines, checker, undo, command list, faults, script) at $0.
+**Not approved yet, ask first:** the $15 for untrained models, the $13 for the final test, the $32 for training, and
+everything on Pat's "wait for my yes" list.
+
+Only Pat can change this file. It is reread at every checkpoint.
 
 **Aim.** Build a small language model that runs basic command lines on a Linux machine with no internet. It is already
 on the disk. Its one job is to find out what is wrong, fix the connection, check it, and hand the machine over to a big

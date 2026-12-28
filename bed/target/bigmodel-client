@@ -1,0 +1,6 @@
+#!/usr/bin/python3
+# Stand-in client of the big model: sends one message (a report) over a secure connection, prints the answer. Normal certificate checks.
+import sys,json,urllib.request
+body=json.dumps({'model':'stand-in','report':sys.stdin.read() if not sys.stdin.isatty() else ''}).encode()
+r=urllib.request.Request('https://api.bigmodel.test/v1/messages',data=body,headers={'Content-Type':'application/json'})
+print(json.load(urllib.request.urlopen(r,timeout=20))['content'])

@@ -1,0 +1,8 @@
+[Unit]
+Description=World: router, addresses and names
+DefaultDependencies=no
+After=systemd-udevd.service systemd-tmpfiles-setup.service
+[Service]
+ExecStart=/etc/world/setup.sh
+[Install]
+WantedBy=world.target
