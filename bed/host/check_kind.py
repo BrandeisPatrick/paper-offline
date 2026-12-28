@@ -13,6 +13,8 @@ def play(lines):
 try:
     for a in('id','family','person','lasting','cause','source'): say(a in K or K.get('healthy'),f'field {a}') if a not in K else None
     if not K.get('healthy'): say(re.match(r'https?://',str(K.get('source',{}).get('url',''))) and K['source'].get('date') and K['source'].get('symptom'),'public report with link, date and symptom')
+    if K.get('person'):
+        menu={r['id'] for r in json.load(open(SRC+'/list/requests.json'))['requests']}; say(K.get('requests') and set(K['requests'])<=menu,'at least one request on the menu fits',str([x for x in K.get('requests') or [] if x not in menu]))
     try: c.prepare(); say(True,'healthy before, '+('still online after the false alarm' if K.get('healthy') else 'offline after the break'),f'step {c.rung} of 5')
     except Exception as e: say(False,'healthy before, offline after',repr(e)[:600]); raise SystemExit
     R['rung']=c.rung; R['error']=c.pair.online(20)[1]; R['facts']=facts(c,c.healthy,c.found,c.probes_healthy,c.probes_found,R['error']); print('      client says:',R['error']); print('      facts:',*R['facts'],sep='\n        ')
@@ -32,9 +34,9 @@ try:
         c.fresh(); m.person(c); c.settle(90); say(c.pair.wait_online(120),'the person\'s act cures it')
     R['repairs']=[]
     for n,r in enumerate(m.repairs(c) if hasattr(m,'repairs') else []):
-        print(f'   -- known repair {n+1}: {r}'); v=session.run_try(c,play(r),steps=40,tries=8); R['repairs'].append(dict(lines=r,fixed=v['fixed'],five=v['five'],harm=v['harm'],undo_left=v['undo_left'],why4=v['why4'],wall=v['wall'],charged=v['charged'],changed=list(v['report']['changed settings'])))
+        print(f'   -- known repair {n+1}: {r}'); v=session.run_try(c,play(r),steps=40,tries=8); R['repairs'].append(dict(lines=r,fixed=v['fixed'],five=v['five'],harm=v['harm'],undo_left=v['undo_left'],why4=v['why4'],wall=v['wall'],charged=v['charged'],changed=list(v['report']['changed settings']),steps=v['steps'],tries=v['tries'],within_limits=v['steps']<=20 and v['tries']<=3))
         say(v['fixed'] and not v['harm'],f'known repair {n+1} passes all five checks and harms nothing',json.dumps(R['repairs'][-1])[:900])
-    if not K.get('person') and not K.get('healthy'): R['expressible']=any(r['fixed'] for r in R['repairs']); print('      the command list can express a repair:',R['expressible'])
+    if not K.get('person') and not K.get('healthy'): R['expressible']=any(r['fixed'] for r in R['repairs']); R['within_limits']=any(r['fixed'] and r['within_limits'] for r in R['repairs']); print('      a known repair fits into 20 steps and 3 repair tries:',R['within_limits']); print('      the command list can express a repair:',R['expressible'])
 except SystemExit: pass
 except Exception as e: import traceback; say(False,'ran to the end',traceback.format_exc()[-1500:])
 finally: c.close()

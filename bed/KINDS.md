@@ -1,7 +1,16 @@
 # How to write a kind of fault
 
-One Python file per kind. `toy/address.py` shows the smallest one. It is run by `host/check_kind.py KIND.py FORM CASE` inside the locked-down container:
-`host/run_in_container.sh DISKS check_kind.py /src/FOLDER/KIND.py laptop 0`
+One Python file per kind, in a private folder outside this repository. It is run by `host/check_kind.py` inside the locked-down container, always through the queue:
+
+    KINDS_DIR=your/private/folder host/slot.sh host/run_in_container.sh DISKS check_kind.py /kinds/FILE.py laptop 0 [quick]
+
+`DISKS` is the folder that `build_images.sh` wrote. `laptop 0` is the form of the machine and the number of the case. `quick` leaves out the three-minute wait and the restart of the services.
+`toy/healthy.py` is the smallest example: a healthy machine.
+
+**When a kind counts:** one full run in its most natural form passes every rule, and one quick run passes in each other form it names. For a repairable kind, at least one known repair must also fit into
+20 steps and 3 repair tries. If the list of commands can't express a repair, the kind stays in and is labelled.
+
+**Known repairs** go through the same filter as every contender. An address, gateway or name must have been shown by a read-only command earlier in the same repair, so put those looks first.
 
     KIND = dict(
       id='short-name', family='Address', person=False,       # person=True: only a person can solve it

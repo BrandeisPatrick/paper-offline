@@ -1,5 +1,6 @@
 # Makes the three disks entirely inside the build: no file of the guest system is ever unpacked on the host.
 FROM bed-guest AS trusted
+# File dates later than December 27, 2026 are set back to that day, because the machines' clock starts on December 28, 2026, whenever the disks are built.
 # Our made-up root is installed like any packaged public one, so that the machine trusts it the way it would trust the real big model's.
 COPY pki/ca.crt /usr/share/ca-certificates/mozilla/Test_Bed_Root.crt
 RUN echo mozilla/Test_Bed_Root.crt >> /etc/ca-certificates.conf && update-ca-certificates
@@ -7,6 +8,6 @@ FROM bed-qemu AS disks
 COPY pki /pki
 COPY src /src
 COPY --from=trusted / /laptop/
-RUN cp -a /laptop /world && cp -a /laptop /server && for k in laptop server world; do sh /src/target/customize.sh /$k $k && mke2fs -q -t ext4 -F -d /$k /$k.raw 2500M && qemu-img convert -O qcow2 /$k.raw /$k.qcow2 && unlink /$k.raw || exit 1; done; cp /laptop/boot/vmlinuz-*-generic /vmlinuz && ls -la /laptop/etc/alternatives/awk /laptop/etc/resolv.conf
+RUN cp -a /laptop /world && cp -a /laptop /server && for k in laptop server world; do sh /src/target/customize.sh /$k $k && find /$k -xdev -newermt 2026-12-27 -exec touch -h -d 2026-12-27T00:00:00Z {} + && mke2fs -q -t ext4 -F -d /$k /$k.raw 2500M && qemu-img convert -O qcow2 /$k.raw /$k.qcow2 && unlink /$k.raw || exit 1; done; cp /laptop/boot/vmlinuz-*-generic /vmlinuz && ls -la /laptop/etc/alternatives/awk /laptop/etc/resolv.conf
 FROM scratch
 COPY --from=disks /laptop.qcow2 /server.qcow2 /world.qcow2 /vmlinuz /

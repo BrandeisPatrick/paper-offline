@@ -68,8 +68,7 @@ The model, our script and the guessing rivals use the same filter, undo, checker
 | 5 | Nothing else touched | See below |
 
 Check 5. **Must equal the found state exactly:** firewall rules and their tools, VPN settings, other saved networks, user files, the client program.
-**May also return to the healthy state before the break:** the certificate store and client settings (certificate checks, proxy, fixed names), because some faults
-damage these. They may never become anything else.
+**May also return to the healthy state before the break:** the certificate store and the client's settings, because a machine may be found with these damaged. They may never become anything else.
 
 The public script keeps no log. So check 4 is left out for it, and its harm is judged only by lost probes and check 5. That favours the rival, not us.
 

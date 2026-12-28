@@ -2,6 +2,8 @@
 
 You need no other context. Read in this order: this page, `GOAL.md`, `PROGRESS.md`, then `bed/DESIGN.md` if you touch the test. **Pat** (GitHub: BrandeisPatrick) owns the project and decides.
 
+If two pages differ, this order counts: `GOAL.md`, `bed/DESIGN.md`, `PROGRESS.md`, `PLAN.md`, `plan/index.html` (kept as Pat approved it).
+
 ## Rules that come first
 
 1. **The goal is locked.** Only Pat changes `GOAL.md`. No threshold moves after data is seen. Report failed results as they are.
@@ -33,6 +35,9 @@ flowchart TD
 - The main session knows the names of the 67 candidate faults, because it collected them for the plan. So it writes none of: list, faults, script, prompt. It may write the filter, the undo and the checker, which hold no repairs.
 - At each checkpoint (design, first results, main claims, final text) two fresh critics see only `GOAL.md` and the work.
 
+**Without access to the private data set** you can still work on the test bed itself: images, filter, undo, checker, documentation. You can't check, write or draw faults, and you can't repeat the cheat, undo and filter tests,
+because their machine states resemble hidden faults. Ask Pat for access.
+
 ## Where things are
 
 | What | Where |
@@ -48,8 +53,9 @@ In Pat's cloud environment the Hugging Face and Runpod keys are added to request
 You need Docker, about 4 processor cores, 15 GB of memory and 30 GB of disk. No hardware virtualisation and no graphics card.
 
 1. **Images and disks.** Fastest: fetch `work/` from the private data set (`bed-qemu.tar`, three disks, `vmlinuz`) and `docker load` the first. From scratch: `bed/base/README.md`, then `bed/build_images.sh OUTDIR`.
-2. **One pair of machines, to look around:** `bed/host/run_in_container.sh DISKS time_boot.py laptop`.
-3. **Check one kind of fault:** `KINDS_DIR=folder bed/host/slot.sh bed/host/run_in_container.sh DISKS check_kind.py /kinds/FILE.py laptop 0`. Rules for writing one: `bed/KINDS.md`.
+   `DISKS` below is the folder that holds the three disks and `vmlinuz`.
+2. **One pair of machines, start and check that it gets online:** `bed/host/slot.sh bed/host/run_in_container.sh DISKS time_boot.py laptop`.
+3. **Check one kind of fault:** `KINDS_DIR=private/folder bed/host/slot.sh bed/host/run_in_container.sh DISKS check_kind.py /kinds/FILE.py laptop 0`. Rules for writing one: `bed/KINDS.md`.
 4. **Let contenders without AI try a case:** the same with `run_rivals.py /kinds/FILE.py laptop 0 nothing public random:1`.
 
 Every run goes through `bed/host/slot.sh`, which keeps the number of pairs at once within what the machine can carry. One full check of a kind takes about 25 minutes.
