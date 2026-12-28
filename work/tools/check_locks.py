@@ -13,7 +13,8 @@ for l in open(LOCK):
     w=l.split()
     if not w or w[0]=='#': continue
     if w[0]=='accepted': accepted.add(w[1]); continue
-    locked[w[1]]=w[0]
+    if w[1] in locked: bad.append(f'{w[1]} has a second line in {LOCK}; a changed page needs a new file name, such as -v2')
+    locked.setdefault(w[1],w[0])
 for name,want in locked.items():
     p,part=(name.split('#')+[''])[:2]
     if not os.path.exists(p): bad.append(f'{p} is locked and gone'); continue

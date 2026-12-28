@@ -5,7 +5,7 @@ Read `HANDOFF.md`, the goal in `plan/goal/`, and the page of the current checkpo
 ## Against drift
 
 1. **Only Pat changes** the question, a pass rule, the data that counts, or the budget.
-2. If the work needs such a change: stop and ask. After Pat's yes write a new version (`goal-v2.md`), keep the old one, and add a line to `log/decisions.md`.
+2. If the work needs such a change: stop and ask. After Pat's yes write a new version under a new name (`goal-v2.md`, `1-referee-v2.md`), lock it in `plan/LOCKED.txt`, keep the old one, and add a line to `log/decisions.md`.
 3. Results seen before a change of the goal are only hints. They can't count as proof for the new goal.
 4. Prediction and pass rule are pushed before the run. Nobody edits them afterwards.
 5. After each result a fresh agent sees only the goal and the result, and answers: does this still serve the goal, and was a rule bent?
