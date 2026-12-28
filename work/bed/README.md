@@ -27,7 +27,7 @@ You need Docker, about 4 processor cores, 15 GB of memory and 30 GB of disk. No 
 3. **Check one kind of fault:** `KINDS_DIR=private/folder host/slot.sh host/run_in_container.sh DISKS check_kind.py /kinds/FILE.py laptop 0`. How to write one, and when it counts: `KINDS.md`.
 4. **Let rivals without AI try a case:** the same with `run_rivals.py /kinds/FILE.py laptop 0 nothing public random:1`
 
-Every run goes through `host/slot.sh`, which keeps the number of pairs at once within what the machine can carry (a number in the file `count` of its folder, 3 if there is none). A pair uses 2 to 2.7 GB.
+Every run goes through `host/slot.sh`, which keeps the number of pairs at once within what the machine can carry (a number in the file `count` of its folder, 3 if there is none; five is the most our 4-core machine carried). A pair uses 2 to 2.7 GB.
 
 The tests of undo, cheats and filter are private until the final test is done, because their states resemble hidden faults.
 

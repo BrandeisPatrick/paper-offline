@@ -1,10 +1,10 @@
 # Hand-off
 
-**Written December 28, 2026, 01:30 New York time.** This page is rewritten at every hand-off; the history is in `log/`.
+**Written December 28, 2026, 01:26 New York time.** This page is rewritten at every hand-off; the history is in `log/`.
 
 ## Where we are
 
-Checkpoints 1 (referee) and 2 (reach of the commands) are open, both free. No model has been run, nothing trained or rented, $0 spent. The test machines, filter, undo and command list are done. The faults are written and being checked; each full check takes about 25
+Checkpoints 1 (referee) and 2 (reach of the commands) are open, both free. No model has been run, nothing trained or rented, $0 spent. The test machines, filter and command list are done; the undo is built, with one retest open. The faults are written and being checked; each full check takes about 25
 minutes, and that is the bottleneck. Numbers: last lines of `log/runs.md`.
 
 **Pat's current order: launch nothing, spend nothing, start no new step.** Finishing what was already running and repairing pages is fine.
@@ -12,9 +12,9 @@ minutes, and that is the bottleneck. Numbers: last lines of `log/runs.md`.
 ## Next step
 
 Wait for Pat's answers. Then, in this order:
-1. Finish the checks of the faults, repairable kinds first, and count the reach (`checkpoints/2-reach.md`).
-2. Finish checkpoint 1: the cut-off undo on the server, cheats on Wi-Fi and server, a fresh agent that tries to fool the checker, then the counted runs.
-3. Write the one missing check for person-needed kinds: random pairs of allowed commands must not cure them (design, section 6, point 5).
+1. Checkpoint 1: what its page lists under "Next". Meanwhile the checks of the faults go on, repairable kinds first.
+2. Write the missing checks for person-needed kinds (design, section 6, point 5): no single allowed repair, no random pair of them and not the script may cure such a kind. `check_kind.py` has none of these yet.
+3. Checkpoint 2: count the reach, then go on or ask Pat.
 
 ## Waiting for Pat
 
@@ -23,7 +23,7 @@ Wait for Pat's answers. Then, in this order:
 | Finish the free stage, or pause everything? | here | Finish it |
 | Are the seven checkpoints right? | `checkpoints/` | Yes |
 | The rule for false alarms | `checkpoints/1-referee.md` | Yes |
-| May damaged certificates or client settings be brought back to healthy? | `checkpoints/1-referee.md` | Yes |
+| The first question in section 12 of the design | `plan/design/` | Yes |
 | May this branch become `main`? Until then `main` shows the first version only | here | Yes |
 
 Not yet to be asked: the list of commands, because its reach isn't tested yet.
@@ -37,9 +37,10 @@ Not yet to be asked: the list of commands, because its reach isn't tested yet.
 
 ## Traps
 
-- More machine pairs at once make every start several times slower. Always use `host/slot.sh`; five slots is the most this machine carried.
+- More machine pairs at once make every start several times slower. Always use `host/slot.sh`.
 - The clock inside the test machines starts on December 28, 2026, noon UTC. Certificates and file dates are made to fit.
 - A check can fail through the test bed and not through the fault. Twice a writer found a mistake in the bed; read the reason before throwing a kind out.
+- The design speaks of about 8 look and 12 repair commands. The frozen list spells them out as 31 and 39 patterns.
 - `work/bed/list/README.md` is part of the frozen list. Even a typo there turns the lock check red.
 - Building the images from scratch is not tested from end to end. The ready-made disks in the private data set work.
 - The disks made with the latest build recipe have not been started yet; that run is queued.
@@ -59,7 +60,7 @@ Until these end, the running copy of the test bed is in that session's private f
 |---|---|---|
 | This repository, working branch | `claude/stage-a` | Everything public |
 | Pat's private Hugging Face data set | `paper-offline-private` | Hidden faults (`hidden/`), ready disks (`work/`), reviews, detailed log, briefs for the agents. Start with `HANDOVER.md` there |
-| Pat's Runpod account | needed from checkpoint 5 | Not in use. $300 is the limit for all of Pat's projects together |
+| Pat's Runpod account | needed from checkpoint 5 | Not in use |
 | Pat's repository for manuscripts | `manuscripts` | Nothing from this project yet |
 
 In Pat's cloud environment the keys for Hugging Face and Runpod are added on the way, so no agent handles them. Elsewhere, ask Pat.

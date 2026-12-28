@@ -6,7 +6,7 @@
 Can anyone reach the goal with this list of commands?
 
 ## Prediction
-About 8 of 47 repairable kinds are out of reach, and 3 or 4 of the 20 final ones.
+About 8 of 47 repairable kinds are out of reach, and 3 or 4 of the 20 final ones. *Not a blind guess: it repeats what the writers of the faults think.*
 
 ## Test
 For every kind, a known repair goes through the same filter, undo rules, 20 steps and 3 repair tries as the helper. The number out of reach is counted over all kinds first. Then a program draws build, gate and final kinds and prints how many are out of
@@ -30,9 +30,9 @@ A helper that repairs 65%, nearer to the guess in 7, has about 4% at best.
 **Pat's choice before the draw, if 4 or more are out of reach:**
 - **(a) Keep the list.** Strictest. Likely a miss that says more about the list than about the model.
 - **(b) One more blind round (advice).** A new agent who has seen no fault, and is told only that about one in six known repairs couldn't be written, may add commands. The list is frozen again, checkpoint 1 is repeated for the new commands, and every kind is checked
-  again, also those that need a person. The fingerprint of the faults is recorded only after that, so nobody can know the draw beforehand. The reach of both lists is published. This departs from the design, and it may not help. If 4 or more are
+  again, also those that need a person. The fingerprint of the faults is recorded only after that, so nobody can know the draw beforehand. The reach of both lists is published. This departs from the design and needs a new version of it. It may not help. If 4 or more are
   still out of reach, Pat chooses between (a) and (c).
-- **(c) Test only kinds within reach,** with the list's reach as a second headline number. Shows the model's skill most clearly, but the claim is smaller, it departs from the design, and at least one more kind must be written.
+- **(c) Test only kinds within reach,** with the list's reach as a second headline number. Shows the model's skill most clearly, but it changes the data that count, so it needs `goal-v2.md`; the claim is smaller, and at least one more kind must be written.
 - Ruled out: adding commands after looking at a fault. Learning from build kinds wouldn't help, because the design makes every final kind need a different repair.
 
 ## Result

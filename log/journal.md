@@ -20,3 +20,6 @@ Only added to, never edited; a wrong entry gets a new line. New York time. Entri
   Nothing had been drawn.
 - 2026-12-28 01:15 Seven checkpoints proposed after three rounds with two fresh critics; both back the third version. The odds show that the reach of the command list is the weakest point.
 - 2026-12-28 01:30 Repository rebuilt after the framework that Pat approved for all research projects: files moved, nothing deleted, history kept. Replaced pages are in `log/old/`.
+- 2026-12-28 01:26 Correction: the entry marked 01:30 was written at 01:18. The number of look patterns in the frozen list is 31, not 25 as an early private note says; the list itself never changed.
+- 2026-12-28 01:26 A fresh agent took over from this repository alone, as a test. It understood state, order and limits. It fooled the first lock check in nine ways; most are closed now, the rest is written down in the check itself. It also noticed that the
+  predictions of checkpoints 1 and 2 came after part of the evidence; the pages say so now.

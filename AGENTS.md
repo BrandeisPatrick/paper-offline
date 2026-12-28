@@ -9,20 +9,22 @@ Read `HANDOFF.md`, the goal in `plan/goal/`, and the page of the current checkpo
 3. Results seen before a change of the goal are only hints. They can't count as proof for the new goal.
 4. Prediction and pass rule are pushed before the run. Nobody edits them afterwards.
 5. After each result a fresh agent sees only the goal and the result, and answers: does this still serve the goal, and was a rule bent?
-6. Locked pages are listed with their fingerprints in `plan/LOCKED.txt`. A free check on GitHub (`work/tools/check_locks.py`) turns red when a locked page or an old log line is changed. It flags, it can't prevent. Never "repair" a red check by changing a
+6. A yes from Pat to a rule that touches the goal always becomes a new goal version, never a side note on another page.
+7. Locked pages are listed with their fingerprints in `plan/LOCKED.txt`. A free check on GitHub (`work/tools/check_locks.py`) turns red when a locked page or an old log line is changed. It catches slips. It can't stop somebody who wants to cheat, and it can't tell Pat's yes from an agent's, so critics also read what the check prints. Never "repair" a red check by changing a
    fingerprint: undo the edit, or ask Pat.
-7. If two pages differ: goal, then design, then checkpoint, then everything else.
+8. If two pages differ: goal, then design, then checkpoint, then everything else.
 
 ## At every checkpoint
 
 1. Fill in the result and add the runs to `log/runs.md`. Failed results are reported as they are.
 2. Two fresh critics see only the goal, the design and the page.
 3. Write the decision on the page and in `log/decisions.md`: go on, change, ask or stop.
-4. Rewrite `HANDOFF.md`, push, and end the session. **A fresh agent takes over from this repository alone.** So whatever isn't written here is lost.
+4. Rewrite `HANDOFF.md`, push, and end the session. **A fresh agent takes over from this repository alone;** whatever isn't written here is lost. Only
+   the hidden faults and the private tests live elsewhere (`HANDOFF.md` names the place).
 
 ## Ask Pat first, each time
 
-Renting or spending anything; the first run of a model; opening the final test; publishing or making something public; pushing to `main`, opening or merging a pull request; contacting people; accepting terms or opening an account; deleting what can't
+What the goal lists, and: renting or spending anything; the first run of a model; opening the final test; publishing or making something public; pushing to `main`, opening or merging a pull request; contacting people; accepting terms or opening an account; deleting what can't
 be made again; running anything on a computer of Pat's.
 
 ## Never
@@ -48,7 +50,7 @@ flowchart TD
 ```
 
 Whoever has seen a fault writes neither the command list nor the script nor the prompt. The main session collected the candidate faults for the plan and knows their names, so it writes none of these, and no fault either. A fresh main session keeps to the same
-rule and doesn't open the folder with the hidden faults.
+rule and doesn't open the folder with the hidden faults. **Whoever writes script or prompt doesn't open this repository either:** the design hints at groups of faults. They work from a prepared folder with the list, the build kinds and public guides.
 
 ## Everyday work
 

@@ -15,7 +15,7 @@ The question of the paper. "Never trained on" covers our training, script and pr
 - **Before publishing:** a fresh agent repeats 20 tries, drawn by a program, on a new machine from the published files; at least 16 must end the same (new). A last search for newer work. If either fails, the claims shrink.
 
 ## Pass rule
-The five success rules in `plan/goal/`, nothing else. Pass or miss, both are reported. No second candidate, no second opening.
+The five success rules in the goal version that counts when the test is sealed, nothing else. Pass or miss, both are reported. No second candidate, no second opening.
 
 ## Result
 Empty until run.

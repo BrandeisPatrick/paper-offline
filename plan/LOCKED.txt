@@ -5,3 +5,9 @@ c4c99d6f243c19e6feab707bfa6d0aff36608d9dac905f8084958cf1e2af8fdd  plan/goal/goal
 221bab00afbbf1f6a91c13ad95834af4b27e9030c36cf9d31cb399f91dab1c7a  work/bed/list/commands.json
 964b4c51d573f9980e125ac50472bd7abf6f5facde6787c6f10ec0565df25947  work/bed/list/requests.json
 69bb074ace853327e945bef518442a39368dbd9cbbe8475ffaf5a479f8bf81be  work/bed/list/README.md
+# Added 2026-12-28 01:26: replaced pages and the approved plan.
+afc0d9b024930df9a1e02f71f2199adb62e81f986fe6377cfc3356fae7709d59  plan/approved-plan-2026-12-27.html
+6ed0dcc98629b2da0189088ff221358e190380581b7d63c69c2d5e3aca815fb7  log/old/2026-12-27-FROZEN.txt
+a551ee0783592f086100cfef7e1fc8e56ebd24a3b791719929db5eb2c2588217  log/old/2026-12-28-AGENTS.md
+cf35a7c555488bec1022c17f839950cf24eb1e19c97c6c80ab94cc0e554e4b5a  log/old/2026-12-28-PLAN.md
+636799c5abf674c545c5efac33f68f93da4382e8dd17ca14043a5a9909eb0b16  log/old/2026-12-28-PROGRESS.md

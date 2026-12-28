@@ -6,8 +6,14 @@ permissions:
 jobs:
   locks:
     runs-on: ubuntu-latest
+    env:
+      BEFORE: ${{ github.event.before }}
     steps:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
       - run: python3 work/tools/check_locks.py
+      - name: the check as it was before this push, in case the push weakened it
+        if: always()
+        run: |
+          if [ -n "$BEFORE" ] && git cat-file -e "$BEFORE:work/tools/check_locks.py" 2>/dev/null; then git show "$BEFORE:work/tools/check_locks.py" > /tmp/before.py; python3 /tmp/before.py; else echo "no earlier check"; fi

@@ -19,3 +19,4 @@ states that resemble hidden faults.
 | 2026-12-28 01:10 | Odds behind the checkpoints | assumed rates, seed 11, 20,000 draws | in `work/checks/checkpoint_odds_output.txt` | this commit |
 | 2026-12-28 01:04 | Undo when the outside goes silent, repeated after the fix | laptop, 6 cut-offs | 6 of 6 came back | - |
 | 2026-12-28 01:15 | Full checks of hidden kinds | about 25 min each | 10 finished, 6 passed. Written: 47 repairable, 18 person-needed, 5 kinds of false alarm; writers think 8 of the 47 are out of reach | 2020b02 |
+| 2026-12-28 01:18 | Correction of the row "Odds behind the checkpoints" | - | the code is in commit 9648528 | 9648528 |

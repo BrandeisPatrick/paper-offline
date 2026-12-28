@@ -14,7 +14,7 @@ Eight tries per build case against eight tries of random commands. After Pat's y
 ## Pass rule
 - Check: at least 15 points above random and at least 30% of cases solved (plan).
 - Training: at least 5 points better on the gate kinds, all three repeats up (plan).
-- Then the goal's stop rule: if the helper, which is the middle one of the three trained repeats or else the untrained model, is still under 10 points above the best rival, **stop and report**. The final test stays closed. Otherwise **go to 7**.
+- Then the goal's stop rule: if the helper, which is the middle one of the three trained repeats or else the untrained model, is still under 10 points above the best rival, **stop and report**. The final test stays closed. (The approved plan would still have opened it; the goal says stop, and the goal wins.) Otherwise **go to 7**.
 
 ## Result
 Empty until run.
