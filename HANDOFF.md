@@ -30,7 +30,7 @@ If checkpoints 1 and 2 go on afterwards, in this order:
 | Replay a possible false alarm before counting it as harm? Becomes version 2 of the goal | `checkpoints/1-referee.md` | Yes |
 | May the helper bring damaged certificates or client settings back to their healthy state? Becomes version 2 of the goal | `plan/DESIGN.md`, section 12, first question | Yes |
 | Finish free checkpoints 1 and 2, or stay paused? | here | Finish them |
-| The public pages hint at the hidden faults: the approved plan lists the ten families with their counts, and the design hints at single kinds. Leave it, or take it out, which means rewriting the history? | `plan/approved-plan-2026-12-27.html`, `plan/DESIGN.md` | Leave it. No single fault is described, and whoever writes the script never opens this repository |
+| The public pages hint at the hidden faults: the approved plan lists the ten families with their counts, and the design names one group: damaged certificates and client settings. Leave it, or take it out, which means rewriting the history? | `plan/approved-plan-2026-12-27.html`, `plan/DESIGN.md` | Leave it. The hints are broad, and whoever writes the script never opens this repository |
 | May agents keep `main` up to date without asking each time? | here | Yes |
 
 Not yet to be asked: the list of commands, because its reach isn't tested yet.
