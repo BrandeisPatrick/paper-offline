@@ -1,10 +1,10 @@
 # Hand-off
 
-**Written December 28, 2026, 01:27 New York time.** This page is rewritten at every hand-off; the history is in `log/`.
+**Written December 28, 2026, 01:41 New York time.** This page is rewritten at every hand-off; the history is in `log/`.
 
 ## Where we are
 
-Checkpoints 1 (referee) and 2 (reach of the commands) are open, both free. No model has been run, nothing trained or rented, $0 spent. The test machines, filter and command list are done; the undo is built, with one retest open. The faults are written and being checked; each full check takes about 25
+Checkpoints 1 (referee) and 2 (reach of the commands) are open, both free. No model has been run, nothing trained or rented, $0 spent. The test machines, filter and command list are done; the undo is built, with one retest open. The faults are written, and about one in five has had its full check; each full check takes about 25
 minutes, and that is the bottleneck. Numbers: last lines of `log/runs.md`.
 
 **PAUSED. Pat isn't sure about tonight's research decisions and reviews them again on the next day.** Launch nothing, spend nothing, start no run, not even a free one. Tonight's "yes" to the checkpoints and to two changes of the goal is provisional
@@ -13,6 +13,7 @@ minutes, and that is the bottleneck. Numbers: last lines of `log/runs.md`.
 ## Next step
 
 Wait until Pat has reviewed the decisions and says in their own words what stands. Then, if checkpoints 1 and 2 go on, in this order:
+0. Read the end of `LOG.md` in the private data set: a few points about the test bed that the writers found and nobody has looked into. Each writer's `STATE.md` there says how to go on with the faults; only an agent in that role opens it.
 1. Checkpoint 1: what its page lists under "Next". Meanwhile the checks of the faults go on, repairable kinds first.
 2. Write the missing checks for person-needed kinds (design, section 6, point 5): no single allowed repair, no random pair of them and not the script may cure such a kind. `check_kind.py` has none of these yet.
 3. Checkpoint 2: count the reach, then go on or ask Pat.
@@ -49,12 +50,7 @@ Not yet to be asked: the list of commands, because its reach isn't tested yet.
 
 ## What still runs
 
-Only in the cloud session that wrote this page, on its own machine:
-- Up to four check runs of hidden kinds, which end by themselves by about 02:00. Their writers then save their state and stop.
-
-Nothing else runs, and nothing starts by itself.
-
-Until these end, the running copy of the test bed is in that session's private folder; `work/bed/` here is the same code without the private tests.
+Nothing. No test machine, no agent, no scheduled task. `work/bed/` is the same code as the copy that was running, without the private tests.
 
 ## Access, by name only
 

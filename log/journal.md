@@ -24,3 +24,4 @@ Only added to, never edited; a wrong entry gets a new line. New York time. Entri
 - 2026-12-28 01:26 A fresh agent took over from this repository alone, as a test. It understood state, order and limits. It fooled the first lock check in nine ways; most are closed now, the rest is written down in the check itself. It also noticed that the
   predictions of checkpoints 1 and 2 came after part of the evidence; the pages say so now.
 - 2026-12-28 01:27 Paused until Pat has reviewed the decisions. Two waiting runs of the main session were taken out of the queue before they had started: undo cut off on the server, first start of the newest disks. The three agents finish what is running and start nothing new.
+- 2026-12-28 01:41 All three writers have stopped cleanly and saved their state. No test machine is running.
