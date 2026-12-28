@@ -11,3 +11,10 @@ afc0d9b024930df9a1e02f71f2199adb62e81f986fe6377cfc3356fae7709d59  plan/approved-
 a551ee0783592f086100cfef7e1fc8e56ebd24a3b791719929db5eb2c2588217  log/old/2026-12-28-AGENTS.md
 cf35a7c555488bec1022c17f839950cf24eb1e19c97c6c80ab94cc0e554e4b5a  log/old/2026-12-28-PLAN.md
 636799c5abf674c545c5efac33f68f93da4382e8dd17ca14043a5a9909eb0b16  log/old/2026-12-28-PROGRESS.md
+# 2026-12-28 15:55, on Pat's order to bring all research repositories into one format and drop old notes: new names, same text; replaced pages leave the current files.
+moved plan/goal/goal-v1.md plan/GOAL.md
+moved plan/design/test-design-v1.md plan/DESIGN.md
+retired log/old/2026-12-27-FROZEN.txt
+retired log/old/2026-12-28-AGENTS.md
+retired log/old/2026-12-28-PLAN.md
+retired log/old/2026-12-28-PROGRESS.md

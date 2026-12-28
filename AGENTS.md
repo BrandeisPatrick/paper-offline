@@ -1,11 +1,13 @@
 # Rules for every agent
 
-Read `HANDOFF.md`, the goal in `plan/goal/`, and the page of the current checkpoint. That is enough to start. **Pat** (GitHub: BrandeisPatrick) owns the project and decides.
+Read `HANDOFF.md`, `plan/GOAL.md`, and the page of the current checkpoint. That is enough to start. **Pat** (GitHub: BrandeisPatrick) owns the project and decides.
+
+**Way of working:** the research skill in `.claude/skills/research/SKILL.md`. It says to keep a repository private unless the human says otherwise. Pat said otherwise: all research repositories are public. Where this page is stricter than the skill, this page counts.
 
 ## Against drift
 
 1. **Only Pat changes** the question, a pass rule, the data that counts, or the budget.
-2. If the work needs such a change: stop and ask. After Pat's yes write a new version under a new name (`goal-v2.md`, `1-referee-v2.md`), lock it in `plan/LOCKED.txt`, keep the old one, and add a line to `log/decisions.md`.
+2. If the work needs such a change: stop and ask. After Pat's yes keep the old version under a new name (`plan/GOAL-v1.md`, with a "moved" line in `plan/LOCKED.txt`), write and lock the new one as `plan/GOAL.md`, and add a line to `log/decisions.md`.
 3. Results seen before a change of the goal are only hints. They can't count as proof for the new goal.
 4. Prediction and pass rule are pushed before the run. Nobody edits them afterwards.
 5. After each result a fresh agent sees only the goal and the result, and answers: does this still serve the goal, and was a rule bent?
@@ -56,7 +58,8 @@ rule and doesn't open the folder with the hidden faults. **Whoever writes script
 
 - One main session at a time talks to Pat and writes to the log. Helpers report back to it.
 - Small steps; push to the working branch after each. Cloud machines vanish without warning.
-- Each fact stands in one place. Link to it, don't copy it.
+- Each fact stands in one place. Link to it, don't copy it. No drafts, duplicates or replaced pages in the current files; the history keeps them.
+- `main` shows the current plan. Work on `claude/stage-a`; `main` moves only with Pat's yes.
 - Log files are only added to. A wrong entry gets a new line that corrects it. Take times from the clock.
 - Before a push, search the change for private words, keys and hints at faults.
 - Messages to Pat: result first, plain words, clear without context, then what you need.

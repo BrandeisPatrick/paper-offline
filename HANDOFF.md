@@ -1,13 +1,13 @@
 # Hand-off
 
-**Written December 28, 2026, 15:46 New York time.** This page is rewritten at every hand-off; the history is in `log/`.
+**Written December 28, 2026, 15:55 New York time.** This page is rewritten at every hand-off; the history is in `log/`.
 
 ## Where we are
 
 Checkpoints 1 (referee) and 2 (reach of the commands) are open, both free. No model has been run, nothing trained or rented, $0 spent. The test machines, filter and command list are done; the undo is built, with one retest open. The faults are written, and about one in five has had its full check; each full check takes about 25
 minutes, and that is the bottleneck. Numbers: last lines of `log/runs.md`.
 
-**PAUSED. Pat isn't sure about tonight's research decisions and is reviewing all research projects since December 28, 15:43.** Launch nothing, spend nothing, start no run, not even a free one. Tonight's "yes" to the checkpoints and to two changes of the goal is provisional
+**PAUSED. Pat isn't sure about the decisions of the night to December 28 and has been reviewing all research projects since that day, 15:43.** Launch nothing, spend nothing, start no run, not even a free one. That night's "yes" to the checkpoints and to two changes of the goal is provisional
 (`log/decisions.md`, last rows) and was not carried out.
 
 ## Next step
@@ -22,12 +22,12 @@ Wait until Pat has reviewed the decisions and says in their own words what stand
 
 | Question | Where | Advice |
 |---|---|---|
-| Which of tonight's decisions stand? Everything below hangs on it | `log/decisions.md` | - |
+| Which decisions of that night stand? Everything below hangs on it | `log/decisions.md` | - |
 | Go on with free checkpoints 1 and 2? | here | Yes |
 | Are the seven checkpoints right? | `checkpoints/` | Yes |
 | The rule for false alarms | `checkpoints/1-referee.md` | Yes |
-| The first question in section 12 of the design | `plan/design/` | Yes |
-| May this branch become `main`? Until then `main` shows the first version only | here | Yes |
+| The first question in section 12 of the design | `plan/DESIGN.md` | Yes |
+| May agents keep `main` up to date from now on, without asking each time? | here | Yes |
 
 Not yet to be asked: the list of commands, because its reach isn't tested yet.
 
@@ -56,7 +56,7 @@ Nothing. No test machine, no agent, no scheduled task. `work/bed/` is the same c
 
 | What | Name | Holds |
 |---|---|---|
-| This repository, working branch | `claude/stage-a` | Everything public |
+| This repository | `main` shows the current plan, `claude/stage-a` is the working branch | Everything public |
 | Pat's private Hugging Face data set | `paper-offline-private` | Hidden faults (`hidden/`), ready disks (`work/`), reviews, detailed log, briefs for the agents. Start with `HANDOVER.md` there |
 | Pat's Runpod account | needed from checkpoint 5 | Not in use |
 | Pat's repository for manuscripts | `manuscripts` | Nothing from this project yet |
