@@ -18,3 +18,4 @@ retired log/old/2026-12-27-FROZEN.txt
 retired log/old/2026-12-28-AGENTS.md
 retired log/old/2026-12-28-PLAN.md
 retired log/old/2026-12-28-PROGRESS.md
+2574a852bd58ac0a32ef49abc6174c4c7a36a2880b9baf8b249389dca7df2315  plan/basic-terminal-pilot-2026-12-29.md
