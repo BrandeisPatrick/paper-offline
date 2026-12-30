@@ -32,3 +32,4 @@ Each row covers six independent resets. The last two columns give the original g
 | --- | ---: | ---: | ---: | ---: | ---: | --- | --- |
 | T1 | 4 | 2/5 | 5/5 | 5/5 | 5/5 | 5/5, detected | 5/5, detected |
 | T2 | 5 | 2/6 | 6/6 | 6/6 | 6/6 | 6/6, detected | 6/6, detected |
+| T3 | 3 | 1/5 | 5/5 | 5/5 | 5/5 | 5/5, detected | 5/5, detected |

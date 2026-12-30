@@ -14,3 +14,6 @@ Use this append-only continuation with the [timeline](timeline.md). The legacy l
 - 2026-12-30 17:51 · Retain the registered procedure and original test inventories.
 - 2026-12-30 17:51 · T2 uses the published sibling-only arrangement. Both reset references passed all six checks. Local synthetic dispatch tests covered malformed calls, repeated keys, blocking, timeouts, truncation, and both action and token caps.
 - 2026-12-30 17:51 · Phase 2 CP2 · isolated controls · $0, about 17 min cumulative · 12 resets verified through T2
+- 2026-12-30 17:54 · Retain the registered procedure and original test inventories.
+- 2026-12-30 17:54 · T3 passed all initial and reference checks. The permitted file outcome is graded directly. The terminal display request will also be coded from observations. The no-generation observer test confirmed greedy settings at two budgets.
+- 2026-12-30 17:54 · Phase 2 CP2 · isolated controls · $0, about 20 min cumulative · 18 resets verified through T3
