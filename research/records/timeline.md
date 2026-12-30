@@ -19,3 +19,4 @@ The current [report](../README.md) and [handoff](../HANDOFF.md) link to the cont
 | 2026-12-30 18:02 | CP2 froze six paired cases, permissions, 12 prompts, runtime and 24 assignments before inference. |
 | 2026-12-30 18:04 | Slot 1 (T1, A) dispatched under the [verified freeze](../../plan/phase-2-execution-2026-12-30.md). |
 | 2026-12-30 18:19 | Slot 1 used disallowed temporary files within a single command. The snapshots alone missed this event. |
+| 2026-12-30 18:22 | Slot 1 (T1, A) recorded 5/5 original checks, 7 requested actions within the cap and 1084.916 seconds. |
