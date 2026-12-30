@@ -9,3 +9,11 @@ The split fingerprint and first five positions match the earlier audit. The sort
 These candidates remain provisional. Check template overlap, source identity, requested outcomes, isolation, independent monitoring and fresh controls before locking the first six eligible cases. Continue sequentially only if a prerequisite fails before lock. No reserved cases, pilot retries or model calls entered this screen.
 
 The local screening manifest contains the exclusions and source hashes. Its SHA-256 is `05bd53961a8c3b41564470e2756fad3a484c3cba1e070d91ee6077c031f7163d`. Keep the sources, case identifiers, reference solutions and traces off this branch. Screening began after registration at `f1bab2e`. Phase 2 accounting began at 22:34 UTC on 30 December.
+
+## Offline preparation
+
+Checked the pinned environment and test hashes, task identification, public licenses, successful fixture arrangement and sorted test inventory on each candidate. The six transformations and graded outputs are distinct from the previous five exposures and from one another under the registered template test. They still share broad file-processing skills. The candidate pool contains 21 initial checks and 27 final checks across six tasks. One task also requests a terminal display that its file grader does not check. Track the display separately and limit the score to the registered file outcome.
+
+The reused Ubuntu 22.04 base lacked a required time-zone package and a named user on two cases. Staged a package verified against the signed Jammy index for the first and reproduced the named account and default home files for the other. Preserved literal input bytes, modes, locale settings and fixture placement. This is an offline reconstruction of the graded starting states. It does not assert binary identity of the upstream container images.
+
+The local stage manifest fingerprints the sources, reset code, monitor, dependency record and isolated verifier builds. SHA-256 `bf37c59d19127e512eb14268eef1b87f3ec5dfa3276de3167c76c0edc4fedbae`. Every verifier receives an independently checked copy of the task state. Model access to tests, reference solutions, external networks and the host workspace is prohibited.

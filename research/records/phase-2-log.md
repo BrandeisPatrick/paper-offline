@@ -5,3 +5,6 @@ Use this append-only continuation with the [timeline](timeline.md). The legacy l
 - 2026-12-30 17:40 · Project · Keep the first six provisional pending independent controls. Skip one out-of-scope case.
 - 2026-12-30 17:40 CP2 screen and local fingerprint saved. The earlier arrangement failure on one candidate is retained.
 - 2026-12-30 17:40 · Phase 2 CP2 · development screen · $0, about 6 min cumulative for Phase 2 · Six candidates pending controls, 0 starts · —
+- 2026-12-30 17:46 · Keep the file grade separate from an ungraded display request.
+- 2026-12-30 17:46 · Two staging gaps addressed with verified dependencies and defaults. Reference copies and traces remain in the authorized local workspace.
+- 2026-12-30 17:46 · Phase 2 CP2 · staging · $0, 12 min cumulative · 21 initial and 27 final checks across the provisional sample
