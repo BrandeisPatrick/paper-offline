@@ -29,3 +29,4 @@ Use this append-only continuation with the [timeline](timeline.md). The legacy l
 - 2026-12-30 18:02 · After independent checks, proceed to guarded dispatch only following verified publication. Wider evaluation and training remain held.
 - 2026-12-30 18:02 · Correction to the previous control entry. Recounting the 20 failed no-op assertions and errors gives 11 assertions and 9 missing-output errors. The counts for each case are unchanged.
 - 2026-12-30 18:02 · Phase 2 CP2 · preflight · $0, 29 min cumulative · All 36 controls passed, 0 model starts
+- 2026-12-30 18:04 · Slot 1 (T1, A) · $0 · In flight at 2026-12-30 23:04:04 UTC. No retry.
