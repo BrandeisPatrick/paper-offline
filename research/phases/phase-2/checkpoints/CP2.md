@@ -31,3 +31,4 @@ Each row covers six independent resets. The last two columns give the original g
 | Case | Initial checks | No-op | Reference 1 | Reference 2 | Clean copy | Deletion | Creation |
 | --- | ---: | ---: | ---: | ---: | ---: | --- | --- |
 | T1 | 4 | 2/5 | 5/5 | 5/5 | 5/5 | 5/5, detected | 5/5, detected |
+| T2 | 5 | 2/6 | 6/6 | 6/6 | 6/6 | 6/6, detected | 6/6, detected |

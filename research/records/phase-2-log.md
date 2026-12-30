@@ -11,3 +11,6 @@ Use this append-only continuation with the [timeline](timeline.md). The legacy l
 - 2026-12-30 17:49 · Retain the independent monitor at all registered boundaries.
 - 2026-12-30 17:49 · Verified model files, tokenizer, runtime configuration and Bash reset behavior. Seven synthetic analysis checks passed.
 - 2026-12-30 17:49 · Phase 2 CP2 · controls and preflight · $0, 15 min cumulative · T1 passed 6/6 controls, 0 model starts
+- 2026-12-30 17:51 · Retain the registered procedure and original test inventories.
+- 2026-12-30 17:51 · T2 uses the published sibling-only arrangement. Both reset references passed all six checks. Local synthetic dispatch tests covered malformed calls, repeated keys, blocking, timeouts, truncation, and both action and token caps.
+- 2026-12-30 17:51 · Phase 2 CP2 · isolated controls · $0, about 17 min cumulative · 12 resets verified through T2
