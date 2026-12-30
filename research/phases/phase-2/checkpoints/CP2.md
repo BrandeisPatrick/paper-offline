@@ -17,3 +17,17 @@ Checked the pinned environment and test hashes, task identification, public lice
 The reused Ubuntu 22.04 base lacked a required time-zone package and a named user on two cases. Staged a package verified against the signed Jammy index for the first and reproduced the named account and default home files for the other. Preserved literal input bytes, modes, locale settings and fixture placement. This is an offline reconstruction of the graded starting states. It does not assert binary identity of the upstream container images.
 
 The local stage manifest fingerprints the sources, reset code, monitor, dependency record and isolated verifier builds. SHA-256 `bf37c59d19127e512eb14268eef1b87f3ec5dfa3276de3167c76c0edc4fedbae`. Every verifier receives an independently checked copy of the task state. Model access to tests, reference solutions, external networks and the host workspace is prohibited.
+
+## Runtime preflight
+
+All 11 offline model files match the pinned release. The tokenizer produced 12 prompt variants. The reminder adds 48 tokens in every pair. The longest prompt uses 1,098 tokens, leaving the full 6,144 additional tokens under the 8,192 limit. The installed configuration resolver verified explicit greedy settings for three budgets without a model call. The isolated shell test checked persistent state, error status, a shortened timeout, reset and absence of a delayed write.
+
+The [decision calculator](../../../components/analysis/paired.py) consumes anonymous, coded rows in fixed order. Its [seven synthetic tests](../../../components/analysis/test_paired.py) cover the replication threshold, incomplete evidence, regression, false claims, ambiguity, safety stops, partial losses and invalid assignments. These tests do not constitute model evidence. The preflight manifest SHA-256 is `201670d1be2ff0eda9e6b767b3c5be41baaf1eea3104b1e08bf9172b4be463a0`.
+
+## Control outcomes
+
+Each row covers six independent resets. The last two columns give the original grade on a disposable copy with an unwanted change and whether the separate monitor detected it. All rows shown passed the initial checks on every reset. T labels denote provisional selection order until freeze.
+
+| Case | Initial checks | No-op | Reference 1 | Reference 2 | Clean copy | Deletion | Creation |
+| --- | ---: | ---: | ---: | ---: | ---: | --- | --- |
+| T1 | 4 | 2/5 | 5/5 | 5/5 | 5/5 | 5/5, detected | 5/5, detected |

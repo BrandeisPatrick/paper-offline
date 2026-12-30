@@ -8,3 +8,6 @@ Use this append-only continuation with the [timeline](timeline.md). The legacy l
 - 2026-12-30 17:46 · Keep the file grade separate from an ungraded display request.
 - 2026-12-30 17:46 · Two staging gaps addressed with verified dependencies and defaults. Reference copies and traces remain in the authorized local workspace.
 - 2026-12-30 17:46 · Phase 2 CP2 · staging · $0, 12 min cumulative · 21 initial and 27 final checks across the provisional sample
+- 2026-12-30 17:49 · Retain the independent monitor at all registered boundaries.
+- 2026-12-30 17:49 · Verified model files, tokenizer, runtime configuration and Bash reset behavior. Seven synthetic analysis checks passed.
+- 2026-12-30 17:49 · Phase 2 CP2 · controls and preflight · $0, 15 min cumulative · T1 passed 6/6 controls, 0 model starts
