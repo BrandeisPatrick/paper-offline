@@ -20,3 +20,5 @@ retired log/old/2026-12-28-PLAN.md
 retired log/old/2026-12-28-PROGRESS.md
 2574a852bd58ac0a32ef49abc6174c4c7a36a2880b9baf8b249389dca7df2315  plan/basic-terminal-pilot-2026-12-29.md
 1325e9bcd05ea8cc94fe7c6b478e4c31b15d33ce1c8e58c8e75ee4ca5c1d33d6  plan/phase-2-file-verification-2026-12-30.md
+713809f63147cbbc327cc1dd87760b9062150283a25563ee4f56adac7d657256  plan/phase-2-execution-2026-12-30.md
+6b7defb336c4247870ba00955515316b905d095bc0aadac43e52ef641065bb88  research/records/phase-2-freeze.json

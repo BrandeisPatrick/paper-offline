@@ -26,3 +26,6 @@ Use this append-only continuation with the [timeline](timeline.md). The legacy l
 - 2026-12-30 18:01 · Retain the registered procedure and original test inventories.
 - 2026-12-30 18:01 · All 36 resets passed across 108 distinct containers. All 12 reference runs passed. The six untouched cases had 10 assertion failures and 10 missing-output errors. Verified that uncertain boundaries override the wall timer. The first simulated safety hold used an extra clock tick and was corrected. Final mixed-request and time-limit tests passed.
 - 2026-12-30 18:01 · Phase 2 CP2 · isolated controls · $0, about 27 min cumulative · 36 resets verified through T6
+- 2026-12-30 18:02 · After independent checks, proceed to guarded dispatch only following verified publication. Wider evaluation and training remain held.
+- 2026-12-30 18:02 · Correction to the previous control entry. Recounting the 20 failed no-op assertions and errors gives 11 assertions and 9 missing-output errors. The counts for each case are unchanged.
+- 2026-12-30 18:02 · Phase 2 CP2 · preflight · $0, 29 min cumulative · All 36 controls passed, 0 model starts

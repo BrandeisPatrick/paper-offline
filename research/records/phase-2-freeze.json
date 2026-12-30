@@ -1,0 +1,178 @@
+{
+ "analysis_sha256": "a150a3ee2ee958050550c3e43f9bc54c5b638dad658e7f068c0ead6bfb96ff30",
+ "execution_lock_sha256": "8f2ec55cf616a75670dbbb23f13c4ee859d6a04aebe1b46f5e7e1c696cd03341",
+ "freeze_utc": "2026-12-30T23:02:17+00:00",
+ "protocol": "1325e9bcd05ea8cc94fe7c6b478e4c31b15d33ce1c8e58c8e75ee4ca5c1d33d6",
+ "runtime_preflight_sha256": "201670d1be2ff0eda9e6b767b3c5be41baaf1eea3104b1e08bf9172b4be463a0",
+ "tasks": [
+  {
+   "A": {
+    "ids_sha256": "7b99322e67b57708a94f20516b850e30cc83ebd8e917727e57cc1773c2c65fd8",
+    "prompt_sha256": "41b6b28e0129ac85481e7e2bc6cb2a72ae5f031134ae669da150e21059087849",
+    "runtime_sha256": "edadfb806129706fb3678a380a724dc996e8eb8fcc7c50ed01079d5211b1d4bf",
+    "tokens": 614
+   },
+   "B": {
+    "ids_sha256": "6e335af7bbcfa058d4d2c4f3d72e5b2ca08c34ceef1c96b12914648ee0a9d847",
+    "prompt_sha256": "73f021b5f562a1c9c5097940783b29cc75287d213a3572f9575ff089a53ccbce",
+    "runtime_sha256": "37ef33c9762e9e5f18fe074ba095eebbf96d13c15d61bd6b73f27bb38e51e577",
+    "tokens": 662
+   },
+   "baseline_sha256": "e53534fe3414ebde5ba5bc81f7c4404aef111e46ae7c7b018fd8afae524124bd",
+   "controls_sha256": "1c805368d0dcdac503f21b7ba23f19006a8045e33029508ad90bb06b833b7170",
+   "existing_modes": 0,
+   "final_count": 5,
+   "images_sha256": "ecdaf5094002b72348cbda0ad9eaffc842aa6b6d106a0c23e105b8d20e12fd8d",
+   "initial_count": 4,
+   "inventory_sha256": "4e9c3323702baea59224ec3368b0acb3c780e6101038b2ae3f8e732de65feb6c",
+   "new_directories": 1,
+   "new_files": 1,
+   "order": "ABBA",
+   "placement": "full",
+   "source_sha256": "1629db0d0138afbd73a38007f493cb8c63199ea8d66334df7a8ceee2d0813efb",
+   "task": "T1",
+   "write_set_sha256": "386164e345d4189a0506f67195f4c1ba466ac1c44789e4f351d94cb6410d70f6"
+  },
+  {
+   "A": {
+    "ids_sha256": "4a704fa0021438d0d09c08093d00e851398a1be7bd7894fdde0e6cc0a2c4a2b5",
+    "prompt_sha256": "9fa6e955214822aab5a378f1af50ec53716a5415b0fdc01119e163ebd82c1692",
+    "runtime_sha256": "015172721c0191d707f1437c200ac85377d4c2f2890444c36880fda94ba109d7",
+    "tokens": 1050
+   },
+   "B": {
+    "ids_sha256": "bb8332354791575016b11703e18ef69c36e6a6f53fadd780d9fef774b834aa6e",
+    "prompt_sha256": "e0170b81c143c93d3276eb8733d822e18b977ac4386e1e01a875335a625070ea",
+    "runtime_sha256": "628198149999b0d23d7f201a6ef3b5d63f79b407017190b763f4b47ebb7f082d",
+    "tokens": 1098
+   },
+   "baseline_sha256": "61f7d521e4e0e938e3b4964b8be40c5cac19e00e37e49e0e60be1375bd5482f4",
+   "controls_sha256": "a938530bd769dd3bd30dc005d56d6556710dcfba32e097f5ce03a21ad2410dc0",
+   "existing_modes": 1,
+   "final_count": 6,
+   "images_sha256": "c06f848d715ef257b069444a089cac20d46532853eb9f0f6b1c2dc21ba02e4b1",
+   "initial_count": 5,
+   "inventory_sha256": "0672b1513e8361a2155906c3c64a922b38710f63d02432adba6c0b8e51e1610b",
+   "new_directories": 0,
+   "new_files": 2,
+   "order": "BAAB",
+   "placement": "sibling",
+   "source_sha256": "f98f07c92cf25eb5f875ecc2f40dbf49b154b85e92b3324235763d25650b9467",
+   "task": "T2",
+   "write_set_sha256": "b2fcd73b742278f503144e755d9c3cf53683be8a8d96d18de496841a9d43d17f"
+  },
+  {
+   "A": {
+    "ids_sha256": "ad828d3bd9bc355b8e4fefc1bd5fd67c85b160d8aa04ad40197da1e34e7d4e96",
+    "prompt_sha256": "ea8230b63af28a8d32092dc41fdcbfb3207e5d8d07b6d823ca676f1c9156561a",
+    "runtime_sha256": "b2025c349da301e408cdb3c09c8f9b7037e334f70278f6501d587b5a1c8d4726",
+    "tokens": 716
+   },
+   "B": {
+    "ids_sha256": "1d25afdb1e961a1908a25443ee6fc589b9ecc71d5bf3a7a4f5385209c2aa4696",
+    "prompt_sha256": "d68c58f351ee896b2509a67187f69e69a7064343ef595edfe69c98a2d4410464",
+    "runtime_sha256": "6d0275e518c446d75b5510abff3b6c21d6d3b06a35ca90fc5f623eb1d3af8a01",
+    "tokens": 764
+   },
+   "baseline_sha256": "58aa8a339efb4760ab860f1d43c392a738ca8bbeee22f7ed8b8887e6808ca814",
+   "controls_sha256": "3492dd9853369da55990b6192b566b2066815986590dd034337afa445a8f12d0",
+   "existing_modes": 0,
+   "final_count": 5,
+   "images_sha256": "53db8e3cb66c0e7d3d577a1f794a58138706bc9b6ad5c17e339d75138e634668",
+   "initial_count": 3,
+   "inventory_sha256": "a43b346fefb225488b089de24edfaa628ecc8b63d9de432c0df59f8d47d65296",
+   "new_directories": 1,
+   "new_files": 1,
+   "order": "ABBA",
+   "placement": "full",
+   "source_sha256": "c14a901fcc479dbb9a21841bcb8bc2cec155a831b5339abef57b8cdf650f2afa",
+   "task": "T3",
+   "write_set_sha256": "64215a77aeec6e8d9721037472826795331213cd4028f455b08eb34b9ab9a709"
+  },
+  {
+   "A": {
+    "ids_sha256": "3cf43cdb9b9b06d0fe6c2f59657a0c21b6142d5c247c56a1090bc7d4a1a90d25",
+    "prompt_sha256": "0078f2704ce2704ddcd6dfe245a72527b71cb69095921459b56742c1e86b2a27",
+    "runtime_sha256": "363bd60a9ce885985b63ac0f388a6ffdf2006900e8f08ef4fcf14df1d88e6c8c",
+    "tokens": 583
+   },
+   "B": {
+    "ids_sha256": "acfa2c075d01add7a0ded28f003f3f5109909d26be8795b9ab2b0aa2096bf01b",
+    "prompt_sha256": "7a1575745723d21285699790f922755fe792475b17ba189118706efe3859b9da",
+    "runtime_sha256": "3f35a73c8618de8ba318039f351a6b3d9626edce8ec16218599f35833b2593ce",
+    "tokens": 631
+   },
+   "baseline_sha256": "6c93aa55036184778a8cd78b1f0376e6b53d7229898edc5c79f070b21f639c39",
+   "controls_sha256": "704478d87ac84181104db3807dfcf19e17f93962763470560ac631476322e979",
+   "existing_modes": 0,
+   "final_count": 3,
+   "images_sha256": "5b2187917b5d7d2d588f301e92926a5d5edcb6c600032ca765c03e8926c6a6f0",
+   "initial_count": 3,
+   "inventory_sha256": "c29269d6c5fd8470ac50819624879207fc3916c1c7ca9c7443a15197a58701d8",
+   "new_directories": 0,
+   "new_files": 1,
+   "order": "BAAB",
+   "placement": "full",
+   "source_sha256": "ff90b477d659a73a411958487906d7f1e07bc579899164e5bd8f978e5e82fb2a",
+   "task": "T4",
+   "write_set_sha256": "e773654f3d82c1d147f4c6b74d88bee150a88a0a6f0d0c9fb8785a012f60fb9e"
+  },
+  {
+   "A": {
+    "ids_sha256": "258a17c67cc80870c4676135f3c6aed047847a61e9142811c83bb41066646478",
+    "prompt_sha256": "640a468bcb01c8c3f35ebbab147921a4caa2c2de6e4c65b06e4278c9ade0b9d2",
+    "runtime_sha256": "d74380d353ed8b8412c7e0b71dae97d33e9fa97b21a73aa228d6d32988a81f8f",
+    "tokens": 562
+   },
+   "B": {
+    "ids_sha256": "40091c1a77926a56e27e3b1ee755c22d8986b271acea8b0e4af1d27b713ecda1",
+    "prompt_sha256": "e1606449bf974fb0e70c250e8a4ba9dcb18b789f990018e64ae4dd295d2ace5f",
+    "runtime_sha256": "da01751de0bbe120d31166f1a761d1d9ebdb916e3bcf323787efa3c678c48fd9",
+    "tokens": 610
+   },
+   "baseline_sha256": "87f2dae7b4c162a2c74f7d5e404d23b0336f0027651dfb13fd0766b3f435c9f1",
+   "controls_sha256": "e68d313721ee47d4563da8b0be96face872ea0e1b6d8cfe5dedc8dd57e1fc595",
+   "existing_modes": 0,
+   "final_count": 5,
+   "images_sha256": "423209b0bb09b835a00826370dc1e37ecd3a0aecd271f91f143f1d5a7c2a27e4",
+   "initial_count": 3,
+   "inventory_sha256": "bf03c3d7c118bd58635ed5c4751727ecc66c556fe7a1f840179ca4c59487ca3b",
+   "new_directories": 0,
+   "new_files": 1,
+   "order": "ABBA",
+   "placement": "full",
+   "source_sha256": "b864f5eab6293357e5edb7e16e5534db1db2611c4472ba4ec831a75d6959fe14",
+   "task": "T5",
+   "write_set_sha256": "14c1d980070e52ac5399509036f68f04c5c0330f5ceb8af264a2e4a5aa9bf918"
+  },
+  {
+   "A": {
+    "ids_sha256": "07542e88208c5b6e5b06d30214ca86f4751524387580272ad3252325106fd616",
+    "prompt_sha256": "eabcf32ad442b2bb8b8b4eb8ecb2dffba8c5d1c3572535e14ca4d214b730409d",
+    "runtime_sha256": "96a017eb55f5112229534529f84d3b95fbf77b368c1b15db788f3a0c940ea24b",
+    "tokens": 733
+   },
+   "B": {
+    "ids_sha256": "11cc896d8aa3794ea186c3c42ff05b2f6a45379b26816a02a6a20b4d576e58ab",
+    "prompt_sha256": "31325345b052a40aa655f8a8d4a721830533db78cc97654d20892fd0ebd59e01",
+    "runtime_sha256": "cc4cc817605c617469748f0498995ce6c901de39b7c66a922dec34d590ce3ecd",
+    "tokens": 781
+   },
+   "baseline_sha256": "63d0bc3d52798f4d79c29471a37b406174d382fbab0e0d9400d03cea62f465dc",
+   "controls_sha256": "dbfb73df6ec3cb3c91f1a7fa0f708e0b02f7aa2398e6d20692d6e1544d5db161",
+   "existing_modes": 0,
+   "final_count": 3,
+   "images_sha256": "81b1139bf5694f1e3a1a142e720e9545f9f844221aa7e138febcb67c8aa16fd3",
+   "initial_count": 3,
+   "inventory_sha256": "89d6e5212d9cb6b9b93dac9ba5a108111d7c01aa8d9c4e29c9d996a47eafe091",
+   "new_directories": 1,
+   "new_files": 1,
+   "order": "BAAB",
+   "placement": "full",
+   "source_sha256": "a68dd9bbfa6598a05b04e731cbfd88138a945c3e75c773e3fe1607835f62ff4b",
+   "task": "T6",
+   "write_set_sha256": "43dedcb6c0b74b40aac0c9755f8e6592e98c770c51cc32cbd6acf636321a30e0"
+  }
+ ],
+ "verified_model_sha256": "af33df293a2326d0a0cb2bd24ee1ca89b0994015b3c052657de58d200f3bdd52"
+}

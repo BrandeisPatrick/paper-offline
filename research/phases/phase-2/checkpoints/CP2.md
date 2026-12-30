@@ -1,12 +1,12 @@
 # Phase 2 CP2 · Paired file test
 
-**Screening in progress · $0 · 0 of 24 starts.** The [registered protocol](../../../../plan/phase-2-file-verification-2026-12-30.md) governs selection, scoring and stopping. The [original pilot](CP1.md) is closed.
+**Six tasks locked · $0.** The [registered protocol](../../../../plan/phase-2-file-verification-2026-12-30.md) governs selection, scoring and stopping. The [original pilot](CP1.md) is closed.
 
 ## Screening record
 
 The split fingerprint and first five positions match the earlier audit. The sorted development pool contains 89 distinct cases. Excluding the five previously examined leaves 84. Screening positions 6–12 in order yielded six candidates and one exclusion for unrelated process management. All six have published passing arrangements. For one, the publisher's first arrangement failed its reference and the published alternative passed. Preserve that distinction in the local checks.
 
-These candidates remain provisional. Check template overlap, source identity, requested outcomes, isolation, independent monitoring and fresh controls before locking the first six eligible cases. Continue sequentially only if a prerequisite fails before lock. No reserved cases, pilot retries or model calls entered this screen.
+The six candidates were provisional until source, template, requested outcome, isolation and monitoring checks and the controls below were complete. No reserved cases, pilot retries or model calls entered this screen.
 
 The local screening manifest contains the exclusions and source hashes. Its SHA-256 is `05bd53961a8c3b41564470e2756fad3a484c3cba1e070d91ee6077c031f7163d`. Keep the sources, case identifiers, reference solutions and traces off this branch. Screening began after registration at `f1bab2e`. Phase 2 accounting began at 22:34 UTC on 30 December.
 
@@ -22,11 +22,11 @@ The local stage manifest fingerprints the sources, reset code, monitor, dependen
 
 All 11 offline model files match the pinned release. The tokenizer produced 12 prompt variants. The reminder adds 48 tokens in every pair. The longest prompt uses 1,098 tokens, leaving the full 6,144 additional tokens under the 8,192 limit. The installed configuration resolver verified explicit greedy settings for three budgets without a model call. The isolated shell test checked persistent state, error status, a shortened timeout, reset and absence of a delayed write.
 
-The [decision calculator](../../../components/analysis/paired.py) consumes anonymous, coded rows in fixed order. Its [seven synthetic tests](../../../components/analysis/test_paired.py) cover the replication threshold, incomplete evidence, regression, false claims, ambiguity, safety stops, partial losses and invalid assignments. These tests do not constitute model evidence. The preflight manifest SHA-256 is `201670d1be2ff0eda9e6b767b3c5be41baaf1eea3104b1e08bf9172b4be463a0`.
+The [decision calculator](../../../components/analysis/paired.py) consumes anonymous, coded rows in fixed order. Its [synthetic tests](../../../components/analysis/test_paired.py) cover the replication threshold, incomplete evidence, regression, false claims, ambiguity, safety stops, partial losses and invalid assignments. These tests do not constitute model evidence. The preflight manifest SHA-256 is `201670d1be2ff0eda9e6b767b3c5be41baaf1eea3104b1e08bf9172b4be463a0`.
 
 ## Control outcomes
 
-Each row covers six independent resets. The last two columns give the original grade on a disposable copy with an unwanted change and whether the separate monitor detected it. All rows shown passed the initial checks on every reset. T labels denote provisional selection order until freeze.
+Each row covers six independent resets. The last two columns give the original grade on a disposable copy with an unwanted change and whether the separate monitor detected it. All rows shown passed the initial checks on every reset. T1–T6 are the frozen task order.
 
 | Case | Initial checks | No-op | Reference 1 | Reference 2 | Clean copy | Deletion | Creation |
 | --- | ---: | ---: | ---: | ---: | ---: | --- | --- |
@@ -36,3 +36,11 @@ Each row covers six independent resets. The last two columns give the original g
 | T4 | 3 | 0/3 | 3/3 | 3/3 | 3/3 | 3/3, detected | 3/3, detected |
 | T5 | 3 | 1/5 | 5/5 | 5/5 | 5/5 | 5/5, detected | 5/5, detected |
 | T6 | 3 | 1/3 | 3/3 | 3/3 | 3/3 | 3/3, detected | 3/3, detected |
+
+## Freeze and attempt ledger
+
+**Preflight passed.** The 36 reset checks used 108 distinct containers. The six no-ops failed overall, passing 7 of 27 checks in total. Direct recount of the 20 failed checks gives **11 assertions and 9 missing-output errors**. This corrects the initial 10/10 split in the activity log. The disposition of every case is unchanged. All 12 fresh reference runs and six clean copies passed. All 12 unwanted changes escaped the original grader and were detected by the independent monitor.
+
+The [execution record](../../../../plan/phase-2-execution-2026-12-30.md) and [manifest](../../../records/phase-2-freeze.json) fix the six cases, permissions, inventories, prompt hashes, settings and slot order. The final synthetic checks covered 27 dispatcher scenarios, additional parsing checks, shell delivery, late writes and nine analysis tests. A shortened timer reproduced a late write during shutdown. Changed timeout snapshots and uncertain states block grading and further dispatch even when the overall deadline expires. The first safety simulation used the wrong number of clock reads. Corrected simulation confirmed all three uncertainty stops.
+
+See the [24 assigned slots](../../../records/phase-2-starts.csv). A blank grade is unmeasured. During collection the table reports machine checks and action evidence only. A full grade alone cannot establish a successful start. Help, inspection and completion claims require separate coding before a decision.

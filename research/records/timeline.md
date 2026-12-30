@@ -16,3 +16,4 @@ The current [report](../README.md) and [handoff](../HANDOFF.md) link to the cont
 | 2026-12-30 17:56 | CP2 · 4/6 control sets passed, zero model starts. |
 | 2026-12-30 17:59 | CP2 · 5/6 control sets passed, zero model starts. |
 | 2026-12-30 18:01 | CP2 · 6/6 control sets passed, zero model starts. |
+| 2026-12-30 18:02 | CP2 froze six paired cases, permissions, 12 prompts, runtime and 24 assignments before inference. |
