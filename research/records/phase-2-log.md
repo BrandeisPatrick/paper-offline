@@ -23,3 +23,6 @@ Use this append-only continuation with the [timeline](timeline.md). The legacy l
 - 2026-12-30 17:59 · Retain the registered procedure and original test inventories.
 - 2026-12-30 17:59 · T5 passed. The shortened synthetic timeout test demonstrated a late file write after the stop request. The controller now holds any changed timeout snapshot. Broken delivery and unexpected shell exit stop the run. Initial and no-op failure causes have been screened for verifier faults.
 - 2026-12-30 17:59 · Phase 2 CP2 · isolated controls · $0, about 25 min cumulative · 30 resets verified through T5
+- 2026-12-30 18:01 · Retain the registered procedure and original test inventories.
+- 2026-12-30 18:01 · All 36 resets passed across 108 distinct containers. All 12 reference runs passed. The six untouched cases had 10 assertion failures and 10 missing-output errors. Verified that uncertain boundaries override the wall timer. The first simulated safety hold used an extra clock tick and was corrected. Final mixed-request and time-limit tests passed.
+- 2026-12-30 18:01 · Phase 2 CP2 · isolated controls · $0, about 27 min cumulative · 36 resets verified through T6
