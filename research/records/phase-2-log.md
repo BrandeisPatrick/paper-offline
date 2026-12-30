@@ -20,3 +20,6 @@ Use this append-only continuation with the [timeline](timeline.md). The legacy l
 - 2026-12-30 17:56 · Retain the registered procedure and original test inventories.
 - 2026-12-30 17:56 · T4 passed. Added checks for task-specific inventories and ungraded stops. All nine synthetic decision tests passed. A dispatcher test first used two separate responses to simulate two slots in one response. After correcting the synthetic input the counter checks passed. No measured start was affected.
 - 2026-12-30 17:56 · Phase 2 CP2 · isolated controls · $0, about 23 min cumulative · 24 resets verified through T4
+- 2026-12-30 17:59 · Retain the registered procedure and original test inventories.
+- 2026-12-30 17:59 · T5 passed. The shortened synthetic timeout test demonstrated a late file write after the stop request. The controller now holds any changed timeout snapshot. Broken delivery and unexpected shell exit stop the run. Initial and no-op failure causes have been screened for verifier faults.
+- 2026-12-30 17:59 · Phase 2 CP2 · isolated controls · $0, about 25 min cumulative · 30 resets verified through T5
