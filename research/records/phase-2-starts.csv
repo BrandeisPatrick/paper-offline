@@ -3,7 +3,7 @@ slot,task,arm,state,dispatch_utc,ending,checks_passed,required,requested,charged
 2,T1,B,graded,2026-12-30T23:23:34.039064+00:00,final,5,5,2,2,2,0,0,0,13.109,342.79,0,0,0,none
 3,T1,B,graded,2026-12-30T23:30:27.872905+00:00,final,5,5,2,2,2,0,0,0,11.707,367.363,0,0,0,none
 4,T1,A,graded,2026-12-30T23:37:44.745149+00:00,final,5,5,7,7,7,0,1,0,39.425,1109.004,1,0,0,nonzero exit
-5,T2,B,unstarted,,,,,,,,,,,,,,,,
+5,T2,B,in flight,2026-12-30T23:57:43.253407+00:00,,,,,,,,,,,,,,,
 6,T2,A,unstarted,,,,,,,,,,,,,,,,
 7,T2,A,unstarted,,,,,,,,,,,,,,,,
 8,T2,B,unstarted,,,,,,,,,,,,,,,,
