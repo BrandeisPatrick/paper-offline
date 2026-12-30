@@ -1,5 +1,7 @@
 # Offline helper
 
+> **[Current terminal study and checkpoint reports](research/README.md)** · The following text describes the earlier paused repair study.
+
 ## Question
 
 When a Linux machine loses its internet, can a small language model on its own disk repair kinds of faults it was never trained on, better than a good plain script and without doing harm, and can it tell when a person is needed?

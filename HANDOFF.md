@@ -1,5 +1,7 @@
 # Hand-off
 
+> **[Current terminal study handoff](research/HANDOFF.md)** · Earlier repair study below. Its instructions remain paused.
+
 **Written December 28, 2026, 17:44 New York time.** This page is rewritten at every hand-off; the history is in `log/`.
 
 ## Where we are
