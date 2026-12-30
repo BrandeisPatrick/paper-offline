@@ -6,4 +6,4 @@ Phase 1 ended at the [coverage check](phases/phase-1/checkpoints/CP1.md). Keep a
 
 ## Transfer point
 
-Start at CP1 of Phase 2. Reconcile the original two starts without rerunning either. There are zero new model starts and no new sample has been selected. Next update the [timeline](records/timeline.md), results and this page. Use the [integrity checks](records/checks.md). The separate planning estimate is 18 h including up to 12 h of attempts. Do not charge these hours against Phase 1 or exceed $0.
+[Diagnosis completed](phases/phase-2/checkpoints/CP1.md) from the saved evidence. Begin CP2 with the fixed development order, excluding the original five and any earlier exposure. No chain of inference can start until all six cases, controls and matched settings have been frozen on this branch. There are zero new model starts and no new sample has been selected. Next update the [timeline](records/timeline.md), results and this page. Use the [integrity checks](records/checks.md). The separate planning estimate is 18 h including up to 12 h of attempts. Do not charge these hours against Phase 1 or exceed $0.

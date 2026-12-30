@@ -25,3 +25,4 @@ states that resemble hidden faults.
 | 2026-12-29 13:20–13:31 | Prior documentation checks 1 and 1A | Fixed publisher metadata and controls, $0 | Full coverage held. File documentation 3/5 including one accepted fallback. | — |
 | 2026-12-29 13:52–14:26 | [Initial commands pilot](../research/records/commands-pilot.md) | Isolated CPU, BF16, $0 | Controls checked. Start 1 interrupted before a reply. Start 2 missed with 17/23. No replacement. | — |
 | 2026-12-30 17:25–17:28 | [Phase 1 CP1 recheck](../research/phases/phase-1/checkpoints/CP1.md) | Two fixed ledgers, public metadata and documentation, $0 | 325 distinct IDs and digests. Direct documentation fetches partly denied, checked by web reader. No six-role coverage proof. No model run. | — |
+| 2026-12-30 17:36 | Phase 2 CP1 evidence audit | Prior saved data only, $0 | Verified three overlapping lists of 115, 21 and 124 digests, eight resets, all grades and both dispositions. | — |

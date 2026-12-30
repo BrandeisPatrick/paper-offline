@@ -24,3 +24,4 @@ Only added to, never edited. Pat's exact words are in the private log.
 | 2026-12-30 17:25–17:29 | Owner | Proceed through Phase 1, report and continue into the independent Phase 2 study. Publish plans in advance and keep public-safe checkpoint results, decisions and handoff current on the research branch. Keep safety gates and $0. |
 | 2026-12-30 17:30 | Phase 1 | [Hold at CP1](../research/phases/phase-1/checkpoints/CP1.md). Stop before CP2. Only the separate file investigation may proceed. |
 | 2026-12-30 17:33 | Project | Freeze the Phase 2 selection and four-part decision rule before diagnostics and measurement. Preserve Phase 1 holds. |
+| 2026-12-30 17:36 | Project | Phase 2 CP1 passed on integrity and diagnosis. The original file outcome remains a miss. Screen new development cases under the registered order. |
