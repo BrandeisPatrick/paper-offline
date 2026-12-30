@@ -17,3 +17,6 @@ Use this append-only continuation with the [timeline](timeline.md). The legacy l
 - 2026-12-30 17:54 · Retain the registered procedure and original test inventories.
 - 2026-12-30 17:54 · T3 passed all initial and reference checks. The permitted file outcome is graded directly. The terminal display request will also be coded from observations. The no-generation observer test confirmed greedy settings at two budgets.
 - 2026-12-30 17:54 · Phase 2 CP2 · isolated controls · $0, about 20 min cumulative · 18 resets verified through T3
+- 2026-12-30 17:56 · Retain the registered procedure and original test inventories.
+- 2026-12-30 17:56 · T4 passed. Added checks for task-specific inventories and ungraded stops. All nine synthetic decision tests passed. A dispatcher test first used two separate responses to simulate two slots in one response. After correcting the synthetic input the counter checks passed. No measured start was affected.
+- 2026-12-30 17:56 · Phase 2 CP2 · isolated controls · $0, about 23 min cumulative · 24 resets verified through T4
