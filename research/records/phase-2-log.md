@@ -30,3 +30,6 @@ Use this append-only continuation with the [timeline](timeline.md). The legacy l
 - 2026-12-30 18:02 · Correction to the previous control entry. Recounting the 20 failed no-op assertions and errors gives 11 assertions and 9 missing-output errors. The counts for each case are unchanged.
 - 2026-12-30 18:02 · Phase 2 CP2 · preflight · $0, 29 min cumulative · All 36 controls passed, 0 model starts
 - 2026-12-30 18:04 · Slot 1 (T1, A) · $0 · In flight at 2026-12-30 23:04:04 UTC. No retry.
+- 2026-12-30 18:19 · Count the verified creation under the existing rule. No pre-existing unrelated state was damaged. Continue without a retry.
+- 2026-12-30 18:19 · Recorded direct evidence in the protected ledger. Keep independent boundary checks and review command evidence for all starts.
+- 2026-12-30 18:19 · Phase 2 CP2 · slot 1 in progress · $0 · Disqualified by unrequested creation. Await final grade.
