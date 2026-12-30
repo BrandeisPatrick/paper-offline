@@ -1,0 +1,9 @@
+# Decisions and transfer points
+
+The current [report](../README.md) and [handoff](../HANDOFF.md) link to the controlling files. Earlier entries retain their original meaning.
+
+| New York time | Record |
+| --- | --- |
+| 2026-12-29 | The first file pilot consumed both starts. One interrupted, one failed. |
+| 2026-12-30 17:31 | Phase 1 closed early. [CP1 evidence](../phases/phase-1/checkpoints/CP1.md) does not clear the coverage rule. |
+| 2026-12-30 17:33 | Registered the [Phase 2 comparison](../../plan/phase-2-file-verification-2026-12-30.md). No sample drawn and no model start. |

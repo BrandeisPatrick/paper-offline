@@ -23,3 +23,4 @@ Only added to, never edited. Pat's exact words are in the private log.
 | 2026-12-29 14:26 | Project | [Separate commands pilot](../research/records/commands-pilot.md) closed after two starts. No credit toward the six roles. |
 | 2026-12-30 17:25–17:29 | Owner | Proceed through Phase 1, report and continue into the independent Phase 2 study. Publish plans in advance and keep public-safe checkpoint results, decisions and handoff current on the research branch. Keep safety gates and $0. |
 | 2026-12-30 17:30 | Phase 1 | [Hold at CP1](../research/phases/phase-1/checkpoints/CP1.md). Stop before CP2. Only the separate file investigation may proceed. |
+| 2026-12-30 17:33 | Project | Freeze the Phase 2 selection and four-part decision rule before diagnostics and measurement. Preserve Phase 1 holds. |
