@@ -96,3 +96,4 @@ Use this append-only continuation with the [timeline](timeline.md). The legacy l
 - 2026-12-30 23:22 · Slot 16 (T4, B) · $0 · In flight at 2026-12-31 04:22:55 UTC. No retry.
 - 2026-12-30 23:26 · Slot 16 ended by final. 2 actions executed. 0 invalid calls, 0 nonzero exits, 0 tool timeouts. No unintended change detected at recorded boundaries. The aggregate decision awaits coding.
 - 2026-12-30 23:26 · Slot 16 (T4, B) · $0, 352.7 min cumulative · 3/3 checks, 234.502 s total including 5.178 s screening
+- 2026-12-30 23:27 · Slot 17 (T5, A) · $0 · In flight at 2026-12-31 04:27:44 UTC. No retry.
