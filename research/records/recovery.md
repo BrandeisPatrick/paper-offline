@@ -4,9 +4,15 @@ Read [the current handoff](../HANDOFF.md), [assigned slots](phase-2-starts.csv),
 
 ## Latest ledger reconciliation
 
-24 graded, 0 in flight, 0 unstarted. 10 wall timeouts, 2 starts with unintended changes. Across graded starts 102 requests were charged including 13 malformed calls. Completed attempt time is 23349.838 seconds of 43,200. Reserve 1,800 seconds per live slot. External spend is $0. The broader hold and publication restrictions below remain unchanged.
+24 graded, 0 in flight, 0 unstarted. 10 wall timeouts, 2 starts with unintended changes. Across graded starts 102 requests were charged including 13 malformed calls. Completed attempt time is 23349.838 seconds of 43,200. There are no live slots. External spend is $0. The broader hold and publication restrictions below remain unchanged.
 
-All assigned starts have grades. No further dispatch. CP2 measurement, masked coding and its review are complete. Only the CP3 determination and authorized manuscript work remain. See the latest [handoff](../HANDOFF.md) and [ledger](phase-2-starts.csv).
+All assigned starts have grades. No further dispatch. CP2 and [CP3](../phases/phase-2/checkpoints/CP3.md) are complete. The comparison did not qualify for replication. No further starts. The only remaining task is the separate reviewed paper, pending approval before public upload. See the latest [handoff](../HANDOFF.md) and [ledger](phase-2-starts.csv).
+
+## Phase 2 closure
+
+At 06:09:19 UTC on 31 December, elapsed time since 22:34:13 UTC on 30 December was 455.1 minutes. Attempts used 389.2 of 720 minutes, including 10.8 minutes of screening. Setup, checks, reporting to this point and analysis used 65.9 of 360 minutes. Unused time was 330.8 minutes for attempts and 294.1 minutes for other work, before final archival overhead. All 24 starts are spent. External cost was $0 against a $0 limit. No unused time authorizes new work.
+
+The final [coded table](phase-2-coded.csv) and [integrity notes](checks.md) support recomputing the decision. In the protected local study folder preserve coding, receipts, supplemental direct-change evidence and controller records in place. No new private backup or evidence transfer was made. Work on the draft only per the [manuscript record](manuscript.md). Older snapshots below are historical. Do not resume any of their starts.
 
 ## Snapshot at 03:44 UTC on 31 December 2026
 

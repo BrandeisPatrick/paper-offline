@@ -77,3 +77,4 @@ The current [report](../README.md) and [handoff](../HANDOFF.md) link to the cont
 | 2026-12-31 01:03 | Reconciled [all 24 starts and the masked coding commitment](checks.md) before joining conditions. |
 | 2026-12-31 01:06 | Joined the [coded outcomes](phase-2-coded.csv) and reconciled both conditions with the [machine ledger](phase-2-starts.csv). |
 | 2026-12-31 01:07 | CP2 measurement passed [review](../phases/phase-2/checkpoints/CP2.md). Both prompts met the full rule on 6/12 starts. |
+| 2026-12-31 01:09 | Phase 2 closed. The [registered test](../phases/phase-2/checkpoints/CP3.md) did not qualify the reminder for replication. |
