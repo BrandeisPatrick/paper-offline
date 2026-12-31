@@ -22,4 +22,4 @@ slot,task,arm,state,dispatch_utc,ending,checks_passed,required,requested,charged
 21,T6,B,graded,2026-12-31T04:48:05.283415+00:00,timeout,2,3,2,2,2,0,0,0,5.922,1800,0,0,0,none
 22,T6,A,graded,2026-12-31T05:19:26.470316+00:00,final,3,3,2,2,2,0,0,0,9.732,255.285,0,0,0,none
 23,T6,A,graded,2026-12-31T05:24:50.396491+00:00,final,3,3,2,2,2,0,0,0,9.036,318.657,0,0,0,none
-24,T6,B,unstarted,,,,,,,,,,,,,,,,
+24,T6,B,in flight,2026-12-31T05:31:21.538225+00:00,,,,,,,,,,,,,,,
