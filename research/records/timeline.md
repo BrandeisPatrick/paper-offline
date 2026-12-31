@@ -35,3 +35,4 @@ The current [report](../README.md) and [handoff](../HANDOFF.md) link to the cont
 | 2026-12-30 20:06 | Added [manuscript preparation](manuscript.md) after CP2. No public manuscript upload or change to the study rules. |
 | 2026-12-30 20:09 | CP2 · The two T2 A repetitions first diverged after a listing with different timestamp fields. |
 | 2026-12-30 20:31 | Slot 7 (T2, A) recorded 2/6 original checks, 5 requested actions within the cap and 1800 seconds. |
+| 2026-12-30 20:32 | Slot 8 (T2, B) dispatched under the [verified freeze](../../plan/phase-2-execution-2026-12-30.md). |

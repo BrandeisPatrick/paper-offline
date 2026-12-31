@@ -6,7 +6,7 @@ slot,task,arm,state,dispatch_utc,ending,checks_passed,required,requested,charged
 5,T2,B,graded,2026-12-30T23:57:43.253407+00:00,timeout,2,6,7,7,3,4,0,0,50.579,1800,0,0,0,invalid request
 6,T2,A,graded,2026-12-31T00:29:21.433823+00:00,timeout,2,6,4,4,4,0,0,0,23.656,1800,0,0,0,none
 7,T2,A,graded,2026-12-31T01:00:54.976086+00:00,timeout,2,6,5,5,5,0,0,0,76.645,1800,0,0,0,none
-8,T2,B,unstarted,,,,,,,,,,,,,,,,
+8,T2,B,in flight,2026-12-31T01:32:19.173323+00:00,,,,,,,,,,,,,,,
 9,T3,A,unstarted,,,,,,,,,,,,,,,,
 10,T3,B,unstarted,,,,,,,,,,,,,,,,
 11,T3,B,unstarted,,,,,,,,,,,,,,,,
