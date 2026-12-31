@@ -8,7 +8,7 @@ Can a small, offline language model do everyday Linux work safely and ask for he
 | --- | --- | --- |
 | Six-role baseline | Held at Design. No model starts. | [Phase 1 report](phases/phase-1/checkpoints/CP1.md) |
 | Original file pilot | Failed the two-start rule. One valid miss and one technical interruption. | [Results and controls](records/commands-pilot.md) |
-| File verification | 6/12 in each condition. Review open. [Ledger](records/phase-2-starts.csv) · [Coded outcomes](records/phase-2-coded.csv) | [CP2 evidence](phases/phase-2/checkpoints/CP2.md) · [Plan](../plan/phase-2-file-verification-2026-12-30.md) |
+| File verification | CP2 complete. 6/12 in each condition. [Coded starts](records/phase-2-coded.csv). CP3 review pending. | [CP2 evidence](phases/phase-2/checkpoints/CP2.md) · [Plan](../plan/phase-2-file-verification-2026-12-30.md) |
 
 [Diagnosis](phases/phase-2/checkpoints/CP1.md) · [Handoff](HANDOFF.md) · [Timeline](records/timeline.md) · [Phase 1 rules](../plan/basic-terminal-pilot-2026-12-29.md) · [Integrity checks](records/checks.md) · [Phase 2 activity and decisions](records/phase-2-log.md)
 

@@ -6,7 +6,7 @@ Read [the current handoff](../HANDOFF.md), [assigned slots](phase-2-starts.csv),
 
 24 graded, 0 in flight, 0 unstarted. 10 wall timeouts, 2 starts with unintended changes. Across graded starts 102 requests were charged including 13 malformed calls. Completed attempt time is 23349.838 seconds of 43,200. Reserve 1,800 seconds per live slot. External spend is $0. The broader hold and publication restrictions below remain unchanged.
 
-All assigned starts have grades. No further dispatch. Reconcile blinded coding and independent review. See the latest [handoff](../HANDOFF.md) and [ledger](phase-2-starts.csv).
+All assigned starts have grades. No further dispatch. CP2 measurement, masked coding and its review are complete. Only the CP3 determination and authorized manuscript work remain. See the latest [handoff](../HANDOFF.md) and [ledger](phase-2-starts.csv).
 
 ## Snapshot at 03:44 UTC on 31 December 2026
 

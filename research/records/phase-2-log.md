@@ -127,3 +127,6 @@ Use this append-only continuation with the [timeline](timeline.md). The legacy l
 - 2026-12-31 01:06 · Full-rule outcomes are 6/12 for each condition. The default had 8/12 full file grades and two extra-file violations. The reminder had 6/12 full file grades. CP2 and CP3 decisions await review.
 - 2026-12-31 01:06 · The frozen calculator and post-collection cross-check agree. Rechecked all 464 lock digests. Time totals in published tables sum individually rounded rows. The private timer total differs by less than two milliseconds.
 - 2026-12-31 01:06 · CP2 evidence · $0 · 24 valid machine grades, 10 wall timeouts, 102 charged actions, 89 executed, 13 malformed, 0 individual tool timeouts. No further starts.
+- 2026-12-31 01:07 · Advance only to the paired decision. No further measurement. Preserve the held wider study and finished-version gate.
+- 2026-12-31 01:07 · Two independent internal assessments checked the public comparison, plus a separate goal and rule check. The lead verified protected evidence. No written file was observed being checked after its contents had been written.
+- 2026-12-31 01:07 · CP2 closed · $0 · 453.5 minutes in Phase 2, including 389.2 minutes for the fixed 24 starts.
