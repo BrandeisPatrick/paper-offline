@@ -56,3 +56,5 @@ Use this append-only continuation with the [timeline](timeline.md). The legacy l
 - 2026-12-30 20:00 · Slot 7 (T2, A) · $0 · In flight at 2026-12-31 01:00:54 UTC. No retry.
 - 2026-12-30 20:06 · Follow the shared article structure and require approval of the finished text before public release.
 - 2026-12-30 20:06 · The GitHub read timed out when recording slot 7. Retried the repository operation and verified the remote dispatch and handoff. No model action was repeated.
+- 2026-12-30 20:09 · Continue under the locked reset checks. The ungraded timestamps limit interpretation of greedy repeats.
+- 2026-12-30 20:09 · Both initial manifests and first two generated responses matched. No feedback was edited. No replay.

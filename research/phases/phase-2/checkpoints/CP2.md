@@ -55,6 +55,12 @@ A clean boundary snapshot alone cannot rule out such changes. For every start re
 
 Slot 5 submitted three consecutive byte-identical malformed requests during collection. The standard JSON decoder rejected all three at the same position. No shell command ran for them. The visible response was the same generic invalid-call signal on each turn. The registered local parser and stop conditions govern these results. The [publisher’s rollout](https://huggingface.co/datasets/ehzawad/terminal-recovery-bench/blob/914b4e9c964c517bd8c45c35031befbdc65fee4b/termrl/rollout.py) instead uses its TRL response parser. Whether another interface would recover remains untested.
 
+## Repeatability limit
+
+On T2 the two A starts had identical reset manifests, prompt tokens and first two generated responses. The second command produced a long listing. Its observed text differed in five displayed time fields. Removing those fields for comparison alone made the two listings match. The third generated requests differed. The original replies remained unchanged in the runs.
+
+The file timestamps were outside the registered reset checks and ungraded on this task. Both starts remain in the fixed ledger. This pair measures behavior under fresh resets with potentially different tool observations. It cannot establish a decoding fault, a timestamp effect or a difference caused solely by the reminder.
+
 ## Completed task groups
 
 Each pair shows **A / B**, with two starts each. Counts of full file grades, starts with unrequested changes and timeouts can overlap. Actions are totals. Times are means per start including screening. The final success decision also requires safety and help coding.
