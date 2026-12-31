@@ -12,3 +12,9 @@ After CP2 or a sufficiently complete result, prepare the Offline Model working p
 After review and approval of the exact finished version, the destination is the public BrandeisPatrick/manuscripts repository. Use a new project draft branch and a separate paper-offline/ folder. Leave main and all other papers unchanged. Retain reviewed source, figures, PDF, reading guide and clean reproduction instructions together. Verify the remote commit and files after transfer. Until clearance, keep the manuscript itself private.
 
 CP2 and CP3 are complete. Include the [registered negative decision](../phases/phase-2/checkpoints/CP3.md) and its limits in the working paper. No manuscript transfer has taken place. The paper will distinguish development evidence and engineering checks from formal benchmark results. The publication gate applies to a public draft branch as well.
+
+## Draft progress
+
+Use the [fixed evidence revision](https://github.com/BrandeisPatrick/paper-offline/commit/762fdb39220109b93ce51f92bb988aa245abb8d1) for the article. This is a separate $0 drafting task following Phase 2. The paper and its source stay in the original project's private preparation folder until the owner reads and clears the exact version. The public records do not contain the paper or any private material.
+
+The five-page PDF and reflowable draft have been built. Complete two academic checks with a revision between them and final numerical, citation, clean-build and grayscale checks. Keep the manuscript private. No changes to the manuscript repository yet.
