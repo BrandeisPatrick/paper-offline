@@ -82,3 +82,5 @@ Use this append-only continuation with the [timeline](timeline.md). The legacy l
 - 2026-12-30 22:44 · The local result digests match the 11 receipts. The earlier pilot backup does not cover the new evidence. No restricted data transferred.
 - 2026-12-30 22:44 · CP2 · slot 12 in flight · $0 · Completed starts used 15,504.073 s and 66 charged actions. Reserve 1,800 s for slot 12.
 - 2026-12-30 22:48 · Reserve a project-specific manuscript directory and draft branch. The version-specific public upload approval remains outstanding. The evidence collection and its limits are unchanged.
+- 2026-12-30 23:07 · Slot 12 ended by timeout. 7 actions executed. 1 invalid calls, 0 nonzero exits, 0 tool timeouts. No unintended change detected at recorded boundaries. The aggregate decision awaits coding.
+- 2026-12-30 23:07 · Slot 12 (T3, A) · $0, 333.4 min cumulative · 2/5 checks, 1800 s total including 45.183 s screening

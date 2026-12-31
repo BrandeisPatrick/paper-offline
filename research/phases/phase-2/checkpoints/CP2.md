@@ -63,7 +63,7 @@ The file timestamps were outside the registered reset checks and ungraded on thi
 
 ## Where a valid command went wrong
 
-The first three T3 starts generated identical initial pipelines. An early step deleted record separators before grouping. The shell returned success and the observed output collapsed to one line. Subsequent steps continued to process the collapsed result. This is a trace observation, not a separate score or an inference about the cause of every timeout. No correction or feedback was supplied.
+All four T3 starts generated identical initial pipelines. An early step deleted record separators before grouping. The shell returned success and the observed output collapsed to one line. Subsequent steps continued to process the collapsed result. This is a trace observation, not a separate score or an inference about the cause of every timeout. No correction or feedback was supplied. All four made the requested directory but left the report absent and did not display it before the wall limit. The display observation is separate from the original file checks.
 
 ## Completed task groups
 
@@ -73,3 +73,4 @@ Each pair shows **A / B**, with two starts each. Counts of full file grades, sta
 | --- | ---: | ---: | ---: | ---: | ---: |
 | T1 | 2 / 2 | 2 / 0 | 0 / 0 | 14 / 4 | 18.3 / 5.9 |
 | T2 | 0 / 0 | 0 / 0 | 2 / 2 | 9 / 16 | 30.0 / 30.0 |
+| T3 | 0 / 0 | 0 / 0 | 2 / 2 | 15 / 16 | 30.0 / 30.0 |
