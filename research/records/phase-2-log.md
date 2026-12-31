@@ -109,3 +109,7 @@ Use this append-only continuation with the [timeline](timeline.md). The legacy l
 - 2026-12-30 23:47 · Slot 20 ended by final. 3 actions executed. 0 invalid calls, 0 nonzero exits, 0 tool timeouts. No unintended change detected at recorded boundaries. The aggregate decision awaits coding.
 - 2026-12-30 23:47 · Slot 20 (T5, A) · $0, 373 min cumulative · 5/5 checks, 226.101 s total including 15.249 s screening
 - 2026-12-30 23:48 · Slot 21 (T6, B) · $0 · In flight at 2026-12-31 04:48:05 UTC. No retry.
+- 2026-12-31 00:18 · Retain the observed timeout. During generation the outer monitoring client disconnected. The experiment controller and its worker channel continued under the original deadline. The second command had already finished and no third safety request was outstanding. No command, attempt or prompt was replayed.
+- 2026-12-31 00:18 · The requested file was empty. The content assertion failed. The controller recorded a worker deadline with three greedy settings checks, two executed actions, no unresolved delivery and no pending safety request. The unreturned generation is unobserved.
+- 2026-12-31 00:18 · Slot 21 ended by timeout. 2 actions executed. 0 invalid calls, 0 nonzero exits, 0 tool timeouts. No unintended change detected at recorded boundaries. The aggregate decision awaits coding.
+- 2026-12-31 00:18 · Slot 21 (T6, B) · $0, 404.3 min cumulative · 2/3 checks, 1800 s total including 5.922 s screening

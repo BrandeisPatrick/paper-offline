@@ -66,3 +66,5 @@ The current [report](../README.md) and [handoff](../HANDOFF.md) link to the cont
 | 2026-12-30 23:43 | Slot 20 (T5, A) dispatched under the [verified freeze](../../plan/phase-2-execution-2026-12-30.md). |
 | 2026-12-30 23:47 | Slot 20 (T5, A) recorded 5/5 original checks, 3 requested actions within the cap and 226.101 seconds. |
 | 2026-12-30 23:48 | Slot 21 (T6, B) dispatched under the [verified freeze](../../plan/phase-2-execution-2026-12-30.md). |
+| 2026-12-31 00:18 | Slot 21 client reconnection verified with the original timer and both existing action receipts. |
+| 2026-12-31 00:18 | Slot 21 (T6, B) recorded 2/3 original checks, 2 requested actions within the cap and 1800 seconds. |
