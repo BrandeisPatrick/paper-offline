@@ -46,3 +46,4 @@ The current [report](../README.md) and [handoff](../HANDOFF.md) link to the cont
 | 2026-12-30 22:26 | CP2 · The first three T3 starts removed record separators before grouping. The shell returned success. |
 | 2026-12-30 22:36 | Slot 11 (T3, B) recorded 2/5 original checks, 8 requested actions within the cap and 1800 seconds. |
 | 2026-12-30 22:37 | Slot 12 (T3, A) dispatched under the [verified freeze](../../plan/phase-2-execution-2026-12-30.md). |
+| 2026-12-30 22:44 | Verified 11 result receipts and the original slot 12 dispatch. [Recovery snapshot](recovery.md) records the live state and next safe action. |
