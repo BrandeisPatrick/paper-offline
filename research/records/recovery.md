@@ -4,9 +4,9 @@ Read [the current handoff](../HANDOFF.md), [assigned slots](phase-2-starts.csv),
 
 ## Latest ledger reconciliation
 
-19 graded, 0 in flight, 5 unstarted. 8 wall timeouts, 2 starts with unintended changes. Across graded starts 91 requests were charged including 13 malformed calls. Completed attempt time is 18949.795 seconds of 43,200. Reserve 1,800 seconds per live slot. External spend is $0. The broader hold and publication restrictions below remain unchanged.
+19 graded, 1 in flight, 4 unstarted. 8 wall timeouts, 2 starts with unintended changes. Across graded starts 91 requests were charged including 13 malformed calls. Completed attempt time is 18949.795 seconds of 43,200. Reserve 1,800 seconds per live slot. External spend is $0. The broader hold and publication restrictions below remain unchanged.
 
-No active dispatch at this checkpoint. Verify all local and remote evidence and the most recent receipt before slot 20. See the latest [handoff](../HANDOFF.md) and [ledger](phase-2-starts.csv).
+Slot 20 (T5 A) was dispatched at 2026-12-31T04:43:15.150252+00:00. Keep its original clock and process. No duplicate. Before proceeding, reconcile every command and the final state, verify the remote grade and preserve the receipt. See the latest [handoff](../HANDOFF.md) and [ledger](phase-2-starts.csv).
 
 ## Snapshot at 03:44 UTC on 31 December 2026
 
