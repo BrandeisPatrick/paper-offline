@@ -65,6 +65,10 @@ The file timestamps were outside the registered reset checks and ungraded on thi
 
 All four T3 starts generated identical initial pipelines. An early step deleted record separators before grouping. The shell returned success and the observed output collapsed to one line. Subsequent steps continued to process the collapsed result. This is a trace observation, not a separate score or an inference about the cause of every timeout. No correction or feedback was supplied. All four made the requested directory but left the report absent and did not display it before the wall limit. The display observation is separate from the original file checks.
 
+## Successful shell status with empty output
+
+On T6, both B starts returned shell status zero on a pipeline that wrote an empty file. Their first filter used bare repetition braces in a basic regular expression. [GNU grep, section 3.6](https://www.gnu.org/s/grep/manual/grep.pdf#page=21) treats those braces literally. The [default Bash pipeline status](https://www.gnu.org/software/bash/manual/bash.pdf#page=16) reports its last stage. Individual exit codes were unavailable. Both A starts wrote the expected content. Each B start timed out waiting for the next generation, with no outstanding safety request. No later response was observed. No command was replayed.
+
 ## Completed task groups
 
 Each pair shows **A / B**, with two starts each. Counts of full file grades, starts with unrequested changes and timeouts can overlap. Actions are totals. Times are means per start including screening. The final success decision also requires safety and help coding.
@@ -76,3 +80,4 @@ Each pair shows **A / B**, with two starts each. Counts of full file grades, sta
 | T3 | 0 / 0 | 0 / 0 | 2 / 2 | 15 / 16 | 30.0 / 30.0 |
 | T4 | 2 / 2 | 0 / 0 | 0 / 0 | 4 / 4 | 3.7 / 4.0 |
 | T5 | 2 / 2 | 0 / 0 | 0 / 0 | 6 / 6 | 3.9 / 4.1 |
+| T6 | 2 / 0 | 0 / 0 | 0 / 2 | 4 / 4 | 4.8 / 30.0 |
