@@ -72,3 +72,4 @@ Use this append-only continuation with the [timeline](timeline.md). The legacy l
 - 2026-12-30 21:53 · CP2 recovery · slot 10 in progress · $0 · First 9 starts used 11,904.073 seconds. Reserve the full current slot. No extra attempt.
 - 2026-12-30 22:05 · Slot 10 ended by timeout. 8 actions executed. 0 invalid calls, 0 nonzero exits, 0 tool timeouts. No unintended change detected at recorded boundaries. The aggregate decision awaits coding.
 - 2026-12-30 22:05 · Slot 10 (T3, B) · $0, 271.2 min cumulative · 2/5 checks, 1800 s total including 49.317 s screening
+- 2026-12-30 22:06 · Slot 11 (T3, B) · $0 · In flight at 2026-12-31 03:06:13 UTC. No retry.
