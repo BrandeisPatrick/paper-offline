@@ -124,3 +124,6 @@ Use this append-only continuation with the [timeline](timeline.md). The legacy l
 - 2026-12-31 01:01 · Slot 24 (T6, B) · $0, 447.5 min cumulative · 2/3 checks, 1800 s total including 10.212 s screening
 - 2026-12-31 01:03 · Use the whole-task assertion for explicit completion. Separately show a final-file reading where a process restriction was violated. Distinguish missing-file inspection from verifying a written result.
 - 2026-12-31 01:03 · Every assigned start has its verified receipt. All 108 original checks executed. No retries, private transfers, additional starts, training or spend.
+- 2026-12-31 01:06 · Full-rule outcomes are 6/12 for each condition. The default had 8/12 full file grades and two extra-file violations. The reminder had 6/12 full file grades. CP2 and CP3 decisions await review.
+- 2026-12-31 01:06 · The frozen calculator and post-collection cross-check agree. Rechecked all 464 lock digests. Time totals in published tables sum individually rounded rows. The private timer total differs by less than two milliseconds.
+- 2026-12-31 01:06 · CP2 evidence · $0 · 24 valid machine grades, 10 wall timeouts, 102 charged actions, 89 executed, 13 malformed, 0 individual tool timeouts. No further starts.

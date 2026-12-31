@@ -75,3 +75,4 @@ The current [report](../README.md) and [handoff](../HANDOFF.md) link to the cont
 | 2026-12-31 00:31 | Slot 24 (T6, B) dispatched under the [verified freeze](../../plan/phase-2-execution-2026-12-30.md). |
 | 2026-12-31 01:01 | Slot 24 (T6, B) recorded 2/3 original checks, 2 requested actions within the cap and 1800 seconds. |
 | 2026-12-31 01:03 | Reconciled [all 24 starts and the masked coding commitment](checks.md) before joining conditions. |
+| 2026-12-31 01:06 | Joined the [coded outcomes](phase-2-coded.csv) and reconciled both conditions with the [machine ledger](phase-2-starts.csv). |
