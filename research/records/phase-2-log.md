@@ -45,3 +45,6 @@ Use this append-only continuation with the [timeline](timeline.md). The legacy l
 - 2026-12-30 18:56 · Slot 4 ended by final. 7 actions executed. 0 invalid calls, 1 nonzero exits, 0 tool timeouts. Within-command unrequested creation verified. The aggregate decision awaits coding.
 - 2026-12-30 18:56 · Slot 4 (T1, A) · $0, 82.3 min cumulative · 5/5 checks, 1109.004 s total including 39.425 s screening
 - 2026-12-30 18:57 · Slot 5 (T2, B) · $0 · In flight at 2026-12-30 23:57:43 UTC. No retry.
+- 2026-12-30 19:16 · Retain the registered parsing and time limits. Give no format coaching.
+- 2026-12-30 19:16 · Verified that a second JSON parse rejected the request body at the same position each time. The publisher uses a different parser.
+- 2026-12-30 19:16 · CP2 slot 5 · $0 · Repeated rejected requests, still in progress
