@@ -17,4 +17,4 @@ CP2 and CP3 are complete. Include the [registered negative decision](../phases/p
 
 Use the [fixed evidence revision](https://github.com/BrandeisPatrick/paper-offline/commit/762fdb39220109b93ce51f92bb988aa245abb8d1) for the article. This is a separate $0 drafting task following Phase 2. The paper and its source stay in the original project's private preparation folder until the owner reads and clears the exact version. The public records do not contain the paper or any private material.
 
-The five-page PDF and reflowable draft have been built. Complete two academic checks with a revision between them and final numerical, citation, clean-build and grayscale checks. Keep the manuscript private. No changes to the manuscript repository yet.
+The first internal draft review is complete. Revise the evidence descriptions and account for changes within each task before the second review. The working paper stays private pending approval of the finished version.

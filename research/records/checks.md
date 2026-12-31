@@ -19,3 +19,15 @@ All 24 private receipts reconcile with the verified research branch history. The
 | Private record fixing the 24 coded outputs before joining conditions | `c6e2e3294f9ab71fbdccc9a463b42d0bcf93c15f07823401b150ad9884f48925` |
 
 Each coding record retained the request, ordered actions and observations, final reply if present, requested state and check outcomes. We removed system prompts, conditions, identities, scheduling information and timing. We reviewed the records in randomized order using opaque identifiers before joining assignments. Previously screened commands can be recognizable. Masking is incomplete. Private commitments document integrity and do not make the underlying traces public.
+
+## Evidence cross-check for the working paper · 31 December 2026
+
+The following checks revisit the retained records. No interaction was rerun. They leave the registered rule, all scores and the [decision](../phases/phase-2/checkpoints/CP3.md) unchanged.
+
+- The [plan](../../plan/phase-2-file-verification-2026-12-30.md) disqualified unrequested creation before dispatch. Its application to direct command evidence was [documented during slot 1](https://github.com/BrandeisPatrick/paper-offline/commit/94686653e389a115fe1a9e09c64c4c2b5ebe3063). Across both T1 default starts, snapshots show a blank placeholder before the final command and the required content afterward. The command recorded two creation steps, a report write using both files and removal of both, in that order. Success of the chained operations and the boundary evidence support this reconstruction. The two extra paths were absent at both boundaries. Removing these newly created files did not damage any pre-existing unrelated state.
+- In the 36 control records the monitor found zero unwanted changes in six no-ops, twelve reference runs and six clean copies. It detected all six deliberate deletions and six separate extra creations. The original file checks passed on all twelve altered copies. These are aggregate observations from restricted control records.
+- Final-file checks and snapshots alone would give A eight successes and B six, no gains and one regression. Under the full rule each condition has six, one task improves and one regresses. Both readings miss the screen.
+- All four T1 starts made a claim. The two contradicted claims concerned the explicit process constraint, under A. The difference in claim counts comes from T6, where A had two accurate claims and B had two timeouts without claims. The counts do not establish better judgment.
+- In a post hoc position check, all thirteen malformed calls occurred in the first or fourth position of a task, eleven on T2 and two on T3. The order is fixed within task. No positional effect is established.
+
+The public ledgers reproduce the outcome and position counts. They cannot independently re-establish individual commands or the control snapshots.
