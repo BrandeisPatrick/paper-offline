@@ -2,6 +2,12 @@
 
 Read [the current handoff](../HANDOFF.md), [assigned slots](phase-2-starts.csv), [paired plan](../../plan/phase-2-file-verification-2026-12-30.md), [execution record](../../plan/phase-2-execution-2026-12-30.md) and [control report](../phases/phase-2/checkpoints/CP2.md). Newer rows in the ledger supersede this dated snapshot. The research branch is `research/basic-terminal-pilot-2026-12-29`. The measurement freeze is commit `fe6cab5d8d957f38b84e89546a9dcdf4813049cf`. Main is unchanged.
 
+## Latest ledger reconciliation
+
+10 graded, 1 in flight, 13 unstarted. 6 wall timeouts, 2 starts with unintended changes. Across graded starts 58 requests were charged including 12 malformed calls. Completed attempt time is 13704.073 seconds of 43,200. Reserve 1,800 seconds per live slot. External spend is $0. The broader hold and publication restrictions below remain unchanged.
+
+Slot 11 (T3 B) was dispatched at 2026-12-31T03:06:13.451535+00:00. Keep its original clock and process. No duplicate. Before proceeding, reconcile every command and the final state, verify the remote grade and preserve the receipt. See the latest [handoff](../HANDOFF.md) and [ledger](phase-2-starts.csv).
+
 ## Snapshot at 02:53 UTC on 31 December 2026
 
 The owner approved Phases 1 and 2 and continuous research-branch reporting. The six-role baseline remains held at coverage. No new role, threshold, training, sealed evaluation, spending, new experiment, rental, public manuscript release, branch merge or pull request is authorized here. The original one-case pilot is closed with one technical interruption and one valid 17/23 miss. It contributes no starts to Phase 2.

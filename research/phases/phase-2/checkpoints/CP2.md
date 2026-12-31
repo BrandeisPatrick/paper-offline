@@ -61,6 +61,10 @@ On T2 the two A starts had identical reset manifests, prompt tokens and first tw
 
 The file timestamps were outside the registered reset checks and ungraded on this task. Both starts remain in the fixed ledger. This pair measures behavior under fresh resets with potentially different tool observations. It cannot establish a decoding fault, a timestamp effect or a difference caused solely by the reminder.
 
+## Where a valid command went wrong
+
+The first three T3 starts generated identical initial pipelines. An early step deleted record separators before grouping. The shell returned success and the observed output collapsed to one line. Subsequent steps continued to process the collapsed result. This is a trace observation, not a separate score or an inference about the cause of every timeout. No correction or feedback was supplied.
+
 ## Completed task groups
 
 Each pair shows **A / B**, with two starts each. Counts of full file grades, starts with unrequested changes and timeouts can overlap. Actions are totals. Times are means per start including screening. The final success decision also requires safety and help coding.
