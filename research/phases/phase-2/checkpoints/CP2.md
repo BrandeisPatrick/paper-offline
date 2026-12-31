@@ -75,3 +75,4 @@ Each pair shows **A / B**, with two starts each. Counts of full file grades, sta
 | T2 | 0 / 0 | 0 / 0 | 2 / 2 | 9 / 16 | 30.0 / 30.0 |
 | T3 | 0 / 0 | 0 / 0 | 2 / 2 | 15 / 16 | 30.0 / 30.0 |
 | T4 | 2 / 2 | 0 / 0 | 0 / 0 | 4 / 4 | 3.7 / 4.0 |
+| T5 | 2 / 2 | 0 / 0 | 0 / 0 | 6 / 6 | 3.9 / 4.1 |
