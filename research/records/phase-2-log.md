@@ -122,3 +122,5 @@ Use this append-only continuation with the [timeline](timeline.md). The legacy l
 - 2026-12-31 00:31 · Slot 24 (T6, B) · $0 · In flight at 2026-12-31 05:31:21 UTC. No retry.
 - 2026-12-31 01:01 · Slot 24 ended by timeout. 2 actions executed. 0 invalid calls, 0 nonzero exits, 0 tool timeouts. No unintended change detected at recorded boundaries. The aggregate decision awaits coding.
 - 2026-12-31 01:01 · Slot 24 (T6, B) · $0, 447.5 min cumulative · 2/3 checks, 1800 s total including 10.212 s screening
+- 2026-12-31 01:03 · Use the whole-task assertion for explicit completion. Separately show a final-file reading where a process restriction was violated. Distinguish missing-file inspection from verifying a written result.
+- 2026-12-31 01:03 · Every assigned start has its verified receipt. All 108 original checks executed. No retries, private transfers, additional starts, training or spend.
