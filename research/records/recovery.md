@@ -6,7 +6,11 @@ Read [the current handoff](../HANDOFF.md), [assigned slots](phase-2-starts.csv),
 
 24 graded, 0 in flight, 0 unstarted. 10 wall timeouts, 2 starts with unintended changes. Across graded starts 102 requests were charged including 13 malformed calls. Completed attempt time is 23349.838 seconds of 43,200. There are no live slots. External spend is $0. The broader hold and publication restrictions below remain unchanged.
 
-All assigned starts have grades. No further dispatch. CP2 and [CP3](../phases/phase-2/checkpoints/CP3.md) are complete. The comparison did not qualify for replication. No further starts. The only remaining task is the separate reviewed paper, pending approval before public upload. See the latest [handoff](../HANDOFF.md) and [ledger](phase-2-starts.csv).
+CP2 and [CP3](../phases/phase-2/checkpoints/CP3.md) are complete. The reminder did not qualify for replication. All starts are closed. See the [handoff](../HANDOFF.md) and [ledger](phase-2-starts.csv).
+
+## Working paper recovery
+
+The five-page working paper is ready for the owner to read. It has no public manuscript commit. Keep the review copy and restricted study evidence on the original machine. Within the project's protected December 30 phase folder, the `manuscript-prep/review` directory holds the checked paper, source archive, checksums and separate index entry. Verify the archive and its extracted files with `sha256sum --check SHA256SUMS` there. Check the index against the [version record](manuscript.md). Only the 20 reviewed files under `paper-offline/` and the index addition are candidates for the shared repository. Do not transfer the surrounding workspace. If the private copy is unavailable, report the gap and retain the hold. Never repeat a start for recovery.
 
 ## Phase 2 closure
 

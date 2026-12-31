@@ -137,3 +137,5 @@ Use this append-only continuation with the [timeline](timeline.md). The legacy l
 - 2026-12-31 01:16 · Recomputed the aggregate figures from the two pinned public tables. The working copy contains the sources, figures, description of the evidence limits and local reproduction instructions.
 - 2026-12-31 01:17 · Keep the recorded outcome and both sensitivity readings. The observations on claims and positions are descriptive only.
 - 2026-12-31 01:17 · Rechecked control outcomes, command chronology and the paired interpretation of completion claims against original records. The extra-file disqualification was documented during the first start under the existing rule.
+- 2026-12-31 01:22 · Keep the review copy on the original machine. No public manuscript transfer before the owner approves the finished version. No new measurement or external spend.
+- 2026-12-31 01:22 · Rebuilt the five-page working paper from clean sources after revision and a second independent review round. Both pinned tables reproduce its aggregate counts. Verified checksums, figure legibility, page layout and local links.

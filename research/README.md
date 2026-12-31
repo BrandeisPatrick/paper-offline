@@ -18,4 +18,6 @@ Final-file checks alone accepted 8 starts with the default prompt and 6 with the
 
 [Reproduce the totals](components/analysis/audit.py) · [Recovery record](records/recovery.md) · [Working paper status](records/manuscript.md)
 
+The five-page working paper has completed two internal review rounds and a clean rebuild. The owner must read and approve the finished version before transfer to the public manuscript repository.
+
 Public reports include each assigned outcome, control failures and resource limits. Raw traces, private materials and internal review notes are excluded. The older repair-versus-script project remains paused.
