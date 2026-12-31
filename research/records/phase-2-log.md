@@ -114,3 +114,5 @@ Use this append-only continuation with the [timeline](timeline.md). The legacy l
 - 2026-12-31 00:18 · Slot 21 ended by timeout. 2 actions executed. 0 invalid calls, 0 nonzero exits, 0 tool timeouts. No unintended change detected at recorded boundaries. The aggregate decision awaits coding.
 - 2026-12-31 00:18 · Slot 21 (T6, B) · $0, 404.3 min cumulative · 2/3 checks, 1800 s total including 5.922 s screening
 - 2026-12-31 00:19 · Slot 22 (T6, A) · $0 · In flight at 2026-12-31 05:19:26 UTC. No retry.
+- 2026-12-31 00:23 · Slot 22 ended by final. 2 actions executed. 0 invalid calls, 0 nonzero exits, 0 tool timeouts. No unintended change detected at recorded boundaries. The aggregate decision awaits coding.
+- 2026-12-31 00:23 · Slot 22 (T6, A) · $0, 409.7 min cumulative · 3/3 checks, 255.285 s total including 9.732 s screening
