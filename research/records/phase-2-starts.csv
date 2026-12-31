@@ -16,7 +16,7 @@ slot,task,arm,state,dispatch_utc,ending,checks_passed,required,requested,charged
 15,T4,A,graded,2026-12-31T04:18:06.772804+00:00,final,3,3,2,2,2,0,0,0,11.232,230.482,0,0,0,none
 16,T4,B,graded,2026-12-31T04:22:55.040331+00:00,final,3,3,2,2,2,0,0,0,5.178,234.502,0,0,0,none
 17,T5,A,graded,2026-12-31T04:27:44.593386+00:00,final,5,5,3,3,3,0,0,0,14.344,240.805,0,0,0,none
-18,T5,B,unstarted,,,,,,,,,,,,,,,,
+18,T5,B,in flight,2026-12-31T04:32:53.950627+00:00,,,,,,,,,,,,,,,
 19,T5,B,unstarted,,,,,,,,,,,,,,,,
 20,T5,A,unstarted,,,,,,,,,,,,,,,,
 21,T6,B,unstarted,,,,,,,,,,,,,,,,
