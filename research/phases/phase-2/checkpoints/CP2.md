@@ -68,3 +68,4 @@ Each pair shows **A / B**, with two starts each. Counts of full file grades, sta
 | Task | Full grades | Unrequested | Wall timeouts | Actions | Minutes |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | T1 | 2 / 2 | 2 / 0 | 0 / 0 | 14 / 4 | 18.3 / 5.9 |
+| T2 | 0 / 0 | 0 / 0 | 2 / 2 | 9 / 16 | 30.0 / 30.0 |
