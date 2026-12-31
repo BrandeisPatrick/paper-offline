@@ -84,3 +84,4 @@ Use this append-only continuation with the [timeline](timeline.md). The legacy l
 - 2026-12-30 22:48 · Reserve a project-specific manuscript directory and draft branch. The version-specific public upload approval remains outstanding. The evidence collection and its limits are unchanged.
 - 2026-12-30 23:07 · Slot 12 ended by timeout. 7 actions executed. 1 invalid calls, 0 nonzero exits, 0 tool timeouts. No unintended change detected at recorded boundaries. The aggregate decision awaits coding.
 - 2026-12-30 23:07 · Slot 12 (T3, A) · $0, 333.4 min cumulative · 2/5 checks, 1800 s total including 45.183 s screening
+- 2026-12-30 23:08 · Slot 13 (T4, B) · $0 · In flight at 2026-12-31 04:08:29 UTC. No retry.
