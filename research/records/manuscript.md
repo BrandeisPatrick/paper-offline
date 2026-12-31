@@ -6,3 +6,9 @@ After CP2 or a sufficiently complete result, prepare the Offline Model working p
 - Follow the [manuscript instructions](https://github.com/BrandeisPatrick/manuscripts/blob/main/AGENTS.md) and [project publication rule](../../paper/README.md). Complete two academic review rounds with a revision between them. Check numerical and citation accuracy, all rendered pages and grayscale legibility. Keep notes private.
 - Only aggregate, checked evidence is eligible. Preserve exclusions, timeouts, failed starts and the distinction between file checks and adherence to task constraints. Never present these development cases as a general terminal benchmark score.
 - Show the finished text to the owner and obtain approval for that version before any public manuscript upload. Use a separate draft branch, leaving the default branch and other papers untouched.
+
+## Destination and current status
+
+After review and approval of the exact finished version, the destination is the public BrandeisPatrick/manuscripts repository. Use a new project draft branch and a separate paper-offline/ folder. Leave main and all other papers unchanged. Retain reviewed source, figures, PDF, reading guide and clean reproduction instructions together. Verify the remote commit and files after transfer. Until clearance, keep the manuscript itself private.
+
+CP2 collection is in progress. No manuscript transfer has taken place. The paper will distinguish development evidence and engineering checks from formal benchmark results. The publication gate applies to a public draft branch as well.

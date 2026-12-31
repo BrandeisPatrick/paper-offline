@@ -81,3 +81,4 @@ Use this append-only continuation with the [timeline](timeline.md). The legacy l
 - 2026-12-30 22:44 · Continue the existing authorized run on its original clock. Never duplicate a start.
 - 2026-12-30 22:44 · The local result digests match the 11 receipts. The earlier pilot backup does not cover the new evidence. No restricted data transferred.
 - 2026-12-30 22:44 · CP2 · slot 12 in flight · $0 · Completed starts used 15,504.073 s and 66 charged actions. Reserve 1,800 s for slot 12.
+- 2026-12-30 22:48 · Reserve a project-specific manuscript directory and draft branch. The version-specific public upload approval remains outstanding. The evidence collection and its limits are unchanged.
