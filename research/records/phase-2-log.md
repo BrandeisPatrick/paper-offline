@@ -50,3 +50,4 @@ Use this append-only continuation with the [timeline](timeline.md). The legacy l
 - 2026-12-30 19:16 · CP2 slot 5 · $0 · Repeated rejected requests, still in progress
 - 2026-12-30 19:28 · Slot 5 ended by timeout. 3 actions executed. 4 invalid calls, 0 nonzero exits, 0 tool timeouts. No unintended change detected at recorded boundaries. The aggregate decision awaits coding.
 - 2026-12-30 19:28 · Slot 5 (T2, B) · $0, 114 min cumulative · 2/6 checks, 1800 s total including 50.579 s screening
+- 2026-12-30 19:29 · Slot 6 (T2, A) · $0 · In flight at 2026-12-31 00:29:21 UTC. No retry.
