@@ -102,3 +102,4 @@ The current [report](../README.md) and [handoff](../HANDOFF.md) link to the cont
 | 2027-01-01 18:18 | [RL2](../phases/rl-pilot/checkpoints/RL2.md) · Both private pools and orders match. Shared control driver staged. Static audit counting error recorded. |
 | 2027-01-01 18:28 | [RL2](../phases/rl-pilot/checkpoints/RL2.md) · First integrated review held. No controls issued. |
 | 2027-01-01 18:33 | [RL2](../phases/rl-pilot/checkpoints/RL2.md) · Scoring, timing and serial safeguards revised. Zero registered trials. |
+| 2027-01-01 18:35 | [RL2](../phases/rl-pilot/checkpoints/RL2.md) · Static semantics confirmed. Budget and monitor revised before registration. |

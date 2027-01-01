@@ -185,3 +185,9 @@ Through 23:28:27 UTC, 63 min 11 s since restart. External spend $0 of $0. No stu
 Both scorers were revised independently under the shared evidence conventions. Keep the prompt cutoff, digit boundaries, process group and cleanup changes as unverified source revisions. A private reconciliation and the original versions are retained on this machine. Further design review, registration and remote verification remain prerequisites. Zero formal controls started.
 
 Through 23:33:01 UTC, 67 min 45 s since restart. External spend $0 of $0. No study-model calls, rentals, training, private transfers or model evaluation.
+
+### 2027-01-01 18:35 New York · Verify static custody assurance and revised budget accounting
+
+Verified the independent custody attestation by digest and the unchanged chain and three schedules. The new accounting includes 67 further prospective conditions, preserves earlier labels and separates unreliable evidence from a false claim. Shared fixed checks are charged once in the calibration mean, with overlapping review excluded from double counting. This is an implementation convention for the simulated forecast. No timing or provider performance was measured. Preserve the source and monitor limitations for independent review.
+
+Through 23:35:05 UTC, 69 min 49 s since restart. External spend $0 of $0. No study-model calls, rentals, training, private transfers or model evaluation.
