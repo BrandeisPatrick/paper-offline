@@ -49,3 +49,15 @@ The immediate audience is the person deciding whether to invest in a larger test
 | Workshop oral | Weak. Comparable programs included resource analyses across settings. One narrow task family is insufficient. No independent oral selection rubric verified. |
 | Conference acceptance | Weak. [NeurIPS evaluation criteria](https://neurips.cc/Conferences/2026/EvaluationsDatasetsReviewerGuidelines) emphasize quality, originality, significance and reproducibility. A matched comparison helps, but one adapter, one seed and twelve tasks do not approach the coverage of the Yue et al. study. |
 | Conference oral | Very weak. No general result or validated method yet. No separate oral rubric verified. |
+
+## RL1 source check · 1 January 2027
+
+The selected instructional material is copyright © [Software Carpentry](https://software-carpentry.org/). Credit Harriet Alexander et al., with Gabriel Devenyi and Christina Koch as editors, *Software Carpentry: The Unix Shell*, v5.3, May 2015. The [archive](https://doi.org/10.5281/zenodo.27355) credits 64 authors. The [license notice](https://github.com/swcarpentry/shell-novice/blob/aea20f16f57988e026f818c948b5d05f23c738b2/LICENSE.md#L5-L43) and [CC BY 4.0 terms](https://creativecommons.org/licenses/by/4.0/) require attribution and change disclosure. The preparatory source packet contains selected prose excerpts with locations and attribution only. No exercise was authored and no endorsement is implied.
+
+| File at the pinned source revision | Git blob |
+| --- | --- |
+| 03-pipefilter.md | `5eb2c2d622210f42926e827ea564d20b71588054` |
+| 06-find.md | `f770a23a7f52d28eb00cf28e8e292c317babee55` |
+| LICENSE.md | `bcb7283ceace2a6c7b3a596e75f54b42f19fce65` |
+
+These records identify the instructional source. The [RL1 stop](../phases/rl-pilot/checkpoints/RL1.md) leaves task rights, selection and independence unverified.

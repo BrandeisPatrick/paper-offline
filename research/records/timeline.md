@@ -85,3 +85,4 @@ The current [report](../README.md) and [handoff](../HANDOFF.md) link to the cont
 | 2026-12-31 23:16 | [Separate RL feasibility question](rl-planning.md) opened for planning at $0. Earlier gates, scores and holds unchanged. |
 | 2026-12-31 23:31 | [Independent RL proposal](../phases/rl-pilot/PLAN.md) ready for a decision on design and verifier preparation. [Evidence](../components/rl-evidence.md) · [Scope and ledger](rl-planning.md). No new runs or spending. |
 | 2027-01-01 00:58 | Owner approved [independent RL preparation](../../plan/GOAL.md) at $0. [RL1](../phases/rl-pilot/checkpoints/RL1.md) starts the four-hour design clock. |
+| 2027-01-01 01:07 | [RL1 stopped](../phases/rl-pilot/checkpoints/RL1.md) on ineligible role context. No tasks, checkpoint verdict, model calls or spending. RL2 unstarted. |

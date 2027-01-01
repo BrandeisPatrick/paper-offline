@@ -29,3 +29,15 @@ Planning through 04:31:31 UTC on 1 January took 18.6 minutes before archival. Ex
 The owner cleared [goal v2](../../plan/GOAL.md) and [RL1 and RL2](../phases/rl-pilot/PLAN.md) as a separate study at $0. The base checkpoint's undocumented upstream sources are accepted for this proposal. New teaching material must be independent and free of Claude contributions. Preserve the locked original under [v1](../../plan/GOAL-v1.md). Nothing changes the wider study, its unmet training trigger or the closed results.
 
 The [RL1 clock](../phases/rl-pilot/checkpoints/RL1.md) began with approval at 05:58:56 UTC. Require a pass in four hours before the eight-hour implementation allowance. No study-model inference, updates, rentals, spending or private transfers. Two fresh internal readers checked the question and design at opening. The contribution remains a narrow transfer screen. Do not infer eligibility, working controls or performance from a design review.
+
+## 2027-01-01 01:07 New York · RL1 stopped at the role check
+
+[RL1 evidence and disposition](../phases/rl-pilot/checkpoints/RL1.md) · [Approval revision](https://github.com/BrandeisPatrick/paper-offline/commit/a5c281f8d6d93c005ac1d8c35823264ce1a39316) · [Goal](../../plan/GOAL.md)
+
+The two authorship eligibility checks both detected prior results. A request to arrange additional author checks produced no additional assessments. No author received task material. The public source and identity checks remain partial preparation only.
+
+**Review correction.** Two opening readers worked separately, but both received prior project messages. That violates the requested isolation. Earlier counts of internal checks establish participation only. The two proposed checkpoint readers and the separate goal checker did not qualify either. No independent pass or outcome review is claimed. The mandatory stop applies even without reviewers. The original repair, six-role and paired-study records retain their scores and holds.
+
+**Ledger.** From 05:58:56 to 06:07:59 UTC, 9 min 3 s including eligibility checks and documentation through this entry, before remote archival. Four-hour RL1 ceiling. RL2 never opened. External budget, spend and remainder $0. No cases selected, fixtures authored, verifier starts, model calls, updates, rentals, transfers or active jobs. No time carries automatically past the stop. The protected local preparation record has SHA-256 `afcdac9bd39911bf896ac54a51e070f0db67501b58a4e4774aba8eb4e30f96f3`. No private evidence is in this repository.
+
+**Pending.** Require prospective owner direction before resuming. A revised scope would have to state the permissible prior context, the roles it applies to and the time available. Keep the old work excluded. Do not relax data, outcome, security or spending rules. The scientific question is unanswered.
