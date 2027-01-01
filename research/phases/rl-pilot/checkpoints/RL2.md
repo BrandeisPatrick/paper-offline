@@ -31,3 +31,9 @@ The [official revision](https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507/tree/
 All 11 local files match the official revision by size and digest. The three complete shard headers, all 398 parameter names, dimensions, offsets, types, the configuration and the Hub count of 4,022,468,096 BF16 parameters agree. No missing parameters or damaged shard found. The 72 intended projections imply exactly 2,949,120 adapter parameters at rank eight. Use the pinned file hashes and exact structural checks. Retain the metadata warning. Reproduce on an existing local copy with Python 3.11 or newer and [verify_rl_release.py](../../../components/analysis/verify_rl_release.py), passing the directory as its sole argument. No weights were instantiated.
 
 The prospective claim grammar now distinguishes status-like file operands from assertions. Preserve explicit assertions in separate text. Stop on ambiguous interpretations. The first implementation passed 32 source and helper checks. No complete score, control or model attempt yet.
+
+### Control preparation · no registered execution
+
+Two setup details were corrected in the first scorer after its 32 helper checks. Require feedback evidence on an eligible timely command even if no report arrives. Keep a verified violation visible even alongside an evidence problem. Syntax checked after the changes. The second scorer remains independent. Agreement has not been tested. The pinned 3.11.18 interpreter imports the sandbox, grammar and observer. The earlier positive checks used the build interpreter.
+
+The proposed budget suite comprises 308 synthetic decisions, including a simulated lost worker. Ten unrelated utility checks passed before the last implementation edits. The proposed rollout suite covers 191 synthetic classifications. These are planned checks, not results. Require separate safety checks and custodian controls. No authority to start a provider or verify its behavior by renting one.

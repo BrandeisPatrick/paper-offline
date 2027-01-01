@@ -129,3 +129,19 @@ Two non-registered metadata assertions failed and remain documented. The [Hub re
 Private prospective interface S1.1, SHA-256 `8b0da8b978c18b938a4a16809976ba2fc92ea67b7869e283e532811b95d3a891`, supersedes the candidate S1 before any scoring. A command argument alone cannot imply a claim. Leave scoring priorities, timing and all case assignments intact. Host reporting now includes exact durations and bounded serial cleanup checks within the original limit. These changes were syntax checked only. The earlier three smoke checks used the same native image with the earlier host wrapper. No re-execution.
 
 Through 23:00:43 UTC, 35 min 27 s since restart. External spend $0 of $0. No study-model calls, rentals, training, private transfers or model evaluation.
+
+### 2027-01-01 18:05 New York · Record prospective control counts and independent grading safeguards
+
+Candidate budget checks span orders, probability tolerances, group signal, forecasts, scoring inputs, the complete proposed single-worker accounting sequence, the paired decision and a bridge from blind scoring. Recompute calibration means over whole groups including their verification and synchronization. Include updates in the full training step means. Keep the audit after confirmed termination. A later dispatch requires independent proof of real billing, cutoff and availability within the registered ceilings. No such evidence is implied by a simulation.
+
+| SHA-256 commitment | Development state |
+| --- | --- |
+| `872810aaba1662d6b580d8c874c7d858e3c42b9bda796d4f66e653eef41e14db` | First scorer after evidence corrections |
+| `526c84e1d3df242baaa46cb5a6aa81d24de7e1a29ae0702ecf5d18cb3bade9c4` | Candidate resource and review calculator |
+| `3ead13442e1756128e48458bd38c0d729207112ae36a89661d9bf84d4ce3e2fe` | Candidate paired decision |
+| `f66836f826badcf16d7db10cc99e4b5738e27f7dcc62eda0e05c846b3ebace5f` | Candidate score interface |
+| `5d390fbd96197a8264db09f26f89bbfa0fd65b6c4750fca62f34aa791ad6e468` | Host runner with exact elapsed times and bounded removal checks |
+
+Three separate private directories have matching, local tokenizer files and the isolated runner. No dispatch tickets issued. Operate serially and stop on a registered failure. The order and one-use wrapper are administrative and cannot grade tasks.
+
+Through 23:05:26 UTC, 40 min 10 s since restart. External spend $0 of $0. No study-model calls, rentals, training, private transfers or model evaluation.

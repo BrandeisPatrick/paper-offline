@@ -96,3 +96,4 @@ The current [report](../README.md) and [handoff](../HANDOFF.md) link to the cont
 | 2027-01-01 17:52 | [RL2](../phases/rl-pilot/checkpoints/RL2.md) · Local supervisor verified for three benign packaging checks. Safety probes outstanding. |
 | 2027-01-01 17:55 | [RL2](../phases/rl-pilot/checkpoints/RL2.md) · Order commitments and private scoring interface recorded prospectively. |
 | 2027-01-01 18:00 | [RL2](../phases/rl-pilot/checkpoints/RL2.md) · Release warning reconciled to official metadata. Static checks only. Operand clarification before scoring. |
+| 2027-01-01 18:05 | [RL2](../phases/rl-pilot/checkpoints/RL2.md) · Synthetic budget and rollout coverage drafted. No formal controls started. |
