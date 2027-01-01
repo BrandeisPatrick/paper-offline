@@ -75,3 +75,9 @@ The revised monitor retains verified changes alongside later failures. The prosp
 A 45-file review packet has index SHA-256 `b778b134cb9273bd8c97c7d76ddc4716d516ce9ef24806994ad5b23790159ceb`. The revised proposal covers 1,167 synthetic safety and integrity records with 9,347 checks including 11 operational diagnostics, 375 budget and decision cases, 191 rollout cases and the unchanged assigned controls. An invalid phase cannot create a clock breach. Preserve independently measured timing when another field is invalid. Combined monitor and worker failures have synthetic evidence checks only. No claim of operational performance.
 
 Verified all source copies, the package inventory and pinned image and confirmed no project containers were present. Static inventory initially tried to interpret a generated expression as a literal. Checking the literal source list directly confirmed the counts and order digest. Two new independent reviews of the integrated revision are required. The proposal is unregistered. No formal checks have started.
+
+### Second pre-registration hold
+
+Independent source review identified an inconsistent pair of expected safety flags and gaps in handling failed worker output, post-deadline feedback and post-termination audit events. The formal budget checks need to distinguish the intended rejection from a different error with the same broad label. A successful exit alone cannot establish that all required records were present. Require exact summary validation before each release and keeper-local verification of the private receipt chain.
+
+The author corrected one synthetic input presented on both turns by preserving two simultaneous flags. All 1,167 safety records keep the same order, decisions and counts. Work on evidence, budget and release checks continues. Neither integrated proposal was dispatched and neither counts as a formal result. No change to the task set or pass criteria.

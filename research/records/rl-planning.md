@@ -197,3 +197,9 @@ Through 23:35:05 UTC, 69 min 49 s since restart. External spend $0 of $0. No stu
 The source audit now covers 60 files and commitments. Rechecked 48 installed packages and the pinned image, both independently authored scorers and timing assertions, all control copies and the unchanged assignment chain. Corrected an administrative inventory lookup to use literal lists. The first wait for dependency verification elapsed before the process returned. The original process completed successfully. No scored attempt, resampling or task access by the lead. Fresh reviews of the revised design have started.
 
 Through 23:41:31 UTC, 76 min 15 s since restart. External spend $0 of $0. No study-model calls, rentals, training, private transfers or model evaluation.
+
+### 2027-01-01 18:47 New York · Preserve the second integration hold and strengthen receipt requirements
+
+Preflight uncovered a synthetic expectation omitting a concurrent uncertainty flag and several ways incomplete records could produce misleading summaries. Preserve the two initial packets. Reconcile interrupted-worker timing and exact cause and admission counts for synthetic stops. Verify the chain tip within each custody boundary before any advancement. The only changes so far concern the prospective implementation. No scientific control outcome, model access or release.
+
+Through 23:47:09 UTC, 81 min 53 s since restart. External spend $0 of $0. No study-model calls, rentals, training, private transfers or model evaluation.
