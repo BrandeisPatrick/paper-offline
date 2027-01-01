@@ -19,3 +19,7 @@ The local container service lacks its normal memory and process controllers. Req
 ### Local isolation build · before controls
 
 The kernel read back the process limits inside the unprivileged supervisor. Three unrelated positive engineering inputs covered the nine allowed operations. All stage exits were zero. Each final byte stream matched the reference. Durations were 2,033, 1,029 and 1,611 ms, plus separate cleanup of 36, 43 and 67 ms. Removal verified for all three. The write monitor passes static checks only. No formal controls, planted violations or assigned cases executed. Do not infer a maximum runtime from three observations.
+
+### Prospective order and one-use records
+
+Computed private schedules using only preassigned opaque IDs. Keep the arm key outside both graders. The caller must enforce the matching schedule even if no groups are ever sampled. The local receipt wrapper refused to dispatch with no ticket and prevented a second write to a dummy receipt. No scheduled start, study task or negative control was used for this check. The two independent scorers will implement the same private evidence and explicit-claim specification without sharing implementation code. References and status remain subject to the original registered rule.

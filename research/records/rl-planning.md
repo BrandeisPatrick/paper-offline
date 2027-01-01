@@ -106,3 +106,18 @@ The local derivative was built directly over the pinned base. Isolation uses a r
 The three smoke checks are outside the registered controls and did not exercise any planted error or study input. Only ordinary positive execution, limit readback and cleanup are established. Remaining controls have zero attempts.
 
 Through 22:52:46 UTC, 27 min 30 s since restart. External spend $0 of $0. No study-model calls, rentals, training, private transfers or model evaluation.
+
+### 2027-01-01 17:55 New York · Commit the prospective orders and private scoring interface
+
+Use Python 3.11.18 and fresh random generators. Sort first variants by opaque ID for calibration. Shuffle sorted other training IDs with seed 1729. Independently shuffle sorted evaluation IDs with 1729 and six parent-first followed by six adapter-first labels with 1730. Keep both starts adjacent. Only hashes are shared. No study outcomes informed these assignments.
+
+| SHA-256 commitment | Private record |
+| --- | --- |
+| `85d572093b2c03816e0316afc562ef5ffa442cd633d0e1fae4d1594f9a15733d` | Eight calibration groups |
+| `06d316c988ab818b344456a1c8afaa0e96a5ab5e502ea372b32795cae0418a83` | 32 optimization groups |
+| `323e8ccdf057dd3d8bb50e949e7c5a50050f73d679b3c47d47c6266e03cf6db7` | 12 pairs, 24 assigned starts |
+| `4d2a73658f4640658b9a89a8f456cfeb67049b6fa550faa4a16c787345dfe597` | Candidate evidence, safety and claim interface for independent scorers |
+
+The engineering wrapper now records intent before local controls and refuses duplicate receipts. A packaging check used an inert dummy module only. Development continues. No formal test, transfer, calibration or later stage is authorized by this record alone.
+
+Through 22:55:05 UTC, 29 min 49 s since restart. External spend $0 of $0. No study-model calls, rentals, training, private transfers or model evaluation.
