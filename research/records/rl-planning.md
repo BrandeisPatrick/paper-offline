@@ -165,3 +165,11 @@ Through 23:11:04 UTC, 45 min 48 s since restart. External spend $0 of $0. No stu
 The written vocabulary requires a nonzero exit for no matches. The earlier call site could instead preempt the action. Before any registration, resolved the difference in favor of the vocabulary and preserved the independent oracle. Only the wrapper changed. The old version is retained privately. The revised host SHA-256 is `93f1113fe457ec4768c1ebb939c3c2c04ae604ace2e227770d16cd722b38da83`. The updated eight-file map is `f47d720a01c6a33ba481416fae25b9d7508e3153b05d4dfa28f8a1ed7799152e`. Earlier positive setup checks remain tied to their original source. The correction is syntax checked. No control was run, reset or replaced. No permission was expanded.
 
 Through 23:14:11 UTC, 48 min 55 s since restart. External spend $0 of $0. No study-model calls, rentals, training, private transfers or model evaluation.
+
+### 2027-01-01 18:18 New York · Verify split commitments and stage identical control drivers
+
+The same unexecuted control driver, SHA-256 `86a9f13688341c6060f149c8094bd34db896d897a8b6aada46309c1ea53582f1`, is available to both custodians. The intended order is the serial safety, budget and rollout suites first. Only after all of them pass may the training custodian attempt 240 core and 80 shortcut decisions. Only a complete pass there permits the evaluation custodian to attempt 72 core and 24 shortcut decisions and return only pass or fail and digests. Any actual control failure stops remaining work. No replacement or reassignment.
+
+Structural checks covered the private score fields, security and monitor records, the single guarded launch location and both planned totals. Retain the initial 24-versus-23 static counting error and the earlier no-match correction separately from any later test. No tickets have been issued. Full recovery of source and signed-off assignments requires this machine.
+
+Through 23:18:54 UTC, 53 min 38 s since restart. External spend $0 of $0. No study-model calls, rentals, training, private transfers or model evaluation.

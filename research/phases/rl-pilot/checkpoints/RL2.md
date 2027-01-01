@@ -47,3 +47,9 @@ The rollout adapter has a prospective 191-check suite using synthetic tokens, 37
 ### Static integration finding · before controls
 
 A legal filter with no matches must return a real nonzero exit. The candidate host wrapper used an output prediction as an input check. For a later filter this could disagree with the native supervisor and incorrectly produce an infrastructure stop. Preserve the command allowlist, stream checks and numeric input restriction. Let the authorized utility report no matches and stop the pipeline at that stage. The native image and supervision limits are unchanged. Verified the narrow source difference and synchronized all three unsealed bundles. No task, control or runtime probe was used to discover or correct this issue. Behavioral verification remains outstanding.
+
+### Custody-specific driver · prospective
+
+The same driver was staged for both custodians. Each will first verify order, authorization, the paired byte oracle, command lengths and the budget for the prompt and reachable observations. All 52 assignments remain as committed. Per task, the two reference pairs and two shortcut pairs request fresh execution on both inputs. Inject the four prescribed negative result pairs separately. The resulting plan contains 416 per-input requests, 312 core decisions, 104 shortcut decisions and 832 individual scorer verdicts. A request rejected before launch does not imply a container ran.
+
+One static audit incorrectly expected 24 input fields. A recount of the specification established 23 and confirmed all were already present. No checker change was required for that counting error. The two protected pools match all six original file commitments and both orders. No case, token-budget check on a case or formal control has run.
