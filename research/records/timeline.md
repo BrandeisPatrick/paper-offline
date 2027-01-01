@@ -88,3 +88,4 @@ The current [report](../README.md) and [handoff](../HANDOFF.md) link to the cont
 | 2027-01-01 01:07 | [RL1 stopped](../phases/rl-pilot/checkpoints/RL1.md) on ineligible role context. No tasks, checkpoint verdict, model calls or spending. RL2 unstarted. |
 | 2027-01-01 17:25 | [Version 3](../../plan/GOAL.md) permits restarting [RL1](../phases/rl-pilot/checkpoints/RL1.md) with the prescribed context exception. RL2 depends on a new RL1 pass. |
 | 2027-01-01 17:31 | [RL1](../phases/rl-pilot/checkpoints/RL1.md) · Qualified opening pair, fixed authoring order and limited command grammar. |
+| 2027-01-01 17:35 | [RL1](../phases/rl-pilot/checkpoints/RL1.md) · Recorded both candidate definition digests. No fixtures or model runs. |

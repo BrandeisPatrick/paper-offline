@@ -51,3 +51,9 @@ The two authorship eligibility checks both detected prior results. A request to 
 The initial opening assignments were excluded and replaced by two independently qualified readers working from a version without the historical score. [Recorded candidate order and interface](../phases/rl-pilot/checkpoints/RL1.md) before assigning tasks. No private examples on the branch. Verify exclusions and check novel assignments before finalizing any inputs.
 
 Through 22:31:05 UTC, 5 min 49 s since restart. External spend $0 of $0. No study-model calls, rentals, training, private transfers or model evaluation.
+
+### 2027-01-01 17:35 New York · Record the two candidate series before constructing fixtures
+
+Two isolated authors produced all required candidate definitions. Independent alternative authors and the overlap custodian are preparing their checks. No checkpoint pass or model evidence. The [source and role limits](../phases/rl-pilot/checkpoints/RL1.md) continue to apply.
+
+Through 22:35:00 UTC, 9 min 44 s since restart. External spend $0 of $0. No study-model calls, rentals, training, private transfers or model evaluation.

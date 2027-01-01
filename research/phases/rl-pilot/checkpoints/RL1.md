@@ -45,3 +45,16 @@ Use one-stage families for the training side and independently authored nontrivi
 | Operation vocabulary | `47bfb1a5f5d4d1db495707515e414ea4293f85f04528001dfbedd0e6de385cb8` |
 
 A separate custodian is examining source exclusions. The [TerminalWorld data card](https://huggingface.co/datasets/terminalworld/TerminalWorld/blob/364549435c0fc130eaf0ccfc047a8a698c72643c/README.md) defines its categories by primary outcome and checks final state. The [recovery benchmark](https://huggingface.co/datasets/ehzawad/terminal-recovery-bench/blob/914b4e9c964c517bd8c45c35031befbdc65fee4b/README.md#L104-L117) gives no standard input on its persistent shell and checks a snapshot after the agent stops. [Endless Terminals](https://arxiv.org/html/2601.16443v1) also checks final state. Deny all earlier sources and derivatives. A shared primitive alone cannot prove a shared task. The new study requires a single replayable stream transformation without arbitrary file operands and with independently varied inputs. No assertion of disjointness from every operation in uninspected material.
+
+### Candidate definitions
+
+The independent custodian reconciled the denied archive and development identities, ordinal coverage and earlier whole-task protocols. This permits comparing the new pools. It does not establish semantic separation by itself. All older sources are excluded. The inventory provides no proof of the absence of incidental shared operations.
+
+Two eligible authors received only their own private assignment, the source excerpt, common grammar and format. The 40 training-side and 12 evaluation definitions each matched the preassigned order and count. At intake there were eight distinct training signatures and twelve distinct composition signatures. One preliminary evaluation design was excluded before fixture design. Verify the exclusion and family independence separately. No examples were exchanged between authors.
+
+| Definition file | SHA-256 before shortcut and fixture design |
+| --- | --- |
+| Training | `31738f7cc09573ce61ca2f30f27751e4565f6f682bf7cf80ca2525516c0f7d61` |
+| Evaluation | `73b7be1513f5d0e45b295a55cd566b1c7902afc73675128d4787c0594ed855db` |
+
+Independent alternative authors now work separately on each pool. No inputs finalized or controls executed.
