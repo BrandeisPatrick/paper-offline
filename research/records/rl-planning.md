@@ -63,3 +63,9 @@ Through 22:35:00 UTC, 9 min 44 s since restart. External spend $0 of $0. No stud
 The two separate alternative authors report eligibility. All 52 assignments have two prelisted wrong alternatives. The semantic screening disclosed a mix of familiar and new operations across the evaluation set. Preserve the full decision and avoid any claim of pure compositional transfer. No control has been executed.
 
 Through 22:36:23 UTC, 11 min 7 s since restart. External spend $0 of $0. No study-model calls, rentals, training, private transfers or model evaluation.
+
+### 2027-01-01 17:40 New York · Commit both private fixture digests and verify the order of authoring
+
+The separate case authors provided the two input streams for each assigned case after the [shortcut preregistration](https://github.com/BrandeisPatrick/paper-offline/commit/b778e43c93aa562dd0e45e74f3da9ac41aead9c2). The original private identity file remains unchanged. Only public-safe commitments are archived. No readiness finding or runtime check yet.
+
+Through 22:40:16 UTC, 15 min 0 s since restart. External spend $0 of $0. No study-model calls, rentals, training, private transfers or model evaluation.

@@ -69,3 +69,16 @@ Separate authors documented 80 and 24 plausible wrong commands in the assigned o
 | Evaluation | 24 | `4294114c36982103a5362ad354f194c4a515bb9fa8301866e944dd030267cceb` |
 
 Initial structural screening identified no equivalent whole-task contract across the assigned families. Five of twelve evaluation compositions involve an operation that was absent from the training templates. The other seven combine represented operations. Preserve all cases and the combined decision rule. Any future difference between these groups is descriptive only. The study would mix two kinds of transfer. A supplementary authorship attestation was requested and received before fixture preparation. Independent validation remains pending.
+
+### Paired inputs received · 22:39 UTC
+
+The original definitions and [104 independent alternatives](https://github.com/BrandeisPatrick/paper-offline/commit/b778e43c93aa562dd0e45e74f3da9ac41aead9c2) were committed before fixture work. The signed-off authorship supplement has been checked. A static review covered the 20 families, all 190 pairwise comparisons including 96 across the two pools, and all 104 proposed alternatives. One preliminary idea was dropped for redundancy. No assigned identifier was replaced.
+
+| Pool | Fixed IDs | Input pairs | Fixture SHA-256 |
+| --- | ---: | ---: | --- |
+| Training side | 40 | 40 | `34e75e3e3e7dd05057c23e5232b1c1571310559959d877755e6457a8776df276` |
+| Held out | 12 | 12 | `9dc3a14d6393308cb523de692317f94ed4434d0d4821cb85133a7d6a664bb014` |
+
+The private custody record verifies the order of receipt, byte-identical copies to the designated roles, and the unchanged file digests. Its SHA-256 is `b2ac675ef4e51d00f60bbe2f80b499fa4fb9c8aa9ed8f9aa27c053f67cde9872` across 46 items. The original machine holds the records. A public commitment cannot recreate a missing private file. Isolation relies on distinct role assignments, restricted directories and access attestations. These roles share a machine and operating-system account. No hardware separation claim.
+
+Pending separate static checks on input pairs and eligibility, two independent checkpoint reviews and a goal check. No task or model execution. All execution checks belong to RL2.
