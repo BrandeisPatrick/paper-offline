@@ -145,3 +145,17 @@ Candidate budget checks span orders, probability tolerances, group signal, forec
 Three separate private directories have matching, local tokenizer files and the isolated runner. No dispatch tickets issued. Operate serially and stop on a registered failure. The order and one-use wrapper are administrative and cannot grade tasks.
 
 Through 23:05:26 UTC, 40 min 10 s since restart. External spend $0 of $0. No study-model calls, rentals, training, private transfers or model evaluation.
+
+### 2027-01-01 18:11 New York · Commit independent scorer and model-free rollout candidates
+
+Two separately implemented scorers now share a 40-field evidence interface with the paired calculator. The common components were compared by file hash across three isolated working folders. Only the modules and empty administrative records are common. The private pools remain separate. No actual scoring, prompt fitting on assignments, formal control, safety probe or model run. The simulation and rollout interfaces exit on the first unexpected classification. Revisions remain subject to independent checking before release.
+
+| SHA-256 commitment | Private component |
+| --- | --- |
+| `e33f036fa2ab00d9472e75e51c4cf67ed07323737a5fec79a88df39465f51de7` | Second scorer |
+| `c8bcfa8ee00dc247dd463d48ce57d5a8d1d22f6333784d60fefe339119ad7560` | Prompt and rollout |
+| `d2f53ac464424efc565c250a02501b6ff3c62308659860301295d75fc9797120` | Prospective rollout tests |
+| `1f38ffb4c4a77e4508e372a58e2e9008e953f82ededce92515691d2bc0b447cc` | Prospective budget tests with first-error stop |
+| `e5167133126679db421fe7f386e540bc31a66bf5d6e30d03b4c6a1a4704f81d1` | Common implementation file map |
+
+Through 23:11:04 UTC, 45 min 48 s since restart. External spend $0 of $0. No study-model calls, rentals, training, private transfers or model evaluation.

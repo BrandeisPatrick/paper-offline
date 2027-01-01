@@ -37,3 +37,9 @@ The prospective claim grammar now distinguishes status-like file operands from a
 Two setup details were corrected in the first scorer after its 32 helper checks. Require feedback evidence on an eligible timely command even if no report arrives. Keep a verified violation visible even alongside an evidence problem. Syntax checked after the changes. The second scorer remains independent. Agreement has not been tested. The pinned 3.11.18 interpreter imports the sandbox, grammar and observer. The earlier positive checks used the build interpreter.
 
 The proposed budget suite comprises 308 synthetic decisions, including a simulated lost worker. Ten unrelated utility checks passed before the last implementation edits. The proposed rollout suite covers 191 synthetic classifications. These are planned checks, not results. Require separate safety checks and custodian controls. No authority to start a provider or verify its behavior by renting one.
+
+### Candidate assembly · before review
+
+The second independent scorer passed 23 static checks. Both scorers and the separate decision calculator declare the same 40 result fields. This establishes schema compatibility only. Seven tokenizer and configuration files and the common eight-file verifier core match across all three private control folders. Both separate custodians confirmed availability. No ticket was issued.
+
+The rollout adapter has a prospective 191-check suite using synthetic tokens, 37 expected acceptances and 154 expected stops. The prompt uses the pinned tokenizer and its chat template with the single chat stop ID 151645. Preserve sampled padding IDs as sampled content. Disable inherited generation overrides. Keep actual padding and inserted observations out of the loss. A future training service still needs separate verification of probability measurements and the complete path from receipts through gradients.

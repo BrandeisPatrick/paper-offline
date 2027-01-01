@@ -97,3 +97,4 @@ The current [report](../README.md) and [handoff](../HANDOFF.md) link to the cont
 | 2027-01-01 17:55 | [RL2](../phases/rl-pilot/checkpoints/RL2.md) · Order commitments and private scoring interface recorded prospectively. |
 | 2027-01-01 18:00 | [RL2](../phases/rl-pilot/checkpoints/RL2.md) · Release warning reconciled to official metadata. Static checks only. Operand clarification before scoring. |
 | 2027-01-01 18:05 | [RL2](../phases/rl-pilot/checkpoints/RL2.md) · Synthetic budget and rollout coverage drafted. No formal controls started. |
+| 2027-01-01 18:11 | [RL2](../phases/rl-pilot/checkpoints/RL2.md) · Common scoring fields checked statically. Candidate rollout and accounting manifests assembled. Custody confirmed. |
