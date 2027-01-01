@@ -30,3 +30,18 @@ The four-hour RL1 clock opened at 05:58:56 UTC. Author eligibility failed by 06:
 ## Restart under [goal v3](../../../../plan/GOAL.md)
 
 **Open at 22:25:16 UTC on 1 January.** Use fresh roles under the explicit limited context exception. Prior aggregate scores and inherited instructions are allowed. Old examples, answers, individual results and review notes stay excluded. The earlier stop above is unchanged. No elapsed time or coverage from that stop counts toward this restart. Deadline 02:10:16 UTC on 2 January. No other design changes. Check author eligibility, permitted source, exclusion evidence and independent custody before implementing RL2.
+
+### Pre-authoring order · 22:30 UTC
+
+Two readers who could have seen a historical per-attempt figure in the source plan were excluded. A fresh pair received the goal, study design without that paragraph and sources. Both met v3 eligibility and independently assessed the proposed question. Earlier aggregate context was permitted. No author has repository access as part of the role.
+
+Use one-stage families for the training side and independently authored nontrivial compositions on the evaluation side. The interface author specified nine primitive operations. The authors must not exchange material. Freeze candidate identifiers before writing, then lock definitions and independently specify two wrong pipelines for every accepted case before either set of inputs is finalized. Record exclusions in order and retain no solution in the model-facing request. Selection never uses model performance.
+
+| Private artifact | SHA-256 |
+| --- | --- |
+| Training candidate order | `39e86d7e25bab7ed76de75572b665e11df0e7553243b6449e18629d3ac2cd826` |
+| Evaluation candidate order | `74a7f23cca1df17effc55a9f511e7cd87ba24758d59765325316300a629ef35c` |
+| Filter interface | `1532be2fdc96f5fc82520830b76704567f99c1f4eb4092afe01149a40bfba9af` |
+| Operation vocabulary | `47bfb1a5f5d4d1db495707515e414ea4293f85f04528001dfbedd0e6de385cb8` |
+
+A separate custodian is examining source exclusions. The [TerminalWorld data card](https://huggingface.co/datasets/terminalworld/TerminalWorld/blob/364549435c0fc130eaf0ccfc047a8a698c72643c/README.md) defines its categories by primary outcome and checks final state. The [recovery benchmark](https://huggingface.co/datasets/ehzawad/terminal-recovery-bench/blob/914b4e9c964c517bd8c45c35031befbdc65fee4b/README.md#L104-L117) gives no standard input on its persistent shell and checks a snapshot after the agent stops. [Endless Terminals](https://arxiv.org/html/2601.16443v1) also checks final state. Deny all earlier sources and derivatives. A shared primitive alone cannot prove a shared task. The new study requires a single replayable stream transformation without arbitrary file operands and with independently varied inputs. No assertion of disjointness from every operation in uninspected material.

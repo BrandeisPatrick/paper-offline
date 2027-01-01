@@ -45,3 +45,9 @@ The two authorship eligibility checks both detected prior results. A request to 
 ## 2027-01-01 17:25 New York · Restart authorized
 
 [Version 3](../../plan/GOAL.md) preserves the previous study and the initial stop. Prospective limited permission covers inherited project instructions and aggregate scores only. No old task materials, individual results or review notes. Recheck separate authors, custody, independent review and the goal at each gate. [RL1](../phases/rl-pilot/checkpoints/RL1.md) restarts at 22:25:16 UTC, limited to 3 h 45 min, then RL2 at most 8 h if RL1 passes. $0 authorized, $0 spent, zero study-model calls. No model trials or transfers.
+
+### 2027-01-01 17:31 New York · Record independent opening checks and commit candidate order before authoring
+
+The initial opening assignments were excluded and replaced by two independently qualified readers working from a version without the historical score. [Recorded candidate order and interface](../phases/rl-pilot/checkpoints/RL1.md) before assigning tasks. No private examples on the branch. Verify exclusions and check novel assignments before finalizing any inputs.
+
+Through 22:31:05 UTC, 5 min 49 s since restart. External spend $0 of $0. No study-model calls, rentals, training, private transfers or model evaluation.
