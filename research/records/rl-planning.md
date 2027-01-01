@@ -203,3 +203,9 @@ Through 23:41:31 UTC, 76 min 15 s since restart. External spend $0 of $0. No stu
 Preflight uncovered a synthetic expectation omitting a concurrent uncertainty flag and several ways incomplete records could produce misleading summaries. Preserve the two initial packets. Reconcile interrupted-worker timing and exact cause and admission counts for synthetic stops. Verify the chain tip within each custody boundary before any advancement. The only changes so far concern the prospective implementation. No scientific control outcome, model access or release.
 
 Through 23:47:09 UTC, 81 min 53 s since restart. External spend $0 of $0. No study-model calls, rentals, training, private transfers or model evaluation.
+
+### 2027-01-01 18:49 New York · Bind local evidence checks and preserve visible failures on interruption
+
+The reviewed requirement for explicit receipt verification is now implemented locally. Added per-suite summaries and keeper-only chain checks. No raw evidence or review notes are included here. Shared source copies and administrative syntax were checked without exercising them. The prospective budget revision is in progress. No case or pass criterion changed.
+
+Through 23:49:50 UTC, 84 min 34 s since restart. External spend $0 of $0. No study-model calls, rentals, training, private transfers or model evaluation.
