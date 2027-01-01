@@ -100,3 +100,4 @@ The current [report](../README.md) and [handoff](../HANDOFF.md) link to the cont
 | 2027-01-01 18:11 | [RL2](../phases/rl-pilot/checkpoints/RL2.md) · Common scoring fields checked statically. Candidate rollout and accounting manifests assembled. Custody confirmed. |
 | 2027-01-01 18:14 | [RL2](../phases/rl-pilot/checkpoints/RL2.md) · Corrected an integration mismatch in how a legal filter failure is recorded. |
 | 2027-01-01 18:18 | [RL2](../phases/rl-pilot/checkpoints/RL2.md) · Both private pools and orders match. Shared control driver staged. Static audit counting error recorded. |
+| 2027-01-01 18:28 | [RL2](../phases/rl-pilot/checkpoints/RL2.md) · First integrated review held. No controls issued. |
