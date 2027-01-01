@@ -82,3 +82,4 @@ The current [report](../README.md) and [handoff](../HANDOFF.md) link to the cont
 | 2026-12-31 01:17 | Document aggregate cross-checks for the private working paper |
 | 2026-12-31 01:22 | Record the checked working paper and hold transfer for owner review |
 | 2026-12-31 22:26 | [Reconciled the closed comparison, timing records and private manuscript version](phase-2-reconciliation.md). No new start or transfer. |
+| 2026-12-31 23:16 | [Separate RL feasibility question](rl-planning.md) opened for planning at $0. Earlier gates, scores and holds unchanged. |

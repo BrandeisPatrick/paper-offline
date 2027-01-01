@@ -12,5 +12,5 @@ The aim is to test reliable everyday Linux work by a small offline model. The ow
 
 The January check reconciled all 24 receipts and the exact private draft. There are no active runs, remaining starts or funds to spend. No further measurements, training, sealed evaluation or Phase 3. Private evidence and manuscript files are recoverable only on the original machine.
 
-- **Research.** Defer a [separate timing diagnostic](records/phase-2-reconciliation.md) unless late successes would inform a decision about local runtime improvements. The only question for now is whether to request a design. No existing plan, score or limit changes.
+- **Current work.** [Independent RL planning](records/rl-planning.md) is authorized at $0. Complete the feasibility review and proposed controls before requesting a decision. The existing training trigger is unmet. No change to eligibility or approvals. The separate [timing diagnostic](records/phase-2-reconciliation.md) remains deferred.
 - **Manuscript.** Await the owner's approval after reading the [exact finished version](records/manuscript.md). Only then recheck the manuscript repository, transfer the reviewed `paper-offline/` folder and index entry to `draft/paper-offline`, and verify the remote files and commit. No pull request or merge.

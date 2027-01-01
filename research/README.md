@@ -4,6 +4,8 @@ Can a small, offline language model do everyday Linux work safely and ask for he
 
 **Phase 2 complete · The reminder did not qualify for replication.** Each condition passed 6 of 12 starts. One task improved to 2/2 and one fell from 2/2 to 0/2. Phase 1 remains held at the six-role coverage check.
 
+[Independent RL question](records/rl-planning.md) · Planning only. The original training prerequisite remains unmet.
+
 | Study | Outcome | Evidence |
 | --- | --- | --- |
 | Six-role baseline | Held at Design. No model starts. | [Phase 1 report](phases/phase-1/checkpoints/CP1.md) |
