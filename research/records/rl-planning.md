@@ -121,3 +121,11 @@ Use Python 3.11.18 and fresh random generators. Sort first variants by opaque ID
 The engineering wrapper now records intent before local controls and refuses duplicate receipts. A packaging check used an inert dummy module only. Development continues. No formal test, transfer, calibration or later stage is authorized by this record alone.
 
 Through 22:55:05 UTC, 29 min 49 s since restart. External spend $0 of $0. No study-model calls, rentals, training, private transfers or model evaluation.
+
+### 2027-01-01 18:00 New York · Reconcile Qwen release sizes and clarify argument handling before controls
+
+Two non-registered metadata assertions failed and remain documented. The [Hub release metadata](https://huggingface.co/api/models/Qwen/Qwen3-4B-Instruct-2507/revision/cdbee75f17c01a7cc42f958dc650907174af0554?blobs=true) and independent architecture reconstruction establish the complete file contents and model identity. The shared [verification program](../components/analysis/verify_rl_release.py) with the [published digest list](../components/analysis/qwen3-4b-release.json) reproduced the original report byte for byte, SHA-256 `bf946d312e70031cd20cbe723c12f440ddce4cc84f3aa49bf191c39a6e1ecac6`. The program reports the discrepancy explicitly.
+
+Private prospective interface S1.1, SHA-256 `8b0da8b978c18b938a4a16809976ba2fc92ea67b7869e283e532811b95d3a891`, supersedes the candidate S1 before any scoring. A command argument alone cannot imply a claim. Leave scoring priorities, timing and all case assignments intact. Host reporting now includes exact durations and bounded serial cleanup checks within the original limit. These changes were syntax checked only. The earlier three smoke checks used the same native image with the earlier host wrapper. No re-execution.
+
+Through 23:00:43 UTC, 35 min 27 s since restart. External spend $0 of $0. No study-model calls, rentals, training, private transfers or model evaluation.

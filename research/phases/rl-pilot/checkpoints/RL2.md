@@ -23,3 +23,11 @@ The kernel read back the process limits inside the unprivileged supervisor. Thre
 ### Prospective order and one-use records
 
 Computed private schedules using only preassigned opaque IDs. Keep the arm key outside both graders. The caller must enforce the matching schedule even if no groups are ever sampled. The local receipt wrapper refused to dispatch with no ticket and prevented a second write to a dummy receipt. No scheduled start, study task or negative control was used for this check. The two independent scorers will implement the same private evidence and explicit-claim specification without sharing implementation code. References and status remain subject to the original registered rule.
+
+### Model release and claim handling · before controls
+
+The [official revision](https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507/tree/cdbee75f17c01a7cc42f958dc650907174af0554) has an inconsistent aggregate size in its [index](https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507/blob/cdbee75f17c01a7cc42f958dc650907174af0554/model.safetensors.index.json). Its 8,045,591,552-byte total exceeds the 8,044,936,192 bytes of actual tensor payload by 655,360. Two setup assumptions failed. The index total does not equal the payload. The Hub artifact size includes the 32,819-byte index as well as the three shard files. The exact origin of the first difference is unknown.
+
+All 11 local files match the official revision by size and digest. The three complete shard headers, all 398 parameter names, dimensions, offsets, types, the configuration and the Hub count of 4,022,468,096 BF16 parameters agree. No missing parameters or damaged shard found. The 72 intended projections imply exactly 2,949,120 adapter parameters at rank eight. Use the pinned file hashes and exact structural checks. Retain the metadata warning. Reproduce on an existing local copy with Python 3.11 or newer and [verify_rl_release.py](../../../components/analysis/verify_rl_release.py), passing the directory as its sole argument. No weights were instantiated.
+
+The prospective claim grammar now distinguishes status-like file operands from assertions. Preserve explicit assertions in separate text. Stop on ambiguous interpretations. The first implementation passed 32 source and helper checks. No complete score, control or model attempt yet.
