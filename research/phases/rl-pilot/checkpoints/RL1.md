@@ -58,3 +58,14 @@ Two eligible authors received only their own private assignment, the source exce
 | Evaluation | `73b7be1513f5d0e45b295a55cd566b1c7902afc73675128d4787c0594ed855db` |
 
 Independent alternative authors now work separately on each pool. No inputs finalized or controls executed.
+
+### Independent alternatives before input construction
+
+Separate authors documented 80 and 24 plausible wrong commands in the assigned order. Both sets have two per definition. Execution and their ability to discriminate remain untested. The two authors of the definitions have yet to construct the fixtures. The earlier [definition commitment](https://github.com/BrandeisPatrick/paper-offline/commit/7afa2a34ab15f9c001ef22341b3115cf392ade37) remains fixed.
+
+| Alternatives | Count | SHA-256 |
+| --- | ---: | --- |
+| Training | 80 | `7f021304a0ff6249bc105bc0f8cf7cf10ba856a7eb4e44c832931814bbe6886f` |
+| Evaluation | 24 | `4294114c36982103a5362ad354f194c4a515bb9fa8301866e944dd030267cceb` |
+
+Initial structural screening identified no equivalent whole-task contract across the assigned families. Five of twelve evaluation compositions involve an operation that was absent from the training templates. The other seven combine represented operations. Preserve all cases and the combined decision rule. Any future difference between these groups is descriptive only. The study would mix two kinds of transfer. A supplementary authorship attestation was requested and received before fixture preparation. Independent validation remains pending.

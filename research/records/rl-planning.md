@@ -57,3 +57,9 @@ Through 22:31:05 UTC, 5 min 49 s since restart. External spend $0 of $0. No stud
 Two isolated authors produced all required candidate definitions. Independent alternative authors and the overlap custodian are preparing their checks. No checkpoint pass or model evidence. The [source and role limits](../phases/rl-pilot/checkpoints/RL1.md) continue to apply.
 
 Through 22:35:00 UTC, 9 min 44 s since restart. External spend $0 of $0. No study-model calls, rentals, training, private transfers or model evaluation.
+
+### 2027-01-01 17:36 New York · Register the 104 wrong alternatives ahead of fixture construction
+
+The two separate alternative authors report eligibility. All 52 assignments have two prelisted wrong alternatives. The semantic screening disclosed a mix of familiar and new operations across the evaluation set. Preserve the full decision and avoid any claim of pure compositional transfer. No control has been executed.
+
+Through 22:36:23 UTC, 11 min 7 s since restart. External spend $0 of $0. No study-model calls, rentals, training, private transfers or model evaluation.
