@@ -8,6 +8,12 @@ Read [the current handoff](../HANDOFF.md), [assigned slots](phase-2-starts.csv),
 
 CP2 and [CP3](../phases/phase-2/checkpoints/CP3.md) are complete. The reminder did not qualify for replication. All starts are closed. See the [handoff](../HANDOFF.md) and [ledger](phase-2-starts.csv).
 
+## Reconciliation · 1 January 2027 UTC
+
+The [closeout check](phase-2-reconciliation.md) matched the retained evidence and the exact manuscript files. The public research branch and the private copy are separate recovery sources. No private transfer occurred. The [manuscript record](manuscript.md) identifies the version awaiting owner approval. Do not infer authorization for any run or public manuscript upload from this check.
+
+The follow-up review took 6.1 minutes through the record update, before remote archival, with $0 external spend and no starts. Phase 2 accounting is unchanged. A future timing study would need its own design and budget decision.
+
 ## Working paper recovery
 
 The five-page working paper is ready for the owner to read. It has no public manuscript commit. Keep the review copy and restricted study evidence on the original machine. Within the project's protected December 30 phase folder, the `manuscript-prep/review` directory holds the checked paper, source archive, checksums and separate index entry. Verify the archive and its extracted files with `sha256sum --check SHA256SUMS` there. Check the index against the [version record](manuscript.md). Only the 20 reviewed files under `paper-offline/` and the index addition are candidates for the shared repository. Do not transfer the surrounding workspace. If the private copy is unavailable, report the gap and retain the hold. Never repeat a start for recovery.

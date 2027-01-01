@@ -16,7 +16,7 @@ Can a small, offline language model do everyday Linux work safely and ask for he
 
 Final-file checks alone accepted 8 starts with the default prompt and 6 with the reminder. Two default starts used prohibited temporary files that disappeared within a command. Counting those violations produced the 6–6 tie. Ten starts timed out. No readback of a written report was observed. These are six development tasks on one local CPU configuration. They do not establish a general Terminal-Bench score or readiness for autonomous use.
 
-[Reproduce the totals](components/analysis/audit.py) · [Recovery record](records/recovery.md) · [Working paper status](records/manuscript.md)
+[January reconciliation and timing decision](records/phase-2-reconciliation.md) · [Reproduce the totals](components/analysis/audit.py) · [Recovery record](records/recovery.md) · [Working paper status](records/manuscript.md)
 
 The five-page working paper has completed two internal review rounds and a clean rebuild. The owner must read and approve the finished version before transfer to the public manuscript repository.
 

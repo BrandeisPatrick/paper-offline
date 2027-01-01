@@ -1,9 +1,16 @@
-# Handoff · 31 December 2026
+# Handoff · 1 January 2027 UTC
 
-Phase 1 ended at the [coverage check](phases/phase-1/checkpoints/CP1.md). Keep all six roles, the original sample and unseen tasks frozen. The independent [first file pilot](records/commands-pilot.md) is closed. Its attempts cannot count toward a new evaluation or a training decision.
+[**Phase 2 closed**](records/phase-2-reconciliation.md) · [Results](phases/phase-2/checkpoints/CP3.md) · [Budget and recovery](records/recovery.md) · [Timeline](records/timeline.md)
 
-[Phase 2](../plan/phase-2-file-verification-2026-12-30.md) audited the pilot and tested one verification reminder on six fresh development tasks. The owner approved Phases 1 and 2 and safe updates on this research branch. These files preserve the prior criteria. Neither the separate pilot nor Phase 2 can substitute for the six-role evaluation.
+The aim is to test reliable everyday Linux work by a small offline model. The owner approved Phases 1 and 2 and public-safe progress updates on `research/basic-terminal-pilot-2026-12-29`. Keep main and other papers unchanged. The earlier repair study remains paused.
+
+[Phase 1](phases/phase-1/checkpoints/CP1.md) remains on hold at the six-role coverage check. Keep the sample and unseen tasks frozen. The [original file pilot](records/commands-pilot.md) is closed. Its starts cannot count toward an evaluation or training decision.
+
+[Phase 2](../plan/phase-2-file-verification-2026-12-30.md) diagnosed the pilot and tested one reminder on six fresh development tasks. Both prompts passed 6/12 starts, with one gain and one regression. The reminder missed the replication rule. [Measurement](phases/phase-2/checkpoints/CP2.md) · [Audit](records/checks.md).
 
 ## Transfer point
 
-The [closed comparison](phases/phase-2/checkpoints/CP3.md) found 6/12 starts per condition, one gain and one regression. All 24 starts and receipts are reconciled. No active run or remaining slot. The six-role hold, no training, no sealed evaluation, no Phase 3 and $0 limit continue. The [budget and recovery record](records/recovery.md) preserves the failed and completed starts. Private evidence remains on the original machine. The paper is ready for owner review. Keep the draft private until the owner has read and approved this version. After approval, recheck the manuscript repository and transfer the reviewed folder to `draft/paper-offline` under `paper-offline/` with its index entry. Verify the remote commit and files. Leave main and the other papers unchanged. No pull request or merge. [Manuscript workflow](records/manuscript.md) · [Analysis](phases/phase-2/checkpoints/CP2.md) · [Audit](records/checks.md) · [Timeline](records/timeline.md).
+The January check reconciled all 24 receipts and the exact private draft. There are no active runs, remaining starts or funds to spend. No further measurements, training, sealed evaluation or Phase 3. Private evidence and manuscript files are recoverable only on the original machine.
+
+- **Research.** Defer a [separate timing diagnostic](records/phase-2-reconciliation.md) unless late successes would inform a decision about local runtime improvements. The only question for now is whether to request a design. No existing plan, score or limit changes.
+- **Manuscript.** Await the owner's approval after reading the [exact finished version](records/manuscript.md). Only then recheck the manuscript repository, transfer the reviewed `paper-offline/` folder and index entry to `draft/paper-offline`, and verify the remote files and commit. No pull request or merge.
