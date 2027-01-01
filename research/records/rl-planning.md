@@ -209,3 +209,9 @@ Through 23:47:09 UTC, 81 min 53 s since restart. External spend $0 of $0. No stu
 The reviewed requirement for explicit receipt verification is now implemented locally. Added per-suite summaries and keeper-only chain checks. No raw evidence or review notes are included here. Shared source copies and administrative syntax were checked without exercising them. The prospective budget revision is in progress. No case or pass criterion changed.
 
 Through 23:49:50 UTC, 84 min 34 s since restart. External spend $0 of $0. No study-model calls, rentals, training, private transfers or model evaluation.
+
+### 2027-01-01 18:55 New York · Record exact rejection criteria and the third prospective control inventory
+
+Verified the updated prospective budget inventory, including its new condition table, 387 unique case names within domains and prediction totals. A complete dry run still requires approval of the integrated design and remote registration. The three exclusive custody roles are unissued. Private code and evidence remain locally recoverable only.
+
+Through 23:55:28 UTC, 90 min 12 s since restart. External spend $0 of $0. No study-model calls, rentals, training, private transfers or model evaluation.
