@@ -75,3 +75,19 @@ Through 22:40:16 UTC, 15 min 0 s since restart. External spend $0 of $0. No stud
 Both independent design checks and the separate goal check cleared the current [RL1 record](../phases/rl-pilot/checkpoints/RL1.md). All 52 cases, 104 inputs and 104 proposed errors are accounted for. No capability finding. Verify remote decision and have a fresh reader reconstruct the handoff before any implementation. The [RL2 clock](../phases/rl-pilot/checkpoints/RL2.md) is already running. Debit all operational work against it. Deadline 06:42:47 UTC 2 January.
 
 Through 22:42:48 UTC, 17 min 32 s since restart. External spend $0 of $0. No study-model calls, rentals, training, private transfers or model evaluation.
+
+### 2027-01-01 17:49 New York · Record RL2 handoff, dependency checks and container constraint
+
+Offline CPU setup uses Python 3.11.18, PyTorch 2.8.0+cpu, Transformers 4.57.6, PEFT 0.18.1, Accelerate 1.12.0 and TRL 1.21.0. The dependency check and hashed dry install agree. Checked installed file hashes against the package records. Only the tokenizer was instantiated. No real control decision or study attempt. Keep the private artifacts in place.
+
+| SHA-256 commitment | Record |
+| --- | --- |
+| `903d3a252bed3174c613b362452017ed883a6749d1f7c3ee5a39d62abab2ee34` | Verified 11-file release inventory |
+| `8e7f311a1bab5e6b6a505dec0a958e85dbf3699fc0f9a77089039d1d8f4c1805` | CPU lock, 48 packages |
+| `4ba8353adb626e5b9cd0176559884623ac38b81e63a6a1454eb35de06ed33aa8` | CPU installation inventory |
+| `1234f76d0b4d2f4ec8c9ea042d7478942e5fc6a53511626ac9ca4b45fb929393` | Uninstalled candidate GPU lock, 64 packages |
+| `f9c6296631d5d453fd278267e48f438fe3f022b541e54dc919b1569a9d3aea90` | Development grammar and independent byte calculation |
+
+The local container engine cannot enforce its usual group resource limits. Investigate direct kernel process limits and independently verify them before any case work. Keep every isolation requirement. No authority for a weaker fallback.
+
+Through 22:49:35 UTC, 24 min 19 s since restart. External spend $0 of $0. No study-model calls, rentals, training, private transfers or model evaluation.

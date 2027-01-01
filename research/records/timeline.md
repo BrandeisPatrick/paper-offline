@@ -92,3 +92,4 @@ The current [report](../README.md) and [handoff](../HANDOFF.md) link to the cont
 | 2027-01-01 17:36 | [RL1](../phases/rl-pilot/checkpoints/RL1.md) · Registered 104 alternatives before fixture design. No exclusions from the assigned series. |
 | 2027-01-01 17:40 | [RL1](../phases/rl-pilot/checkpoints/RL1.md) · Received all 52 fixture pairs. Private custody review pending. |
 | 2027-01-01 17:42 | [RL1](../phases/rl-pilot/checkpoints/RL1.md) · Static design passed after two eligible independent checks and separate scope verification. [RL2](../phases/rl-pilot/checkpoints/RL2.md) opens for preparation only. |
+| 2027-01-01 17:49 | [RL2](../phases/rl-pilot/checkpoints/RL2.md) · Handoff reconstructed, local package and grammar checks complete. Isolation still unverified. |

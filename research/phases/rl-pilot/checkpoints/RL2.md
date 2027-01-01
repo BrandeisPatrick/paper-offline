@@ -9,3 +9,9 @@ Final bytes alone can miss side effects. Require two independent scorers, indepe
 ## Clock and status
 
 From 22:42:47 UTC 1 January until 06:42:47 UTC 2 January 2027 at most. Eight hours including handoff, reviews, controls and archiving. $0. At opening no implementation, registered controls or model calls. First verify the handoff. Preserve failed engineering checks separately. Never call a model, launch training or rent a worker to resolve an uncertainty. A future owner decision is required even if all checks pass.
+
+### Engineering progress · before controls
+
+An independent reader reconstructed RL1 and the remaining authority from the verified handoff. The isolated grammar implementation passed 23 development checks on its first run. Pinned CPU imports and the offline tokenizer load succeeded. All 11 local release files matched their saved hashes. No weights loaded. A prospective GPU dependency resolution is available but has never been installed or tested. These are setup checks only.
+
+The local container service lacks its normal memory and process controllers. Require independently verified restrictions inside the processes, an absence of writable agent storage, bounded output, and independent checks for loss of coverage. Stop if these cannot be established. No registered attempts yet. All private source, inputs and receipts remain on the original machine.
