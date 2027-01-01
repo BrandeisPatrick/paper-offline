@@ -4,7 +4,7 @@ Can a small, offline language model do everyday Linux work safely and ask for he
 
 **Phase 2 complete · The reminder did not qualify for replication.** Each condition passed 6 of 12 starts. One task improved to 2/2 and one fell from 2/2 to 0/2. Phase 1 remains held at the six-role coverage check.
 
-[Independent RL question](records/rl-planning.md) · Planning only. The original training prerequisite remains unmet.
+**[Independent RL proposal](phases/rl-pilot/PLAN.md) · Awaiting a decision.** Can a small update improve verified Linux pipelines on new tasks? The proposed first step covers data and verifier checks at $0 without model runs. The original training prerequisite remains unmet. [Sources and feasibility](components/rl-evidence.md) · [Decision record](records/rl-planning.md)
 
 | Study | Outcome | Evidence |
 | --- | --- | --- |
