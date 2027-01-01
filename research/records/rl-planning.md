@@ -69,3 +69,9 @@ Through 22:36:23 UTC, 11 min 7 s since restart. External spend $0 of $0. No stud
 The separate case authors provided the two input streams for each assigned case after the [shortcut preregistration](https://github.com/BrandeisPatrick/paper-offline/commit/b778e43c93aa562dd0e45e74f3da9ac41aead9c2). The original private identity file remains unchanged. Only public-safe commitments are archived. No readiness finding or runtime check yet.
 
 Through 22:40:16 UTC, 15 min 0 s since restart. External spend $0 of $0. No study-model calls, rentals, training, private transfers or model evaluation.
+
+### 2027-01-01 17:42 New York · Close RL1 static design and open the model-free verifier checkpoint
+
+Both independent design checks and the separate goal check cleared the current [RL1 record](../phases/rl-pilot/checkpoints/RL1.md). All 52 cases, 104 inputs and 104 proposed errors are accounted for. No capability finding. Verify remote decision and have a fresh reader reconstruct the handoff before any implementation. The [RL2 clock](../phases/rl-pilot/checkpoints/RL2.md) is already running. Debit all operational work against it. Deadline 06:42:47 UTC 2 January.
+
+Through 22:42:48 UTC, 17 min 32 s since restart. External spend $0 of $0. No study-model calls, rentals, training, private transfers or model evaluation.

@@ -82,3 +82,17 @@ The original definitions and [104 independent alternatives](https://github.com/B
 The private custody record verifies the order of receipt, byte-identical copies to the designated roles, and the unchanged file digests. Its SHA-256 is `b2ac675ef4e51d00f60bbe2f80b499fa4fb9c8aa9ed8f9aa27c053f67cde9872` across 46 items. The original machine holds the records. A public commitment cannot recreate a missing private file. Isolation relies on distinct role assignments, restricted directories and access attestations. These roles share a machine and operating-system account. No hardware separation claim.
 
 Pending separate static checks on input pairs and eligibility, two independent checkpoint reviews and a goal check. No task or model execution. All execution checks belong to RL2.
+
+### Static evidence submitted for review
+
+The separate custodians matched their assigned digests and found no substantive defect on static inspection. The overlap custodian verified 52 ordered definitions, 104 distinct input streams, 52 different expected-output pairs, no identical or reordered input across the two pools, and no equivalent family. All eight training families vary instructions, domain parameters and input descriptors. Authorship and change notices cover all 52 assignments. Both wrong alternatives per case were recorded first. No pipeline execution, simulation, model use or live grade supports these findings.
+
+The concealed stream usually contains more records. The evaluation pairs follow a regular length pattern. This is independent variation of examples under a written contract with correlated lengths, without a claim of random sampling. The pools share some numerical answers, with no shared pair of outputs. Earlier exclusions rely on source identity, independent provenance and the full task contract. Incidental similarity to unavailable content is unmeasured.
+
+The actual expected bytes, monitor coverage, runtime disjointness of correct and wrong results, and verifier behavior remain to be tested. A design pass would permit RL2 only.
+
+### Decision on restart · 22:42:47 UTC, 1 January 2027
+
+**Pass for design and data preparation only.** Both eligible independent reviewers supported the static decision. A separate goal check cleared the scope after confirming the custodial finding on earlier exclusions, all 104 nonempty expected streams and all 52 distinct pairs with at least one changed input each. All 52 pairs vary relevant values in both directions without simple padding or truncation. No assigned candidate was dropped. The original procedural stop remains on record.
+
+Verified [fixture record](https://github.com/BrandeisPatrick/paper-offline/commit/c533f2c219a59b6615e2179bc462ab6c30fcec21). The restart took 17 min 31 s to decision, under 3 h 45 min. External expense $0. Zero research-model calls or runs. No inference about capability, runtime discrimination or reliability. Before implementation require remote verification of this decision and fresh reconstruction from the public-safe record alone. Debit handoff time against the eight-hour RL2 limit immediately. No saved time rolls over.
