@@ -179,3 +179,9 @@ Through 23:18:54 UTC, 53 min 38 s since restart. External spend $0 of $0. No stu
 Both fresh checks of the integrated design require revisions before registration. The proposed schedule and some expected records were inconsistent with the fixed design. Pinned tokenizer metadata confirms a punctuation and newline merge, so the proposed length construction also needs correction. Preliminary static source inventory needed symbol and tuple handling fixes. No scored checks or releases. Keep the immutable first packet privately. Reconcile separately, obtain fresh independent review and publish binding commitments before any authorization.
 
 Through 23:28:27 UTC, 63 min 11 s since restart. External spend $0 of $0. No study-model calls, rentals, training, private transfers or model evaluation.
+
+### 2027-01-01 18:33 New York · Record revised scoring and serial control safeguards before integration
+
+Both scorers were revised independently under the shared evidence conventions. Keep the prompt cutoff, digit boundaries, process group and cleanup changes as unverified source revisions. A private reconciliation and the original versions are retained on this machine. Further design review, registration and remote verification remain prerequisites. Zero formal controls started.
+
+Through 23:33:01 UTC, 67 min 45 s since restart. External spend $0 of $0. No study-model calls, rentals, training, private transfers or model evaluation.
