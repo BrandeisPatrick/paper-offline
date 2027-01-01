@@ -159,3 +159,9 @@ Two separately implemented scorers now share a 40-field evidence interface with 
 | `e5167133126679db421fe7f386e540bc31a66bf5d6e30d03b4c6a1a4704f81d1` | Common implementation file map |
 
 Through 23:11:04 UTC, 45 min 48 s since restart. External spend $0 of $0. No study-model calls, rentals, training, private transfers or model evaluation.
+
+### 2027-01-01 18:14 New York · Separate valid filter failures from input-domain rejection
+
+The written vocabulary requires a nonzero exit for no matches. The earlier call site could instead preempt the action. Before any registration, resolved the difference in favor of the vocabulary and preserved the independent oracle. Only the wrapper changed. The old version is retained privately. The revised host SHA-256 is `93f1113fe457ec4768c1ebb939c3c2c04ae604ace2e227770d16cd722b38da83`. The updated eight-file map is `f47d720a01c6a33ba481416fae25b9d7508e3153b05d4dfa28f8a1ed7799152e`. Earlier positive setup checks remain tied to their original source. The correction is syntax checked. No control was run, reset or replaced. No permission was expanded.
+
+Through 23:14:11 UTC, 48 min 55 s since restart. External spend $0 of $0. No study-model calls, rentals, training, private transfers or model evaluation.
