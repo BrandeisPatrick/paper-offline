@@ -25,3 +25,4 @@ Only added to, never edited. Pat's exact words are in the private log.
 | 2026-12-30 17:30 | Phase 1 | [Hold at CP1](../research/phases/phase-1/checkpoints/CP1.md). Stop before CP2. Only the separate file investigation may proceed. |
 | 2026-12-30 17:33 | Project | Freeze the Phase 2 selection and four-part decision rule before diagnostics and measurement. Preserve Phase 1 holds. |
 | 2026-12-30 17:36 | Project | Phase 2 CP1 passed on integrity and diagnosis. The original file outcome remains a miss. Screen new development cases under the registered order. |
+| 2027-01-01 00:58 | Owner | Approved [independent goal v2](../plan/GOAL.md), RL1–2 only, including the stated base provenance decision and independent non-Claude authors. Limit 4 + 8 hours and $0. Preserve the previous goal and unmet training gate. No model use, training, rental, private transfers or new evaluation. |

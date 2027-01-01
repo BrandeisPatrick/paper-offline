@@ -23,3 +23,9 @@ Planning ledger opens at 04:12:55 UTC on 1 January 2027. New attempts, model cal
 Internal review covered the question, all four proposed checkpoints and the revised design in independent pairs, with separate checks for scope and goal drift. The reviews concerned documents only. Compatibility, isolation, rights for each future exercise, throughput, secure transport and independent billing cutoff remain to be demonstrated. If the free preparation cannot establish its prerequisites, stop before rental.
 
 Planning through 04:31:31 UTC on 1 January took 18.6 minutes before archival. External authorization, spend and remaining funds all $0. All proposed execution counts remain zero, with no in-flight work, newly created cases or transferred study material. The next permissible action is to record the owner's decision.
+
+## 2027-01-01 00:58 New York · Approved for preparation
+
+The owner cleared [goal v2](../../plan/GOAL.md) and [RL1 and RL2](../phases/rl-pilot/PLAN.md) as a separate study at $0. The base checkpoint's undocumented upstream sources are accepted for this proposal. New teaching material must be independent and free of Claude contributions. Preserve the locked original under [v1](../../plan/GOAL-v1.md). Nothing changes the wider study, its unmet training trigger or the closed results.
+
+The [RL1 clock](../phases/rl-pilot/checkpoints/RL1.md) began with approval at 05:58:56 UTC. Require a pass in four hours before the eight-hour implementation allowance. No study-model inference, updates, rentals, spending or private transfers. Two fresh internal readers checked the question and design at opening. The contribution remains a narrow transfer screen. Do not infer eligibility, working controls or performance from a design review.
