@@ -26,3 +26,7 @@ Stop before implementation under the [role requirement](../PLAN.md#rl1--data-and
 ## Resources
 
 The four-hour RL1 clock opened at 05:58:56 UTC. Author eligibility failed by 06:04:29 UTC. Review eligibility checks were complete at 06:06:00 UTC. No blocked work is active. Administrative closeout is in the [ledger](../../../records/rl-planning.md). External cost $0. No carry-forward from this stop. The proposed rental, inference, training and evaluation remain unauthorized.
+
+## Restart under [goal v3](../../../../plan/GOAL.md)
+
+**Open at 22:25:16 UTC on 1 January.** Use fresh roles under the explicit limited context exception. Prior aggregate scores and inherited instructions are allowed. Old examples, answers, individual results and review notes stay excluded. The earlier stop above is unchanged. No elapsed time or coverage from that stop counts toward this restart. Deadline 02:10:16 UTC on 2 January. No other design changes. Check author eligibility, permitted source, exclusion evidence and independent custody before implementing RL2.

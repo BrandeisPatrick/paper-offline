@@ -41,3 +41,7 @@ The two authorship eligibility checks both detected prior results. A request to 
 **Ledger.** From 05:58:56 to 06:07:59 UTC, 9 min 3 s including eligibility checks and documentation through this entry, before remote archival. Four-hour RL1 ceiling. RL2 never opened. External budget, spend and remainder $0. No cases selected, fixtures authored, verifier starts, model calls, updates, rentals, transfers or active jobs. No time carries automatically past the stop. The protected local preparation record has SHA-256 `afcdac9bd39911bf896ac54a51e070f0db67501b58a4e4774aba8eb4e30f96f3`. No private evidence is in this repository.
 
 **Pending.** Require prospective owner direction before resuming. A revised scope would have to state the permissible prior context, the roles it applies to and the time available. Keep the old work excluded. Do not relax data, outcome, security or spending rules. The scientific question is unanswered.
+
+## 2027-01-01 17:25 New York · Restart authorized
+
+[Version 3](../../plan/GOAL.md) preserves the previous study and the initial stop. Prospective limited permission covers inherited project instructions and aggregate scores only. No old task materials, individual results or review notes. Recheck separate authors, custody, independent review and the goal at each gate. [RL1](../phases/rl-pilot/checkpoints/RL1.md) restarts at 22:25:16 UTC, limited to 3 h 45 min, then RL2 at most 8 h if RL1 passes. $0 authorized, $0 spent, zero study-model calls. No model trials or transfers.
