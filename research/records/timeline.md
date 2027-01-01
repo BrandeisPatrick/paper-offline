@@ -103,3 +103,4 @@ The current [report](../README.md) and [handoff](../HANDOFF.md) link to the cont
 | 2027-01-01 18:28 | [RL2](../phases/rl-pilot/checkpoints/RL2.md) · First integrated review held. No controls issued. |
 | 2027-01-01 18:33 | [RL2](../phases/rl-pilot/checkpoints/RL2.md) · Scoring, timing and serial safeguards revised. Zero registered trials. |
 | 2027-01-01 18:35 | [RL2](../phases/rl-pilot/checkpoints/RL2.md) · Static semantics confirmed. Budget and monitor revised before registration. |
+| 2027-01-01 18:41 | [RL2](../phases/rl-pilot/checkpoints/RL2.md) · Second integrated proposal under review. No controls started. |
