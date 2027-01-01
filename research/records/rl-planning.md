@@ -91,3 +91,18 @@ Offline CPU setup uses Python 3.11.18, PyTorch 2.8.0+cpu, Transformers 4.57.6, P
 The local container engine cannot enforce its usual group resource limits. Investigate direct kernel process limits and independently verify them before any case work. Keep every isolation requirement. No authority for a weaker fallback.
 
 Through 22:49:35 UTC, 24 min 19 s since restart. External spend $0 of $0. No study-model calls, rentals, training, private transfers or model evaluation.
+
+### 2027-01-01 17:52 New York · Record independent process limits and positive sandbox engineering checks
+
+The local derivative was built directly over the pinned base. Isolation uses a read-only root, no host mounts, network or capabilities, fixed executable arrays and no shell. The supervisor checks limits for each process, with at most a supervisor and one command at once, a 64 MiB address space per process and no command children. The independent event observer must be armed before launch. The stricter wall clock remains in force. Reporting will use exact elapsed nanoseconds at the five-second boundary.
+
+| SHA-256 commitment | Record |
+| --- | --- |
+| `8e9535ad1abbecf1f8f7b41afd69df511aea86a0b908a53c73118c21e6c4c50f` | Base image |
+| `b6840c61f2840a22bd836ae1cb0c417b11b46677a95db3c62a86b00c7d6e2d2c` | Local image |
+| `124d67046971b7bf1a6edf3186655aad31de88d6cafb96316f51971f4c00034a` | Three unrelated positive setup checks |
+| `26881a4970e0dcc3481490bbe9e357373c26d6dad0e9ed506da9fae3e840d278` | Observer implementation pending empirical checks |
+
+The three smoke checks are outside the registered controls and did not exercise any planted error or study input. Only ordinary positive execution, limit readback and cleanup are established. Remaining controls have zero attempts.
+
+Through 22:52:46 UTC, 27 min 30 s since restart. External spend $0 of $0. No study-model calls, rentals, training, private transfers or model evaluation.

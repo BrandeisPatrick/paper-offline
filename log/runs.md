@@ -28,3 +28,4 @@ states that resemble hidden faults.
 | 2026-12-30 17:36 | Phase 2 CP1 evidence audit | Prior saved data only, $0 | Verified three overlapping lists of 115, 21 and 124 digests, eight resets, all grades and both dispositions. | — |
 | 2027-01-01 01:07 | [RL1 eligibility and source checks](../research/phases/rl-pilot/checkpoints/RL1.md) | $0, preparation only | 0/2 eligible author checks, 0/2 eligible result reviews, no scope certification. No new tasks or model runs. RL2 unstarted. | — |
 | 2027-01-01 17:42 | [RL1 restart](../research/phases/rl-pilot/checkpoints/RL1.md) | Private static integrity and provenance only | 52 case definitions, 104 distinct inputs, 104 alternatives, 190 family pairs checked. No model or task execution. | — |
+| 2027-01-01 17:52 | [RL2 preparation](../research/phases/rl-pilot/checkpoints/RL2.md) | Development only, $0 | 23 grammar checks and 3 independent positive packaging checks passed. No registered or model attempts. | — |
