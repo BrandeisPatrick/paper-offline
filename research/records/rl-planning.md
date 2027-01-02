@@ -307,3 +307,9 @@ Through 05:27:59 UTC, 422 min 43 s since restart. External spend $0 of $0. No st
 Independent partial assessment completed with a separate goal check. Reconciled the original goal and design at the registered and current remote revisions. Two intentional substitutions in the review-only design copy protect separation and reflect superseded permissions. The registered source and scientific rules remain unchanged. Per-request setup belongs inside each five-second clock. Other preparation and review remain inside the phase budget. Only partial evidence is available.
 
 Through 05:31:44 UTC, 426 min 28 s since restart. External spend $0 of $0. No study-model calls, rentals, training, private transfers or model evaluation.
+
+### 2027-01-02 01:27 New York · Record the remaining time and unissued controls for the review decision
+
+As of 06:27:06 UTC, the active synthetic stage has been open for 339m 50s, with 15m 41s left in RL2. It has no complete third summary. The single active controller reserves the final minute for cleanup. The remaining 416 serial requests would take about 11 minutes 8 seconds at the mean of the three earlier unrelated packaging checks including their separate cleanups. The fastest and slowest observations scaled to that many requests give about 7 minutes 26 seconds and 14 minutes 21 seconds. These are illustrations from different inputs and an earlier host wrapper. They are neither runtime bounds nor evidence of actual throughput for the pending tasks. Active work, both custody preflights, other checks, independent reviews, remote registrations of the results, verified handoffs and final archiving all consume time. A full receipt must precede any new release. No later ticket has been issued.
+
+Through 06:27:06 UTC, 481 min 50 s since restart. External spend $0 of $0. No study-model calls, rentals, training, private transfers or model evaluation.
