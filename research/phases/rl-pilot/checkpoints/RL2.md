@@ -141,3 +141,7 @@ The checks cover the listed cases. Unsupported input forms can still evade a dia
 ### First release in progress · 00:49:03 UTC
 
 The single synthetic attempt began at 00:47:16 UTC on 2 January after remote registration at [099e053](https://github.com/BrandeisPatrick/paper-offline/commit/099e053ba106e3d2b57f6f381fba9a6ee4146bed). Start receipt SHA-256 `fb4e54dd402a888b23fdf83629445acecf8f3b9634efba22cf664d3b639c9940`. The first two exact summaries were validated, covering 9,347 safety and operational checks and 401 budget and decision cases. The rollout checks had started. Await the final receipt and independent assessments. Neither task custodian has been released. Do not issue another start.
+
+### Timing observation during the synthetic stage
+
+The validated first two suites took 7.96 and 3.01 seconds. At 00:50 UTC the third suite was still processing with no final receipt. The adapter checks each sampled ID and prompt ID against the tokenizer size. In [Transformers 4.57.6](https://github.com/huggingface/transformers/blob/v4.57.6/src/transformers/tokenization_utils_fast.py#L287-L292), the fast tokenizer requests vocabulary size including added tokens. In [Tokenizers 0.22.2](https://github.com/huggingface/tokenizers/blob/v0.22.2/tokenizers/src/tokenizer/mod.rs#L619-L646) that query constructs the full combined vocabulary. Repeated queries can therefore be expensive. This source observation does not isolate the cause of elapsed time. It says nothing about model speed. Retain the frozen implementation and original time limit.

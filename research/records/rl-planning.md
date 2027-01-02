@@ -277,3 +277,9 @@ The first attempt to post these commitments was blocked before a remote commit. 
 One registered attempt under the verified release. Started 00:47:16 UTC, first two exact summary checks successful. Rollout checks still pending at the snapshot. No fresh ticket permitted until a complete independently reviewed pass with an intact chain. Both custodians sealed and not issued.
 
 Through 00:49:04 UTC, 143 min 48 s since restart. External spend $0 of $0. No study-model calls, rentals, training, private transfers or model evaluation.
+
+### 2027-01-01 19:50 New York · Document the tokenizer timing risk without changing the active attempt
+
+The current synthetic adapter uses a tokenizer API that rebuilds the combined vocabulary for each size query. The source links and limits of that explanation are recorded on the checkpoint. The time limit, reviewed code and single start stand. Keep the same controller and wait for its final receipt. Never issue another start. No task-stage releases.
+
+Through 00:50:42 UTC, 145 min 26 s since restart. External spend $0 of $0. No study-model calls, rentals, training, private transfers or model evaluation.
