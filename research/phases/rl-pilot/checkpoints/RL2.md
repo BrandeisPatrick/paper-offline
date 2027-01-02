@@ -149,3 +149,7 @@ The validated first two suites took 7.96 and 3.01 seconds. At 00:50 UTC the thir
 ### Midpoint receipt check · 03:01:48 UTC
 
 The first two summary files still match SHA-256 `33e4fb3e67b9144c24733b117066b638532e7a04fd26d520a4f6afce55b60667` and `dacd9e653f2dd0db1c152c3e66d8bec588752c0e56ade31ed318ff547339de07`. The third suite has a start receipt, no end receipt and no intermediate case counter. No percentage of those 192 cases can be inferred. Both task stages are sealed without a ticket. The original synthetic process remains open. The eight-hour budget includes all controls, reviews and archiving. No extension, duplicate attempts or amendments.
+
+### Scope check · 04:24:35 UTC
+
+The single synthetic process remains open. No new completed suite or task release. The owner confirmed autonomy for routine reviews and reversible preparation within the existing limits. This changes no prediction, permission to use a model, threshold, deadline, cost or attempt count. A separate outcome decision still follows review or an earlier mandatory stop.

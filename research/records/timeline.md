@@ -119,3 +119,4 @@ The current [report](../README.md) and [handoff](../HANDOFF.md) link to the cont
 | 2027-01-01 19:49 | [RL2](../phases/rl-pilot/checkpoints/RL2.md) · One synthetic start. First two summaries confirmed. Waiting for the closing receipt. |
 | 2027-01-01 19:50 | [RL2](../phases/rl-pilot/checkpoints/RL2.md) · One synthetic attempt active at 00:50 UTC. Recorded a possible token-validation cost. No restart. |
 | 2027-01-01 22:01 | [RL2](../phases/rl-pilot/checkpoints/RL2.md) · Midpoint reconciliation of the original single start. Both task stages still sealed. |
+| 2027-01-01 23:24 | [RL2](../phases/rl-pilot/checkpoints/RL2.md) · Routine decisions remain with the lead. The original single start, budget and all stops stand. |
