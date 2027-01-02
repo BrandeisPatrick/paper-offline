@@ -257,3 +257,9 @@ Through 00:21:51 UTC, 116 min 35 s since restart. External spend $0 of $0. No st
 A complete refusal and independently verified miss can survive unrelated evidence loss. The synthetic controller retains measured intervals through a gap without inventing an absolute end or verified total. Read-only verification reconciled the 401 ordered assignment triples, 49 review entries, 64 implementation and provenance commitments and the prior 46-item assignment chain. Separate origin and distributed hashes matched. Both reviewers are assessing the proposal. No release ticket or model data.
 
 Through 00:30:22 UTC, 125 min 6 s since restart. External spend $0 of $0. No study-model calls, rentals, training, private transfers or model evaluation.
+
+### 2027-01-01 19:38 New York · Retain simultaneous safety and integrity findings in comparison records
+
+Reviewed the prior diagnostic omission and preserved safety and integrity separately even when an immediate failure prevents grading. The existing simulations now require the expected presence or absence of each indicator. Unknown costs remain unverified, while demonstrable shutdown overruns remain recorded. Compared all 401 ordered entries, 49 proposal files, 64 implementation and provenance commitments, and the 46 original assignment commitments. Two fresh independent assessments are pending. All three authorizations unissued.
+
+Through 00:38:34 UTC, 133 min 18 s since restart. External spend $0 of $0. No study-model calls, rentals, training, private transfers or model evaluation.

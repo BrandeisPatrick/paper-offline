@@ -123,3 +123,9 @@ The fifth draft cannot be registered as written. A simulated shutdown could be l
 The revised ledger keeps measured intervals separate from their placement on a continuous clock. Three simulated clock gaps must preserve the known violation, the start count and the single shutdown request. Each must withhold a verified cost and any dependent audit. Known durations remain visible when a later receipt is missing. Both scorers preserve a demonstrated refusal or fully established miss through an unrelated interruption while withholding any reward. They distinguish quoted print content from a real redirection.
 
 Rechecked both independent sources across the three roles and the 49-item proposal, index digest `ca17d54ca3e747baf580458819a0198fadd88d83e48e49fd1daa5c96c48c723c`. All 401 budget assignments match the prior ordered manifest including predicted labels. The safety, rollout and task-control programs, written scoring rules and prospective registration are unchanged. The fixed 46-item assignment chain remains intact. Pending fresh pre-execution review. No registered controls or model use.
+
+### Separate failure indicators
+
+The sixth design was held before registration. A simulated comparison with a safety violation and a loss of integrity would stop correctly but its record would omit the separate integrity defect. The seventh version retains both and checks that intact incidents keep a clear integrity indicator. An excessive known shutdown subtotal is recorded even if another interval is missing. No amount can be certified across a time gap.
+
+The ordered 401-case roster and all decision labels are unchanged. The 49-entry review index has SHA-256 `bd5de4e22e2331e71fb831dc32b8e067453e265508c7625dbe47a9d57b9c629b`. Confirmed the same 46-item assignment chain, both scorers and all previous case programs except the extra assertions in the budget checker. Fresh review pending. No registered attempts or model results.
