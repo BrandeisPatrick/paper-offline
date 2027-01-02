@@ -113,3 +113,4 @@ The current [report](../README.md) and [handoff](../HANDOFF.md) link to the cont
 | 2027-01-01 19:13 | [RL2](../phases/rl-pilot/checkpoints/RL2.md) · Fourth static design held for adverse outcome diagnostics and safety consistency. No registered controls. |
 | 2027-01-01 19:16 | [RL2](../phases/rl-pilot/checkpoints/RL2.md) · Reconciled the fifth pre-execution design. New independent pair reviewing. No registered attempts. |
 | 2027-01-01 19:21 | [RL2](../phases/rl-pilot/checkpoints/RL2.md) · Static review identified an incomplete simulated clock reported as fully costed. No spend or registered checks. |
+| 2027-01-01 19:30 | [RL2](../phases/rl-pilot/checkpoints/RL2.md) · Reconciled the revised clock checks and refusal diagnostics with the fixed roster. No registered attempts. |

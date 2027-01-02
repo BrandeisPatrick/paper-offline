@@ -251,3 +251,9 @@ Through 00:16:34 UTC, 111 min 18 s since restart. External spend $0 of $0. No st
 A known adverse outcome can coincide with missing timing evidence. The charge requires a complete billing interval. The synthetic procedure must retain each known observation, a single termination, the failure and its assigned counts while withholding verified costs. Simulated arithmetic cannot establish provider behavior. No case replacements or changes to scientific decisions.
 
 Through 00:21:51 UTC, 116 min 35 s since restart. External spend $0 of $0. No study-model calls, rentals, training, private transfers or model evaluation.
+
+### 2027-01-01 19:30 New York · Require missing clock intervals to remain unverified in the control design
+
+A complete refusal and independently verified miss can survive unrelated evidence loss. The synthetic controller retains measured intervals through a gap without inventing an absolute end or verified total. Read-only verification reconciled the 401 ordered assignment triples, 49 review entries, 64 implementation and provenance commitments and the prior 46-item assignment chain. Separate origin and distributed hashes matched. Both reviewers are assessing the proposal. No release ticket or model data.
+
+Through 00:30:22 UTC, 125 min 6 s since restart. External spend $0 of $0. No study-model calls, rentals, training, private transfers or model evaluation.

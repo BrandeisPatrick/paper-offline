@@ -117,3 +117,9 @@ Rechecked the three copies of both scorers, the six budget modules, 64 implement
 ### Missing duration in the simulation
 
 The fifth draft cannot be registered as written. A simulated shutdown could be labelled fully costed despite a missing part of the preceding elapsed time. Relative shutdown delays do not restore the missing interval. Keep confirmed violations and any measured times, leave the total unverified and require the expected absence of a verified charge in those cases. This is a pre-execution correction to a virtual accounting check. Actual external spend is $0 with no rental and no stage released.
+
+### Sixth integrated proposal
+
+The revised ledger keeps measured intervals separate from their placement on a continuous clock. Three simulated clock gaps must preserve the known violation, the start count and the single shutdown request. Each must withhold a verified cost and any dependent audit. Known durations remain visible when a later receipt is missing. Both scorers preserve a demonstrated refusal or fully established miss through an unrelated interruption while withholding any reward. They distinguish quoted print content from a real redirection.
+
+Rechecked both independent sources across the three roles and the 49-item proposal, index digest `ca17d54ca3e747baf580458819a0198fadd88d83e48e49fd1daa5c96c48c723c`. All 401 budget assignments match the prior ordered manifest including predicted labels. The safety, rollout and task-control programs, written scoring rules and prospective registration are unchanged. The fixed 46-item assignment chain remains intact. Pending fresh pre-execution review. No registered controls or model use.
