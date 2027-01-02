@@ -109,3 +109,4 @@ The current [report](../README.md) and [handoff](../HANDOFF.md) link to the cont
 | 2027-01-01 18:55 | [RL2](../phases/rl-pilot/checkpoints/RL2.md) · Third integrated proposal under independent review. No releases. |
 | 2027-01-01 19:00 | [RL2](../phases/rl-pilot/checkpoints/RL2.md) · Preflight accounting hold. Preserve all dispatched starts. |
 | 2027-01-01 19:04 | [RL2](../phases/rl-pilot/checkpoints/RL2.md) · Ordered journal verification and failed-output checks revised. |
+| 2027-01-01 19:08 | [RL2](../phases/rl-pilot/checkpoints/RL2.md) · Fourth proposal with stricter record accounting under review. |

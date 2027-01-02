@@ -227,3 +227,9 @@ Through 00:00:33 UTC, 95 min 17 s since restart. External spend $0 of $0. No stu
 Added one prospective rejection for inconsistent output and bound the original rollout labels to an independently checked order. Keeper-only chain checks now require exact matching positions for both fixtures, source files and the preassigned result digest. No actual display, model input, grade or runtime result was observed. Keep the proposed case counts and untested runtime status separate.
 
 Through 00:04:05 UTC, 98 min 49 s since restart. External spend $0 of $0. No study-model calls, rentals, training, private transfers or model evaluation.
+
+### 2027-01-01 19:08 New York · Account for incomplete dispatched records before fresh integrated review
+
+Confirmed that the new prospective budget and rollout inventories reconcile to 401 and 192 cases. The independently authored screens now have a shared written clarification for boundaries and external observations. Timing covers already incurred verification costs and preserves worker uncertainty. Prior versions remain on the same machine. Zero control attempts, trials, training or evaluation.
+
+Through 00:08:07 UTC, 102 min 51 s since restart. External spend $0 of $0. No study-model calls, rentals, training, private transfers or model evaluation.

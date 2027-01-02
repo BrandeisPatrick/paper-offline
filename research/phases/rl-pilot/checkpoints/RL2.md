@@ -97,3 +97,9 @@ The third design is on hold before registration. A simulated post-dispatch recor
 ### Failed output and local evidence
 
 The revised adapter withholds output on nonzero exit before rendering feedback. Preserved the existing 191 names and intended labels and added one failed-output contradiction. The prospective rollout suite now has 192 cases with 37 expected acceptances and 155 designated stops. Verified its ordered inventory digest `4197fa613c60ddbc284848dff93f79f6e0a2cae506377a32e23196c55cfa8142`. The administrative checker now binds ordered event and request keys, source sets, and the two returned digests to the prepared decision for every pair within custody. It cannot independently interpret the task text. No synthetic or task control executed. Reconcile the remaining accounting and evidence updates before a fresh review.
+
+### Fourth integrated proposal
+
+An already dispatched simulated trajectory remains in the ledger even if its reward is missing. This control now expects 33 starts instead of 32, the same rejection and zero updates. The controller records time spent grading before a detected hazard, keeps confirmed infrastructure faults distinct from timeouts and prevents reopening or finalizing a ledger twice. The two screening implementations have explicit shared conventions for literal boundaries, quoted assertions, switches and independent safety findings.
+
+The current prospective inventory has 1,167 safety records, 9,347 checks including diagnostics, 401 budget and decision cases, 192 rollout cases, 312 core paired decisions and 104 shortcuts. The 14 additional budget tests preserve all prior labels. Rechecked 49 review entries, index SHA-256 `22a0fa41b636fcbf71f07a48355d37a80fc624d38b0010c7238dbf956f236f98`. The final authorship attestation was recorded separately and all 64 implementation and provenance commitments were checked. A fresh pair is assessing the complete proposal. No registration or formal attempts yet.
