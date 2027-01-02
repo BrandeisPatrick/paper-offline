@@ -137,3 +137,7 @@ Two fresh independent assessments cleared the seventh design for the finite mode
 The checks cover the listed cases. Unsupported input forms can still evade a diagnostic on an action that the parser refuses. Corrupt evidence may stop with different diagnostic details. Treat any observed disagreement as a stop. Resolve residual language and timing risks before any proposal to use the verifier for learning. A verified finite suite cannot establish general shell safety or certify live billing or optimizer behavior.
 
 [Decision register](../../../records/decisions.md) · The earlier decision log is unchanged. The new register records only the current study's public decisions.
+
+### First release in progress · 00:49:03 UTC
+
+The single synthetic attempt began at 00:47:16 UTC on 2 January after remote registration at [099e053](https://github.com/BrandeisPatrick/paper-offline/commit/099e053ba106e3d2b57f6f381fba9a6ee4146bed). Start receipt SHA-256 `fb4e54dd402a888b23fdf83629445acecf8f3b9634efba22cf664d3b639c9940`. The first two exact summaries were validated, covering 9,347 safety and operational checks and 401 budget and decision cases. The rollout checks had started. Await the final receipt and independent assessments. Neither task custodian has been released. Do not issue another start.

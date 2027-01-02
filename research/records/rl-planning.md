@@ -271,3 +271,9 @@ A fresh independent pair cleared the finite design. Reconciled the 49-file revie
 Through 00:45:03 UTC, 139 min 47 s since restart. External spend $0 of $0. No study-model calls, rentals, training, private transfers or model evaluation.
 
 The first attempt to post these commitments was blocked before a remote commit. The legacy register has been excluded from the upload. Public decisions for this checkpoint continue in the [research register](decisions.md). No program was dispatched during recovery.
+
+### 2027-01-01 19:49 New York · Record the single synthetic start and first two suite receipts
+
+One registered attempt under the verified release. Started 00:47:16 UTC, first two exact summary checks successful. Rollout checks still pending at the snapshot. No fresh ticket permitted until a complete independently reviewed pass with an intact chain. Both custodians sealed and not issued.
+
+Through 00:49:04 UTC, 143 min 48 s since restart. External spend $0 of $0. No study-model calls, rentals, training, private transfers or model evaluation.
