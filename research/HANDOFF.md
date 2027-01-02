@@ -1,4 +1,4 @@
-# Handoff · 1 January 2027 UTC
+# Handoff · 2 January 2027 UTC
 
 [**Phase 2 closed**](records/phase-2-reconciliation.md) · [Results](phases/phase-2/checkpoints/CP3.md) · [Budget and recovery](records/recovery.md) · [Timeline](records/timeline.md)
 
@@ -12,6 +12,6 @@ The aim is to test reliable everyday Linux work by a small offline model. The ow
 
 The January check reconciled all 24 receipts and the exact private draft. There are no active runs, remaining starts or funds to spend. No further measurements, training, sealed evaluation or Phase 3. Private evidence and manuscript files are recoverable only on the original machine.
 
-- **RL1 passed static design.** [Evidence](phases/rl-pilot/checkpoints/RL1.md) · [Goal v3](../plan/GOAL.md). Preserve 40 training-side and 12 evaluation assignments. The third integrated proposal includes exact rejection expectations and audit-interval incidents.
-- **RL2 preparation only.** [Status](phases/rl-pilot/checkpoints/RL2.md) · [Ledger](records/rl-planning.md). Await both fresh assessments. Verify the immutable packet before registration. The 387 budget cases, 1,167 safety records, 191 rollout cases and all assignments remain unattempted. Deadline 06:42:47 UTC on 2 January. $0. No model calls, updates, rental, private transfers or model evaluation. Do not repeat registered checks or alter the data. Return to the owner on completion or any required stop.
+- **RL1 passed static design.** [Evidence](phases/rl-pilot/checkpoints/RL1.md) · [Goal v3](../plan/GOAL.md). Preserve 40 training-side and 12 evaluation assignments. No controls have been issued. A start with an absent reward must remain in the denominator.
+- **RL2 preparation only.** [Status](phases/rl-pilot/checkpoints/RL2.md) · [Ledger](records/rl-planning.md). Complete accounting corrections for post-dispatch records and verify release and clock behavior. Require fresh review of the integrated revision before registration. Deadline 06:42:47 UTC on 2 January. $0. No model calls, updates, rental, private transfers or model evaluation. Do not repeat registered checks or alter the data. Return to the owner on completion or any required stop.
 - **Manuscript.** Await the owner's approval after reading the [exact finished version](records/manuscript.md). Only then recheck the manuscript repository, transfer the reviewed `paper-offline/` folder and index entry to `draft/paper-offline`, and verify the remote files and commit. No pull request or merge.

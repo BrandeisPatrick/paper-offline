@@ -89,3 +89,7 @@ The revised controller requires exact suite summaries, matching output and diagn
 ### Third integrated proposal
 
 Reconciled the revised 48-file packet with index digest `a47061c93e0d6bbda2e1ef411a1f25c81a5aceba5a91837a4f675e53a98569a3`, 63 implementation and provenance commitments and the unchanged 46-item task chain. A separate table binds each expected rejection to its specific condition. The 387 prospective budget records include all 375 earlier assignments and 12 additional administrative cases for late audit events and dispatched versus unstarted receipts. The safety and rollout counts are unchanged. A separate Python source list now includes the expected rejection table. Verified the final source copies, including two files revised during static preparation. No registration, authorization tickets or formal results. A fresh independent pair is reviewing this packet.
+
+### Accounting review · 2 January UTC
+
+The third design is on hold before registration. A simulated post-dispatch record with no reward could lose a start entirely. Every validly dispatched start must count before checking reward or later receipt fields. A verified hazard and already spent verification time must survive an interruption. A failed accounting operation must also prevent reopening. Confirmed the four relevant source copies have the private permissions required by the summary verifier and added that check to assembly. Preserve the third packet and review the corrected implementation. No new trial or threshold change.
