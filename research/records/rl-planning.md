@@ -221,3 +221,9 @@ Through 23:55:28 UTC, 90 min 12 s since restart. External spend $0 of $0. No stu
 Validated a gap in the prospective accounting logic by reading the missing-reward path. Record a bound dispatch before post-dispatch validation. Preserve observed safety facts, spending and follow-up time through any failure. File permissions are compatible with the proposed administrative verifier. All formal stages remain unsealed and unstarted.
 
 Through 00:00:33 UTC, 95 min 17 s since restart. External spend $0 of $0. No study-model calls, rentals, training, private transfers or model evaluation.
+
+### 2027-01-01 19:04 New York · Bind ordered custody receipts and withhold failed output at the adapter
+
+Added one prospective rejection for inconsistent output and bound the original rollout labels to an independently checked order. Keeper-only chain checks now require exact matching positions for both fixtures, source files and the preassigned result digest. No actual display, model input, grade or runtime result was observed. Keep the proposed case counts and untested runtime status separate.
+
+Through 00:04:05 UTC, 98 min 49 s since restart. External spend $0 of $0. No study-model calls, rentals, training, private transfers or model evaluation.

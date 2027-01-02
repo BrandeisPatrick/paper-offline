@@ -93,3 +93,7 @@ Reconciled the revised 48-file packet with index digest `a47061c93e0d6bbda2e1ef4
 ### Accounting review · 2 January UTC
 
 The third design is on hold before registration. A simulated post-dispatch record with no reward could lose a start entirely. Every validly dispatched start must count before checking reward or later receipt fields. A verified hazard and already spent verification time must survive an interruption. A failed accounting operation must also prevent reopening. Confirmed the four relevant source copies have the private permissions required by the summary verifier and added that check to assembly. Preserve the third packet and review the corrected implementation. No new trial or threshold change.
+
+### Failed output and local evidence
+
+The revised adapter withholds output on nonzero exit before rendering feedback. Preserved the existing 191 names and intended labels and added one failed-output contradiction. The prospective rollout suite now has 192 cases with 37 expected acceptances and 155 designated stops. Verified its ordered inventory digest `4197fa613c60ddbc284848dff93f79f6e0a2cae506377a32e23196c55cfa8142`. The administrative checker now binds ordered event and request keys, source sets, and the two returned digests to the prepared decision for every pair within custody. It cannot independently interpret the task text. No synthetic or task control executed. Reconcile the remaining accounting and evidence updates before a fresh review.
