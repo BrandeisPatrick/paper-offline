@@ -121,3 +121,4 @@ The current [report](../README.md) and [handoff](../HANDOFF.md) link to the cont
 | 2027-01-01 22:01 | [RL2](../phases/rl-pilot/checkpoints/RL2.md) · Midpoint reconciliation of the original single start. Both task stages still sealed. |
 | 2027-01-01 23:24 | [RL2](../phases/rl-pilot/checkpoints/RL2.md) · Routine decisions remain with the lead. The original single start, budget and all stops stand. |
 | 2027-01-02 00:27 | [RL2](../phases/rl-pilot/checkpoints/RL2.md) · Time risk recorded. Two synthetic summaries verified, third still open, no task checks released. |
+| 2027-01-02 00:31 | [RL2](../phases/rl-pilot/checkpoints/RL2.md) · Interim evidence checked. Clarified charged setup time and confirmed the actual frozen design. No release. |

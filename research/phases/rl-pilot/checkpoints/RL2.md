@@ -159,3 +159,11 @@ The single synthetic process remains open. No new completed suite or task releas
 At the snapshot, 74 whole minutes remained on the original clock including review and archiving. One synthetic start, two confirmed summaries and no closing receipt for the third. All 192 third-suite classifications remain unconfirmed. Both assigned stages still sealed. No verified paired decisions or shortcut checks yet. There is no estimate of model performance.
 
 The remaining 416 requests have strict individual limits below five seconds. The sum of their individual limits is 34 minutes 40 seconds. This is neither a minimum runtime nor an allowance for setup, disposal, checks, reviews or handoffs. The third suite has no measured completion forecast. Check the partial evidence and time risk independently. Do not infer a pass, start another job or interrupt a valid attempt for this review. Release subsequent work only with adequate time, an intact result and the original approvals. The absolute end remains 06:42:47 UTC.
+
+### Interim evidence review · 05:31:43 UTC
+
+Two independent assessments and a separate goal check covered the partial evidence as of 05:27:58 UTC. No release is supported by the two completed suites alone. This review does not cover any subsequent results. The 9,347 checks comprised 2,334 parses, 4,668 screens, 2,334 scores and 11 operational checks, with no mismatches. These are dependent checks on a finite set. The verified budget total is 401 matches. These results cannot estimate model reliability.
+
+Timing clarification for the preceding entry. The five-second per-request clock **includes** its setup and execution. Preparation outside that clock, disposal, other checks, reviews, transfer checks and archiving take additional time. No fixed estimate of the third suite's progress is available.
+
+The review copy omits prior individual evidence and summarizes superseded authorization text. Confirmed by byte comparison that only lines 24 and 26 of the review copy differ from the original design. The locked design on the registered revision and the current remote both match the original SHA-256 `b302f5beeed0c013c59df02e0dcc36c4d65590b55a41cd94f9bbe06860b8472f`. The goal and formal registration remain intact. All 15 locks and four append-only histories passed. No frozen file changed.

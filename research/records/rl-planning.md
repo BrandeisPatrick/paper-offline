@@ -301,3 +301,9 @@ Through 04:24:36 UTC, 359 min 20 s since restart. External spend $0 of $0. No st
 Time check under the existing fixed deadline. Strict per-request clocks sum to 2,080 seconds across the later 416 requests and exclude other checkpoint work. Actual time and eligibility remain unknown. A fresh check of evidence and timing is appropriate while the original process remains undisturbed. No new time cutoff, protocol change or live authorization.
 
 Through 05:27:59 UTC, 422 min 43 s since restart. External spend $0 of $0. No study-model calls, rentals, training, private transfers or model evaluation.
+
+### 2027-01-02 00:31 New York · Reconcile the original design and time scope against partial RL2 evidence
+
+Independent partial assessment completed with a separate goal check. Reconciled the original goal and design at the registered and current remote revisions. Two intentional substitutions in the review-only design copy protect separation and reflect superseded permissions. The registered source and scientific rules remain unchanged. Per-request setup belongs inside each five-second clock. Other preparation and review remain inside the phase budget. Only partial evidence is available.
+
+Through 05:31:44 UTC, 426 min 28 s since restart. External spend $0 of $0. No study-model calls, rentals, training, private transfers or model evaluation.
