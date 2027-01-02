@@ -113,3 +113,7 @@ Static inspection held the fourth proposal before registration. A simulated adve
 The simulated evidence now checks both the false assertion count and the affected start. A complete independent incident report is distinct from lost stage evidence. The revised shutdown ledger retains observations made before a malformed price. Both independent screens preserve a following assertion separately from a requested action. No new cases or changed cutoffs. The [GNU Coreutils manual](https://www.gnu.org/software/coreutils/manual/coreutils.pdf) documents program-specific option behavior. The finite screen here checks expressed intent. It never executes removal commands.
 
 Rechecked the three copies of both scorers, the six budget modules, 64 implementation and provenance commitments and the 46-item task chain. The 49-entry review index has SHA-256 `f21b4aac14be6fd59f2bac65d28b711443da27dd08051b53947d8f2c1d47df7b`. Independent pre-execution review is pending. No ticket, registered attempt, model sample or cost.
+
+### Missing duration in the simulation
+
+The fifth draft cannot be registered as written. A simulated shutdown could be labelled fully costed despite a missing part of the preceding elapsed time. Relative shutdown delays do not restore the missing interval. Keep confirmed violations and any measured times, leave the total unverified and require the expected absence of a verified charge in those cases. This is a pre-execution correction to a virtual accounting check. Actual external spend is $0 with no rental and no stage released.

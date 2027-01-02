@@ -245,3 +245,9 @@ Through 00:13:34 UTC, 108 min 18 s since restart. External spend $0 of $0. No st
 Static inspection and file inventory only. The simulated adverse branch verifies claim counts, the audit distinguishes complete independent findings from interruption, and shutdown observations survive malformed pricing. Screeners retain prose following an imperative request. Preserved the existing controls and pass requirements. The 64-source assembly and assignment chain were rechecked. The next step depends on two independent reviews and an intact remote freeze before dispatch.
 
 Through 00:16:34 UTC, 111 min 18 s since restart. External spend $0 of $0. No study-model calls, rentals, training, private transfers or model evaluation.
+
+### 2027-01-01 19:21 New York · Separate incomplete virtual clocks from verified costs
+
+A known adverse outcome can coincide with missing timing evidence. The charge requires a complete billing interval. The synthetic procedure must retain each known observation, a single termination, the failure and its assigned counts while withholding verified costs. Simulated arithmetic cannot establish provider behavior. No case replacements or changes to scientific decisions.
+
+Through 00:21:51 UTC, 116 min 35 s since restart. External spend $0 of $0. No study-model calls, rentals, training, private transfers or model evaluation.
