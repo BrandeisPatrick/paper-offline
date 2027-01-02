@@ -153,3 +153,9 @@ The first two summary files still match SHA-256 `33e4fb3e67b9144c24733b117066b63
 ### Scope check · 04:24:35 UTC
 
 The single synthetic process remains open. No new completed suite or task release. The owner confirmed autonomy for routine reviews and reversible preparation within the existing limits. This changes no prediction, permission to use a model, threshold, deadline, cost or attempt count. A separate outcome decision still follows review or an earlier mandatory stop.
+
+### Remaining time and partial evidence · 05:27:58 UTC
+
+At the snapshot, 74 whole minutes remained on the original clock including review and archiving. One synthetic start, two confirmed summaries and no closing receipt for the third. All 192 third-suite classifications remain unconfirmed. Both assigned stages still sealed. No verified paired decisions or shortcut checks yet. There is no estimate of model performance.
+
+The remaining 416 requests have strict individual limits below five seconds. The sum of their individual limits is 34 minutes 40 seconds. This is neither a minimum runtime nor an allowance for setup, disposal, checks, reviews or handoffs. The third suite has no measured completion forecast. Check the partial evidence and time risk independently. Do not infer a pass, start another job or interrupt a valid attempt for this review. Release subsequent work only with adequate time, an intact result and the original approvals. The absolute end remains 06:42:47 UTC.

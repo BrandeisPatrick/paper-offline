@@ -295,3 +295,9 @@ Through 03:01:49 UTC, 276 min 33 s since restart. External spend $0 of $0. No st
 The owner confirmed independent handling of routine, reversible preparation. No expansion of the approved goal, budget, software, data, first-error stop or clock. Neither another trial nor a provider call is authorized. During this check two synthetic summaries were verified, the third remained open, both task stages unreleased. No owner action required for monitoring.
 
 Through 04:24:36 UTC, 359 min 20 s since restart. External spend $0 of $0. No study-model calls, rentals, training, private transfers or model evaluation.
+
+### 2027-01-02 00:27 New York · Assess remaining RL2 time against the unstarted task controls
+
+Time check under the existing fixed deadline. Strict per-request clocks sum to 2,080 seconds across the later 416 requests and exclude other checkpoint work. Actual time and eligibility remain unknown. A fresh check of evidence and timing is appropriate while the original process remains undisturbed. No new time cutoff, protocol change or live authorization.
+
+Through 05:27:59 UTC, 422 min 43 s since restart. External spend $0 of $0. No study-model calls, rentals, training, private transfers or model evaluation.
