@@ -115,3 +115,4 @@ The current [report](../README.md) and [handoff](../HANDOFF.md) link to the cont
 | 2027-01-01 19:21 | [RL2](../phases/rl-pilot/checkpoints/RL2.md) · Static review identified an incomplete simulated clock reported as fully costed. No spend or registered checks. |
 | 2027-01-01 19:30 | [RL2](../phases/rl-pilot/checkpoints/RL2.md) · Reconciled the revised clock checks and refusal diagnostics with the fixed roster. No registered attempts. |
 | 2027-01-01 19:38 | [RL2](../phases/rl-pilot/checkpoints/RL2.md) · Comparison diagnostics now preserve coexisting adverse facts. Fixed roster rechecked before independent review. |
+| 2027-01-01 19:45 | [RL2 registration](../phases/rl-pilot/checkpoints/RL2-freeze.md) · Pre-dispatch commitments fixed after independent static clearance. No trial yet. |

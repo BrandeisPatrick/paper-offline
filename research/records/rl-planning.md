@@ -263,3 +263,11 @@ Through 00:30:22 UTC, 125 min 6 s since restart. External spend $0 of $0. No stu
 Reviewed the prior diagnostic omission and preserved safety and integrity separately even when an immediate failure prevents grading. The existing simulations now require the expected presence or absence of each indicator. Unknown costs remain unverified, while demonstrable shutdown overruns remain recorded. Compared all 401 ordered entries, 49 proposal files, 64 implementation and provenance commitments, and the 46 original assignment commitments. Two fresh independent assessments are pending. All three authorizations unissued.
 
 Through 00:38:34 UTC, 133 min 18 s since restart. External spend $0 of $0. No study-model calls, rentals, training, private transfers or model evaluation.
+
+### 2027-01-01 19:45 New York · Register the one-shot model-free verifier and seal the three control stages
+
+A fresh independent pair cleared the finite design. Reconciled the 49-file review index, 64 implementation and provenance commitments, the 46-item chain and all 28 published source hashes. Bound the 27/28/28-file administrative seals, runtime, assignment order, timing and first-error release procedure to the protected registration. Confirmed the host inventory and pinned image. No dispatch ticket, study model or new evaluation. The finite screen has no claim to cover unlisted input forms. Future live use requires separate approval and resolution of remaining limitations.
+
+Through 00:45:03 UTC, 139 min 47 s since restart. External spend $0 of $0. No study-model calls, rentals, training, private transfers or model evaluation.
+
+The first attempt to post these commitments was blocked before a remote commit. The legacy register has been excluded from the upload. Public decisions for this checkpoint continue in the [research register](decisions.md). No program was dispatched during recovery.

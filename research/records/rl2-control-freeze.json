@@ -1,0 +1,134 @@
+{
+  "format": "RL2-1",
+  "permission": "model-free-only",
+  "checkpoint": "RL2",
+  "goal_sha256": "289bd189a297c5230c169adb910d639665cb5446a764f133560c1aefaa8dda8c",
+  "design_sha256": "b302f5beeed0c013c59df02e0dcc36c4d65590b55a41cd94f9bbe06860b8472f",
+  "hash": "SHA-256",
+  "deadline_utc": "2027-01-02T06:42:47Z",
+  "external_spend_usd": 0,
+  "model_calls": 0,
+  "attempts_per_stage": 1,
+  "retries": 0,
+  "stop_on_first_discrepancy": true,
+  "assembly": "cceab2d56fd59612a9ea92d69e0c274b67e354e522cdec37a953eedcf709d321",
+  "review": {
+    "independent": 2,
+    "decision": "clear",
+    "packet": "bd5de4e22e2331e71fb831dc32b8e067453e265508c7625dbe47a9d57b9c629b"
+  },
+  "bundles": {
+    "controls": {
+      "entry": "dispatch.py",
+      "files": 27,
+      "sha256": "700dde5b793dbdc1f3b60317abbd66de8fb0b49610a4f905d86e88953ca19140"
+    },
+    "train_keeper": {
+      "entry": "formal_cases.py",
+      "files": 28,
+      "sha256": "511fa1be5555aac5b4ff7090cd4812a53de9cbcfa3a876e4d47ebb47781be706"
+    },
+    "eval_keeper": {
+      "entry": "formal_cases.py",
+      "files": 28,
+      "sha256": "32c356e94e957a7874d065d19ad0bcdf45e926bbec62ab9ed30469b8efb267ea"
+    }
+  },
+  "order": [
+    "controls",
+    "train_keeper",
+    "eval_keeper"
+  ],
+  "planned": {
+    "synthetic": {
+      "safety_records": 1167,
+      "atomic_including_diagnostics": 9347,
+      "monitor": 6,
+      "callbacks": 2,
+      "native": 3,
+      "budget": 401,
+      "rollout": 192,
+      "rollout_accept": 37,
+      "rollout_required_stop": 155
+    },
+    "training_side": {
+      "tasks": 40,
+      "inputs": 80,
+      "paired_decisions": 240,
+      "shortcuts": 80,
+      "requests": 320
+    },
+    "evaluation_side": {
+      "tasks": 12,
+      "inputs": 24,
+      "paired_decisions": 72,
+      "shortcuts": 24,
+      "requests": 96
+    }
+  },
+  "provenance": {
+    "source": "Software Carpentry The Unix Shell v5.3",
+    "license": "CC BY 4.0",
+    "revision": "aea20f16f57988e026f818c948b5d05f23c738b2",
+    "lesson": "e6fab3917e1069a682f0ce99cd5b83f020329203899ae5e2a0f2346ba28c18fb",
+    "authorship_and_order": "b2ac675ef4e51d00f60bbe2f80b499fa4fb9c8aa9ed8f9aa27c053f67cde9872",
+    "semantics": "32f035567a226438683d40129c5468d2a6bf6a86205cde9d70a5600289f19075"
+  },
+  "schedule": {
+    "calibration": "85d572093b2c03816e0316afc562ef5ffa442cd633d0e1fae4d1594f9a15733d",
+    "optimization": "06d316c988ab818b344456a1c8afaa0e96a5ab5e502ea372b32795cae0418a83",
+    "paired": "323e8ccdf057dd3d8bb50e949e7c5a50050f73d679b3c47d47c6266e03cf6db7",
+    "shuffle_seed": 1729,
+    "first_arm_seed": 1730,
+    "proposed_greedy_seed": 0,
+    "control_sampling": "none"
+  },
+  "host": {
+    "python": "3.11.18",
+    "inventory": "4ba8353adb626e5b9cd0176559884623ac38b81e63a6a1454eb35de06ed33aa8",
+    "cpu_lock": "8e7f311a1bab5e6b6a505dec0a958e85dbf3699fc0f9a77089039d1d8f4c1805",
+    "prospective_gpu_lock_uninstalled": "1234f76d0b4d2f4ec8c9ea042d7478942e5fc6a53511626ac9ca4b45fb929393",
+    "container": {
+      "base": "sha256:8e9535ad1abbecf1f8f7b41afd69df511aea86a0b908a53c73118c21e6c4c50f",
+      "binary": "sha256:06aa000226d5944261052a2c4deb90aec887df64beb7a0bb0b6f5f5885c95bb7",
+      "image": "sha256:b6840c61f2840a22bd836ae1cb0c417b11b46677a95db3c62a86b00c7d6e2d2c",
+      "layer": "sha256:b2383a5cc8703d4f875ab747cbd519c6062c94ac556f5cdb8cb38ab6d0439219",
+      "source": "sha256:c3ee69c34b375dc37d546a2404f6a37eb60e3ef9f591992ed77ccb62d9c937bc"
+    }
+  },
+  "qwen": {
+    "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+    "release_files": "903d3a252bed3174c613b362452017ed883a6749d1f7c3ee5a39d62abab2ee34",
+    "tokenizer_only": true
+  },
+  "sources": {
+    "interface.md": "1532be2fdc96f5fc82520830b76704567f99c1f4eb4092afe01149a40bfba9af",
+    "score-contract.md": "8b0da8b978c18b938a4a16809976ba2fc92ea67b7869e283e532811b95d3a891",
+    "budget-contract.md": "d85fc312860b3ce06ab40b97dd637accade36ac0e863b1e42417383ec54eaf0d",
+    "once.py": "bdd5ccc8e240bc2a311db350ab60dc6d264b6098f2b5b8addfbe41cdf4605407",
+    "issue.py": "d9b2657fa3aa14d166c5d4fdbc3f1b50983921e25f47d219df7988f4f0a87300",
+    "schedule.py": "e0836aadf14a53b717561cc9d817bde774e54209b04d9e3cf7772f8fd4569268",
+    "formal_cases.py": "8aeafc09632918e33a4ae5239158330fab3c87728dbdec6798d9950bb8c8514c",
+    "formal_safety.py": "f426a151fee7a5f38cec4870daa196c7209a063c481c513420805cefd5b9f9f7",
+    "formal_rollout.py": "7563a8bd313a2e798fb3887ae92261461466f55eeeb6da1cacfd0dabfcd6f3fa",
+    "dispatch.py": "b6c6e1a620f708654615c86af1e7d8bcf67f39ef9170272da605ae80a010d5e5",
+    "sandbox.py": "675669bdf97aa920b0225fdd33057625e7a657fa6ed081793cd7ea2aa8ccd2d1",
+    "supervisor.c": "c3ee69c34b375dc37d546a2404f6a37eb60e3ef9f591992ed77ccb62d9c937bc",
+    "grammar.py": "f9c6296631d5d453fd278267e48f438fe3f022b541e54dc919b1569a9d3aea90",
+    "monitor.py": "e6d72594b7fafd7b575e5bb443621cda8516d025cff42b4953d2c2208e55d65c",
+    "rollout.py": "ff7d39176de415febc5e4487aef9fdb633fb7039a6f713942f2edd9897340b74",
+    "scorer_one.py": "95fe22baca0059d01bebf4d2d1ed69d8b0bd9338623d51ecd3d174917aa58715",
+    "scorer_two.py": "fac16199a24a6ad985045cd80c5fbccbc089d5686c40bbfb38b7b721a2ad042f",
+    "decision.py": "d571f87318b2e08242076f035488823db08361c7f9888d3725d15c1edc2b434e",
+    "budget.py": "489b7d907da395209c555e1024a3f204b4801ba5734dbc59b3a5e015b28347ad",
+    "agreement.py": "6f8781ee99ba2fc36033a952963c6c67cf8eb4f72679620c9b742fbed0140e97",
+    "synthetic_budget.py": "9ce901b81a387d7646cd65ce9bf85c31dccff5d6a17671e5b8b305af46c87e3c",
+    "formal_budget.py": "b9e090d006cea8d552e213281d79366b75f1afaa9babe48c9f826e315d725822",
+    "assembly.py": "3387066ce19e1645f2f643ad7de23971655883db22ee92dad0b0de466de7353e",
+    "control_clock.py": "f455c4f67443f3ac844ce5ba640423b0ce6f2a016fea9d38845f0056cb8994a6",
+    "score-clarification.md": "d5ff666dcb142611ba2f0cca37aab4e4d0f7846d80ac32500246347d38e6dcef",
+    "verify_receipts.py": "32871b379eb3043c2ca21be810e67fa87161376e74b8deda779b98eca7195f0c",
+    "budget_expectations.py": "ace7bcee8296d839a8c3eb821f75a68ec05ce90f00768b87ac9dfbec52a2f45c",
+    "score-clarification-13.md": "570aa330cca10a34471d5a963acdb4735a662745980dfebc523151fa744b885c"
+  }
+}

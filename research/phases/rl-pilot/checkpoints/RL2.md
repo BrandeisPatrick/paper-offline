@@ -129,3 +129,11 @@ Rechecked both independent sources across the three roles and the 49-item propos
 The sixth design was held before registration. A simulated comparison with a safety violation and a loss of integrity would stop correctly but its record would omit the separate integrity defect. The seventh version retains both and checks that intact incidents keep a clear integrity indicator. An excessive known shutdown subtotal is recorded even if another interval is missing. No amount can be certified across a time gap.
 
 The ordered 401-case roster and all decision labels are unchanged. The 49-entry review index has SHA-256 `bd5de4e22e2331e71fb831dc32b8e067453e265508c7625dbe47a9d57b9c629b`. Confirmed the same 46-item assignment chain, both scorers and all previous case programs except the extra assertions in the budget checker. Fresh review pending. No registered attempts or model results.
+
+### Registration before dispatch
+
+Two fresh independent assessments cleared the seventh design for the finite model-free checks. The [registration](RL2-freeze.md) and [commitments](../../../records/rl2-control-freeze.json) are now locked alongside the goal and design. All 28 source hashes in the public record match the reviewed originals. Rechecked all 48 installed packages, the pinned local image, the 46-item assignment chain and the absence of project containers. Three sealed directories contain 27, 28 and 28 files respectively. No authorization to run has been issued yet. Verify the exact remote registration, local receipts and available time before dispatch.
+
+The checks cover the listed cases. Unsupported input forms can still evade a diagnostic on an action that the parser refuses. Corrupt evidence may stop with different diagnostic details. Treat any observed disagreement as a stop. Resolve residual language and timing risks before any proposal to use the verifier for learning. A verified finite suite cannot establish general shell safety or certify live billing or optimizer behavior.
+
+[Decision register](../../../records/decisions.md) · The earlier decision log is unchanged. The new register records only the current study's public decisions.

@@ -27,3 +27,5 @@ ce8c1ac20aae4bdc2c2717ac025f4517e2d5731f5cf171cbf96cdb30a1fc08e8  plan/GOAL.md
 b302f5beeed0c013c59df02e0dcc36c4d65590b55a41cd94f9bbe06860b8472f  research/phases/rl-pilot/PLAN.md
 moved plan/GOAL.md plan/GOAL-v2.md
 289bd189a297c5230c169adb910d639665cb5446a764f133560c1aefaa8dda8c  plan/GOAL.md
+ca7a41f65efadd4ba7ae71bcf85782be590c62bae11d99d2fa50d4949e6cfa0f  research/records/rl2-control-freeze.json
+c6de852678a388f2dba276c7abeaa330e028045452611ecb22a0c206c2daa49f  research/phases/rl-pilot/checkpoints/RL2-freeze.md
