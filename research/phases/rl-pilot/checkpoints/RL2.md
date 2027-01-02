@@ -145,3 +145,7 @@ The single synthetic attempt began at 00:47:16 UTC on 2 January after remote reg
 ### Timing observation during the synthetic stage
 
 The validated first two suites took 7.96 and 3.01 seconds. At 00:50 UTC the third suite was still processing with no final receipt. The adapter checks each sampled ID and prompt ID against the tokenizer size. In [Transformers 4.57.6](https://github.com/huggingface/transformers/blob/v4.57.6/src/transformers/tokenization_utils_fast.py#L287-L292), the fast tokenizer requests vocabulary size including added tokens. In [Tokenizers 0.22.2](https://github.com/huggingface/tokenizers/blob/v0.22.2/tokenizers/src/tokenizer/mod.rs#L619-L646) that query constructs the full combined vocabulary. Repeated queries can therefore be expensive. This source observation does not isolate the cause of elapsed time. It says nothing about model speed. Retain the frozen implementation and original time limit.
+
+### Midpoint receipt check · 03:01:48 UTC
+
+The first two summary files still match SHA-256 `33e4fb3e67b9144c24733b117066b638532e7a04fd26d520a4f6afce55b60667` and `dacd9e653f2dd0db1c152c3e66d8bec588752c0e56ade31ed318ff547339de07`. The third suite has a start receipt, no end receipt and no intermediate case counter. No percentage of those 192 cases can be inferred. Both task stages are sealed without a ticket. The original synthetic process remains open. The eight-hour budget includes all controls, reviews and archiving. No extension, duplicate attempts or amendments.

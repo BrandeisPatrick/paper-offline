@@ -283,3 +283,9 @@ Through 00:49:04 UTC, 143 min 48 s since restart. External spend $0 of $0. No st
 The current synthetic adapter uses a tokenizer API that rebuilds the combined vocabulary for each size query. The source links and limits of that explanation are recorded on the checkpoint. The time limit, reviewed code and single start stand. Keep the same controller and wait for its final receipt. Never issue another start. No task-stage releases.
 
 Through 00:50:42 UTC, 145 min 26 s since restart. External spend $0 of $0. No study-model calls, rentals, training, private transfers or model evaluation.
+
+### 2027-01-01 22:01 New York · Reconcile original live synthetic receipts at the RL2 midpoint
+
+The simulation has used more than two hours since the rollout start. Reverified the start and the two existing summary hashes. The third suite emits only at completion or a stop. No interim pass estimate. The current release and all original clocks remain fixed. Both custodians have no tickets.
+
+Through 03:01:49 UTC, 276 min 33 s since restart. External spend $0 of $0. No study-model calls, rentals, training, private transfers or model evaluation.
