@@ -319,3 +319,9 @@ Through 06:27:06 UTC, 481 min 50 s since restart. External spend $0 of $0. No st
 Reviewed the partial evidence and time risk with two independent assessments and a separate goal check. Missing final synthetic evidence independently blocks release. At decision time 12m 27s remained through the absolute end. There is no credible basis for releasing all remaining work. Both custodians remain sealed, all 312 core and 104 shortcut checks unattempted. No retry or amendment. Preserve the single original controller through its stop. Record its eventual status separately.
 
 Through 06:30:20 UTC, 485 min 4 s since restart. External spend $0 of $0. No study-model calls, rentals, training, private transfers or model evaluation.
+
+### 2027-01-02 01:33 New York · Clarify the no-advance decision and the original controller cutoff
+
+Confirmed the cutoff and separately reserved cleanup period. Corrected the timing explanation for the review snapshot and decision instant. Two additional independent assessments checked the report. A file-only reader reconstructed the no-advance state. No permission for any other work. Keep the existing controller until its terminal record.
+
+Through 06:33:34 UTC, 488 min 18 s since restart. External spend $0 of $0. No study-model calls, rentals, training, private transfers or model evaluation.

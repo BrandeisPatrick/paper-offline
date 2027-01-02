@@ -187,3 +187,7 @@ Do not extend the deadline or weaken review to accommodate the remaining work. P
 | Reserved verifier | No starts | 72 core decisions and 24 shortcuts unattempted |
 
 Leave the actual closing status and cleanup confirmation to the controller receipt. Any new work requires a separate prospective decision. Keep all frozen records and earlier outcomes unchanged.
+
+### Handoff and reporting checks
+
+An independent reader reconstructed the time decision from the files alone. Two separate assessments of the phase report support the no-advance decision. The older study's inactive status and the current controller's cutoff are distinguished explicitly. At 06:30:19 UTC there were 11 minutes 28 seconds to the scheduled cutoff, with about 20 seconds left for all other work under the illustrative mean request time. This does not imply a lower bound. The first two suites still have intact summaries. Only the original controller can supply the closing facts.
