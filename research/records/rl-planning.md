@@ -325,3 +325,9 @@ Through 06:30:20 UTC, 485 min 4 s since restart. External spend $0 of $0. No stu
 Confirmed the cutoff and separately reserved cleanup period. Corrected the timing explanation for the review snapshot and decision instant. Two additional independent assessments checked the report. A file-only reader reconstructed the no-advance state. No permission for any other work. Keep the existing controller until its terminal record.
 
 Through 06:33:34 UTC, 488 min 18 s since restart. External spend $0 of $0. No study-model calls, rentals, training, private transfers or model evaluation.
+
+### 2027-01-02 01:41 New York · Archive the original verifier closing receipt and confirmed cleanup
+
+At 06:41:46 UTC the synthetic controller closed with status `stopped` after 21269.935 seconds. The rollout output was empty and there was no verified third summary. All 192 outcomes remain unknown. No per-case count can be recovered from the empty output. The controller confirmed that the process group and project containers were clear. The first two summaries remained intact. Both task stages remained sealed with no starts. Terminal receipt SHA-256 `935e62587590b47b53d7b168aafae5456822332fec9a4f5f3f666d1c07ae8a97`. The pre-existing time decision stands. This administrative update records the observed close. No new test, change of verdict or extension.
+
+Through 06:41:49 UTC, 496 min 33 s since restart. External spend $0 of $0. No study-model calls, rentals, training, private transfers or model evaluation.

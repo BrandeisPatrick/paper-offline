@@ -125,3 +125,4 @@ The current [report](../README.md) and [handoff](../HANDOFF.md) link to the cont
 | 2027-01-02 01:27 | [RL2](../phases/rl-pilot/checkpoints/RL2.md) · No closing receipt for the active synthetic attempt. Time assessment for the remaining work recorded. |
 | 2027-01-02 01:30 | [RL2 time decision](../phases/rl-pilot/REVIEW.md) · Withhold both remaining task stages. One original synthetic process still open at decision time. |
 | 2027-01-02 01:33 | [RL2 review](../phases/rl-pilot/REVIEW.md) · File-only reconstruction and phase report checks completed. Await actual controller closure. |
+| 2027-01-02 01:41 | [RL2](../phases/rl-pilot/checkpoints/RL2.md) · Original synthetic process closed at 06:41:46 UTC. Cleanup confirmed. No remaining trial or release. |

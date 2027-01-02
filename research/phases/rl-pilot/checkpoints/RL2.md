@@ -191,3 +191,9 @@ Leave the actual closing status and cleanup confirmation to the controller recei
 ### Handoff and reporting checks
 
 An independent reader reconstructed the time decision from the files alone. Two separate assessments of the phase report support the no-advance decision. The older study's inactive status and the current controller's cutoff are distinguished explicitly. At 06:30:19 UTC there were 11 minutes 28 seconds to the scheduled cutoff, with about 20 seconds left for all other work under the illustrative mean request time. This does not imply a lower bound. The first two suites still have intact summaries. Only the original controller can supply the closing facts.
+
+### Closing receipt · 2 January 2027
+
+At 06:41:46 UTC the synthetic controller closed with status `stopped` after 21269.935 seconds. The rollout output was empty and there was no verified third summary. All 192 outcomes remain unknown. No per-case count can be recovered from the empty output. The controller confirmed that the process group and project containers were clear. The first two summaries remained intact. Both task stages remained sealed with no starts. Terminal receipt SHA-256 `935e62587590b47b53d7b168aafae5456822332fec9a4f5f3f666d1c07ae8a97`.
+
+No change to the no-advance decision. The clock and missing completion evidence leave RL2 inconclusive. No evidence of model performance or learning. The automatic close is recorded here as an administrative event after the independent time decision.
