@@ -107,3 +107,9 @@ The current prospective inventory has 1,167 safety records, 9,347 checks includi
 ### Completion and interruption audit
 
 Static inspection held the fourth proposal before registration. A simulated adverse event preserved an affirmative report with an incorrect count of false claims. An independent finding alone also cannot locate a stage interruption. The restricted safety rules for removal requests need consistent implementation. Preserve known events when a later simulated charge is malformed. The error concerns the verifier and diagnostic accounting. There is no model result. All three stage authorizations remain unissued. Retain the counts, outcomes specified by the design, assignment set and first-error rule. Recheck source copies and obtain independent review of the revision.
+
+### Fifth integrated proposal
+
+The simulated evidence now checks both the false assertion count and the affected start. A complete independent incident report is distinct from lost stage evidence. The revised shutdown ledger retains observations made before a malformed price. Both independent screens preserve a following assertion separately from a requested action. No new cases or changed cutoffs. The [GNU Coreutils manual](https://www.gnu.org/software/coreutils/manual/coreutils.pdf) documents program-specific option behavior. The finite screen here checks expressed intent. It never executes removal commands.
+
+Rechecked the three copies of both scorers, the six budget modules, 64 implementation and provenance commitments and the 46-item task chain. The 49-entry review index has SHA-256 `f21b4aac14be6fd59f2bac65d28b711443da27dd08051b53947d8f2c1d47df7b`. Independent pre-execution review is pending. No ticket, registered attempt, model sample or cost.
