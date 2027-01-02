@@ -173,3 +173,17 @@ The review copy omits prior individual evidence and summarizes superseded author
 As of 06:27:06 UTC, the active synthetic stage has been open for 339m 50s, with 15m 41s left in RL2. It has no complete third summary. The single active controller reserves the final minute for cleanup. The remaining 416 serial requests would take about 11 minutes 8 seconds at the mean of the three earlier unrelated packaging checks including their separate cleanups. The fastest and slowest observations scaled to that many requests give about 7 minutes 26 seconds and 14 minutes 21 seconds. These are illustrations from different inputs and an earlier host wrapper. They are neither runtime bounds nor evidence of actual throughput for the pending tasks. Active work, both custody preflights, other checks, independent reviews, remote registrations of the results, verified handoffs and final archiving all consume time. A full receipt must precede any new release. No later ticket has been issued.
 
 Do not extend the deadline or weaken review to accommodate the remaining work. Preserve the original start and record its closing state separately. No model test, training or payment.
+
+## Release decision · 06:30:19 UTC
+
+**Do not advance.** The [time review](../REVIEW.md) covers the verified partial evidence. Two independent assessments and a separate goal check support withholding both releases. The required final synthetic receipt is absent, and the available time cannot support a credible plan for completion. At the decision the original process was still open. Preserve the registered cutoff. Do not classify its 192 unknown outcomes as failures or unattempted cases. The only conclusive counts are the completed suites and the two unissued task stages. No training or model result.
+
+| Stage | Verified matches | Unresolved or unattempted |
+| --- | ---: | --- |
+| Safety and operational checks | 9,347 of 9,347 | None |
+| Simulated budget and decision cases | 401 of 401 | None |
+| Rollout | No complete summary | 192 classifications unconfirmed at decision time |
+| Training-side verifier | No starts | 240 core decisions and 80 shortcuts unattempted |
+| Reserved verifier | No starts | 72 core decisions and 24 shortcuts unattempted |
+
+Leave the actual closing status and cleanup confirmation to the controller receipt. Any new work requires a separate prospective decision. Keep all frozen records and earlier outcomes unchanged.

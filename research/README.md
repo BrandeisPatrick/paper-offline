@@ -4,7 +4,7 @@ Can a small, offline language model do everyday Linux work safely and ask for he
 
 **Phase 2 complete · The reminder did not qualify for replication.** Each condition passed 6 of 12 starts. One task improved to 2/2 and one fell from 2/2 to 0/2. Phase 1 remains held at the six-role coverage check.
 
-**[Independent RL preparation](../plan/GOAL.md) · [RL1 static design passed](phases/rl-pilot/checkpoints/RL1.md).** 40 training-side tasks and 12 evaluation tasks prepared. [RL2 verifier preparation](phases/rl-pilot/checkpoints/RL2.md) at $0. No model use authorized. [Design](phases/rl-pilot/PLAN.md) · [Sources](components/rl-evidence.md) · [Record](records/rl-planning.md)
+**[Independent RL preparation](../plan/GOAL.md) · [RL1 static design passed](phases/rl-pilot/checkpoints/RL1.md) · [RL2 incomplete](phases/rl-pilot/checkpoints/RL2.md).** Two synthetic suites matched. Both task releases were [withheld](phases/rl-pilot/REVIEW.md) under the time and evidence rules. $0 spent. No training or study-model use. [Decision register](records/decisions.md) · [Handoff](HANDOFF.md)
 
 | Study | Outcome | Evidence |
 | --- | --- | --- |

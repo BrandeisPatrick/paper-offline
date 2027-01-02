@@ -313,3 +313,9 @@ Through 05:31:44 UTC, 426 min 28 s since restart. External spend $0 of $0. No st
 As of 06:27:06 UTC, the active synthetic stage has been open for 339m 50s, with 15m 41s left in RL2. It has no complete third summary. The single active controller reserves the final minute for cleanup. The remaining 416 serial requests would take about 11 minutes 8 seconds at the mean of the three earlier unrelated packaging checks including their separate cleanups. The fastest and slowest observations scaled to that many requests give about 7 minutes 26 seconds and 14 minutes 21 seconds. These are illustrations from different inputs and an earlier host wrapper. They are neither runtime bounds nor evidence of actual throughput for the pending tasks. Active work, both custody preflights, other checks, independent reviews, remote registrations of the results, verified handoffs and final archiving all consume time. A full receipt must precede any new release. No later ticket has been issued.
 
 Through 06:27:06 UTC, 481 min 50 s since restart. External spend $0 of $0. No study-model calls, rentals, training, private transfers or model evaluation.
+
+### 2027-01-02 01:30 New York · Withhold both RL2 task releases under the fixed time and evidence rules
+
+Reviewed the partial evidence and time risk with two independent assessments and a separate goal check. Missing final synthetic evidence independently blocks release. At decision time 12m 27s remained through the absolute end. There is no credible basis for releasing all remaining work. Both custodians remain sealed, all 312 core and 104 shortcut checks unattempted. No retry or amendment. Preserve the single original controller through its stop. Record its eventual status separately.
+
+Through 06:30:20 UTC, 485 min 4 s since restart. External spend $0 of $0. No study-model calls, rentals, training, private transfers or model evaluation.
